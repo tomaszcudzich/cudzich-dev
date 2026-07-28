@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
+import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
 
 // Po rejestracji na formspree.io wstaw swój form ID:
@@ -124,6 +125,12 @@ export default function Contact({ lang }: ContactProps) {
               </span>
             )}
           </div>
+
+          <p className="form__rodo">
+            {t.rodo.before}
+            <Link href="/polityka-prywatnosci">{t.rodo.linkLabel}</Link>
+            {t.rodo.after}
+          </p>
         </form>
       </div>
     </section>

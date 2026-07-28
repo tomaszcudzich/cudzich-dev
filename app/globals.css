@@ -431,6 +431,9 @@ img { max-width: 100%; display: block; }
 .form__success { display: none; font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; color: var(--gold); align-items: center; gap: 10px; }
 .form.sent .form__success { display: inline-flex; }
 .form.sent .form__note { display: none; }
+.form__rodo { margin-top: 28px; font-size: 11.5px; line-height: 1.7; color: var(--text-faint); text-wrap: pretty; }
+.form__rodo a { color: var(--text-dim); text-decoration: underline; text-underline-offset: 3px; transition: color var(--dur) var(--ease); }
+.form__rodo a:hover { color: var(--gold); }
 
 /* ============================================================
    Footer
@@ -443,6 +446,28 @@ img { max-width: 100%; display: block; }
 .footer__diamond { width: 34px; height: 34px; border: 1px solid var(--gold); transform: rotate(45deg); display: flex; align-items: center; justify-content: center; transition: box-shadow var(--dur) var(--ease); }
 .footer__diamond span { transform: rotate(-45deg); font-family: var(--serif); font-weight: 500; font-size: 14px; letter-spacing: 0.04em; color: var(--gold); line-height: 1; }
 .footer__mark:hover .footer__diamond { box-shadow: 0 0 0 3px var(--gold-ghost); }
+.footer__legal { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-soft); display: flex; flex-direction: column; gap: 8px; }
+.footer__legal-row { display: flex; flex-wrap: wrap; gap: 6px 20px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.06em; color: var(--text-faint); }
+.footer__legal-row a { transition: color var(--dur) var(--ease); }
+.footer__legal-row a:hover { color: var(--gold); }
+
+/* ============================================================
+   Legal pages
+   ============================================================ */
+.legal { padding: clamp(80px, 12vh, 140px) 0; }
+.legal__inner { max-width: 760px; }
+.legal__back { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-faint); transition: color var(--dur) var(--ease); }
+.legal__back:hover { color: var(--gold); }
+.legal__title { font-family: var(--serif); font-weight: 300; font-size: clamp(34px, 4vw, 52px); line-height: 1.1; margin-top: 32px; }
+.legal__meta { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; color: var(--text-faint); margin-top: 14px; }
+.legal__section { margin-top: 44px; }
+.legal__section h2 { font-family: var(--serif); font-weight: 400; font-size: 22px; color: var(--text); margin-bottom: 16px; }
+.legal__section p { color: var(--text-body); line-height: 1.75; margin-bottom: 14px; text-wrap: pretty; }
+.legal__section ul { margin: 0 0 14px 20px; color: var(--text-body); line-height: 1.75; }
+.legal__section li { margin-bottom: 10px; }
+.legal__section strong { color: var(--text); font-weight: 500; }
+.legal__section a { color: var(--gold); transition: opacity var(--dur) var(--ease); }
+.legal__section a:hover { opacity: 0.75; }
 
 /* ============================================================
    Lightbox

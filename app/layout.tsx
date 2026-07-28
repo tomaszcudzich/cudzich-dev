@@ -1,16 +1,29 @@
 import type { Metadata } from 'next';
+import { content } from '@/lib/content';
+import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
+const { title, description } = content.pl.meta;
+
 export const metadata: Metadata = {
-  title: 'Tomasz Cudzich — Software Engineer',
-  description: 'Buduję precyzyjne aplikacje webowe dla polskich przedsiębiorstw. Jednoosobowa firma B2B — pełna odpowiedzialność, bez pośredników.',
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
+  alternates: { canonical: '/' },
   openGraph: {
-    title: 'Tomasz Cudzich — Software Engineer',
-    description: 'Precyzyjne aplikacje webowe szyte na miarę.',
-    url: 'https://cudzich.dev',
+    title,
+    description,
+    url: SITE_URL,
     siteName: 'Tomasz Cudzich',
     locale: 'pl_PL',
     type: 'website',
+    // TODO: 【GRAFIKA OG 1200×630】 — po dodaniu pliku do /public odkomentuj:
+    // images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Zapytaj Marka, on wie.' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
   },
 };
 

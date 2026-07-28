@@ -100,7 +100,7 @@ export const content = {
       title2: 'rozmowę.',
       desc: 'Masz pomysł na narzędzie, system do przebudowania albo stronę do dowiezienia? Napisz kilka zdań — odpowiem tego samego dnia.',
       links: [
-        { key: 'Email',    value: 'tomasz.cudzich@icloud.com', href: 'mailto:tomasz.cudzich@icloud.com' },
+        { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
       form: {
@@ -114,10 +114,20 @@ export const content = {
         success: 'Dziękuję — odezwę się wkrótce',
         error:   'Coś poszło nie tak — spróbuj ponownie.',
       },
+      rodo: {
+        before: 'Administratorem danych jest 【PEŁNA FIRMA Z CEIDG】, 【ADRES】, NIP 【NIP】. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
+        linkLabel: 'Polityce prywatności',
+        after: '.',
+      },
     },
     footer: {
       copy: '© 2026 Tomasz Cudzich',
       loc: 'Software Engineer',
+      company: '【PEŁNA FIRMA Z CEIDG】',
+      nip: 'NIP 【NIP】',
+      address: '【ADRES】',
+      email: 'kontakt@tomaszcudzich.pl',
+      privacy: 'Polityka prywatności',
     },
   },
 
@@ -220,7 +230,7 @@ export const content = {
       title2: 'a conversation.',
       desc: 'Got an idea for a tool, a system to rebuild, or a site to ship? Drop me a few lines — I reply the same day.',
       links: [
-        { key: 'Email',    value: 'tomasz.cudzich@icloud.com', href: 'mailto:tomasz.cudzich@icloud.com' },
+        { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
       form: {
@@ -234,10 +244,20 @@ export const content = {
         success: 'Thank you — I\'ll be in touch soon',
         error:   'Something went wrong — please try again.',
       },
+      rodo: {
+        before: 'The data controller is 【PEŁNA FIRMA Z CEIDG】, 【ADRES】, VAT ID 【NIP】. I process the data submitted through this form solely to respond to your enquiry. You have the right to access, rectify and erase your data. Details in the ',
+        linkLabel: 'Privacy Policy',
+        after: '.',
+      },
     },
     footer: {
       copy: '© 2026 Tomasz Cudzich',
       loc: 'Software Engineer',
+      company: '【PEŁNA FIRMA Z CEIDG】',
+      nip: 'NIP 【NIP】',
+      address: '【ADRES】',
+      email: 'kontakt@tomaszcudzich.pl',
+      privacy: 'Privacy Policy',
     },
   },
 } as const;
