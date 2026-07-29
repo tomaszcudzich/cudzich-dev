@@ -4,12 +4,10 @@ import { useState, useEffect } from 'react';
 import { Lang } from '@/lib/content';
 import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
-import Problem from '@/components/Problem';
-import DlaKogo from '@/components/DlaKogo';
-import Proces from '@/components/Proces';
-import Wdrozenia from '@/components/Wdrozenia';
+import Services from '@/components/Services';
+import Projects from '@/components/Projects';
 import About from '@/components/About';
-import Cennik from '@/components/Cennik';
+import Stack from '@/components/Stack';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 
@@ -23,13 +21,10 @@ export default function Page() {
     } catch {}
   }, []);
 
-  // Jedyna animacja na stronie: pojawienie się pasków specyfikacji przy scrollu.
   useEffect(() => {
-    const root = document.documentElement;
-    root.classList.add('reveal-on');
-    const bars = document.querySelectorAll<HTMLElement>('.spec-bar');
+    const reveals = document.querySelectorAll<HTMLElement>('.reveal');
     if (!('IntersectionObserver' in window)) {
-      bars.forEach((b) => b.classList.add('is-visible'));
+      reveals.forEach((el) => el.classList.add('is-visible'));
       return;
     }
     const io = new IntersectionObserver(
@@ -41,14 +36,11 @@ export default function Page() {
           }
         });
       },
-      { threshold: 0.15, rootMargin: '0px 0px -6% 0px' }
+      { threshold: 0.12, rootMargin: '0px 0px -8% 0px' }
     );
-    bars.forEach((b) => io.observe(b));
-    return () => {
-      io.disconnect();
-      root.classList.remove('reveal-on');
-    };
-  }, []);
+    reveals.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+  }, [lang]);
 
   function handleLangChange(l: Lang) {
     setLang(l);
@@ -60,12 +52,10 @@ export default function Page() {
       <Nav lang={lang} onLangChange={handleLangChange} />
       <main id="top">
         <Hero lang={lang} />
-        <Problem lang={lang} />
-        <DlaKogo lang={lang} />
-        <Proces lang={lang} />
-        <Wdrozenia lang={lang} />
+        <Services lang={lang} />
+        <Projects lang={lang} />
         <About lang={lang} />
-        <Cennik lang={lang} />
+        <Stack lang={lang} />
         <Contact lang={lang} />
       </main>
       <Footer lang={lang} />

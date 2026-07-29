@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
 
@@ -11,25 +11,23 @@ interface ContactProps {
   lang: Lang;
 }
 
-const FIELDS = [
-  { key: 'imie', name: 'name', type: 'text', required: true, textarea: false },
-  { key: 'firma', name: 'company', type: 'text', required: false, textarea: false },
-  { key: 'email', name: 'email', type: 'email', required: true, textarea: false },
-  { key: 'proces', name: 'message', type: 'text', required: true, textarea: true },
-] as const;
-
 export default function Contact({ lang }: ContactProps) {
-  const t = content[lang].kontakt;
+  const t = content[lang].contact;
   const f = t.form;
 
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const formRef = useRef<HTMLFormElement>(null);
+
   const [focused, setFocused] = useState<Record<string, boolean>>({});
 
   const handleFocus = (name: string) => setFocused((s) => ({ ...s, [name]: true }));
   const handleBlur = (name: string, value: string) => {
     if (!value) setFocused((s) => ({ ...s, [name]: false }));
   };
+
+  useEffect(() => {
+    if (status === 'sent') formRef.current?.classList.add('is-visible');
+  }, [status]);
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -53,46 +51,59 @@ export default function Contact({ lang }: ContactProps) {
     }
   }
 
-  const labels: Record<string, string> = { imie: f.imie, firma: f.firma, email: f.email, proces: f.proces };
-  const placeholders: Record<string, string> = { imie: f.imiePh, firma: f.firmaPh, email: f.emailPh, proces: f.procesPh };
-
   return (
-    <section className="section contact-section" id="kontakt">
+    <section className="section" id="kontakt">
       <div className="wrap contact">
-        <div className="contact__lead">
-          <h2 className="contact__title">{t.title}</h2>
+        <div className="reveal">
+          <h2 className="contact__title">
+            <span>{t.title1} </span>
+            <em>{t.title2}</em>
+          </h2>
           <p className="contact__desc">{t.desc}</p>
+          <div className="contact__links">
+            {t.links.map((l) => (
+              <a className="contact__link" href={l.href} key={l.key} target={l.href.startsWith('mailto') ? undefined : '_blank'} rel="noopener noreferrer">
+                <span className="ck">{l.key}</span>
+                <span className="cv">{l.value}</span>
+                <span className="arrow">→</span>
+              </a>
+            ))}
+          </div>
         </div>
 
         <form
           ref={formRef}
-          className="form"
+          className={`form reveal${status === 'sent' ? ' sent' : ''}`}
+          style={{ ['--reveal-delay' as string]: '120ms' }}
           onSubmit={handleSubmit}
           noValidate
         >
-          {FIELDS.map((field) => {
-            const id = `f-${field.key}`;
+          {(['name', 'email', 'message'] as const).map((field) => {
+            const isTextarea = field === 'message';
+            const label = field === 'name' ? f.name : field === 'email' ? f.email : f.msg;
+            const placeholder = field === 'name' ? f.namePh : field === 'email' ? f.emailPh : f.msgPh;
+            const id = `f-${field}`;
             return (
-              <div className={`field${focused[field.key] ? ' focused' : ''}`} key={field.key}>
-                <label htmlFor={id}>{labels[field.key]}</label>
-                {field.textarea ? (
+              <div className={`field${focused[field] ? ' focused' : ''}`} key={field}>
+                <label htmlFor={id}>{label}</label>
+                {isTextarea ? (
                   <textarea
                     id={id}
-                    name={field.name}
-                    required={field.required}
-                    placeholder={placeholders[field.key]}
-                    onFocus={() => handleFocus(field.key)}
-                    onBlur={(e) => handleBlur(field.key, e.target.value)}
+                    name={field}
+                    required
+                    placeholder={placeholder}
+                    onFocus={() => handleFocus(field)}
+                    onBlur={(e) => handleBlur(field, e.target.value)}
                   />
                 ) : (
                   <input
                     id={id}
-                    type={field.type}
-                    name={field.name}
-                    required={field.required}
-                    placeholder={placeholders[field.key]}
-                    onFocus={() => handleFocus(field.key)}
-                    onBlur={(e) => handleBlur(field.key, e.target.value)}
+                    type={field === 'email' ? 'email' : 'text'}
+                    name={field}
+                    required
+                    placeholder={placeholder}
+                    onFocus={() => handleFocus(field)}
+                    onBlur={(e) => handleBlur(field, e.target.value)}
                   />
                 )}
               </div>
@@ -103,16 +114,15 @@ export default function Contact({ lang }: ContactProps) {
             <button className="btn btn--gold" type="submit" disabled={status === 'sending'}>
               {status === 'sending' ? '...' : f.send}
             </button>
-            <span className="form__status" role="status" aria-live="polite">
-              {status === 'sent' && (
-                <span className="form__success">
-                  <span className="dot" aria-hidden="true" />
-                  <span>{f.success}</span>
-                </span>
-              )}
+            <span className="form__note" />
+            <span className="form__success">
+              <span className="dot" />
+              <span>{f.success}</span>
             </span>
             {status === 'error' && (
-              <span className="form__error" role="alert">{f.error}</span>
+              <span style={{ fontFamily: 'var(--mono)', fontSize: '11px', color: '#e05a5a' }}>
+                {f.error}
+              </span>
             )}
           </div>
 

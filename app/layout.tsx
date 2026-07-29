@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import { content } from '@/lib/content';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
-const { title, description } = content.pl.meta;
+const title = 'Tomasz Cudzich — Software Engineer';
+const description = 'Buduję precyzyjne aplikacje webowe dla polskich przedsiębiorstw. Jednoosobowa firma B2B — pełna odpowiedzialność, bez pośredników.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -17,8 +17,6 @@ export const metadata: Metadata = {
     siteName: 'Tomasz Cudzich',
     locale: 'pl_PL',
     type: 'website',
-    // TODO: 【GRAFIKA OG 1200×630】 — po dodaniu pliku do /public odkomentuj:
-    // images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Tomasz Cudzich — systemy dla małych i średnich firm' }],
   },
   twitter: {
     card: 'summary_large_image',
@@ -33,10 +31,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        {/* Archivo (display) · IBM Plex Sans (body) · IBM Plex Mono (utility).
-            latin-ext dochodzi automatycznie przez unicode-range (polskie diakrytyki). */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=DM+Mono:wght@300;400;500&display=swap"
           rel="stylesheet"
         />
       </head>
