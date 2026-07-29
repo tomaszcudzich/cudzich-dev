@@ -115,7 +115,7 @@ export const content = {
         error:   'Coś poszło nie tak — spróbuj ponownie.',
       },
       rodo: {
-        before: 'Administratorem danych jest 【PEŁNA FIRMA Z CEIDG】, 【ADRES】, NIP 【NIP】. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
+        before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
         linkLabel: 'Polityce prywatności',
         after: '.',
       },
@@ -123,9 +123,9 @@ export const content = {
     footer: {
       copy: '© 2026 Tomasz Cudzich',
       loc: 'Software Engineer',
-      company: '【PEŁNA FIRMA Z CEIDG】',
-      nip: 'NIP 【NIP】',
-      address: '【ADRES】',
+      company: 'Tomasz Cudzich',
+      nip: 'NIP 9452256748',
+      address: 'Marsów 95, 34-600 Limanowa',
       email: 'kontakt@tomaszcudzich.pl',
       privacy: 'Polityka prywatności',
     },
@@ -245,7 +245,7 @@ export const content = {
         error:   'Something went wrong — please try again.',
       },
       rodo: {
-        before: 'The data controller is 【PEŁNA FIRMA Z CEIDG】, 【ADRES】, VAT ID 【NIP】. I process the data submitted through this form solely to respond to your enquiry. You have the right to access, rectify and erase your data. Details in the ',
+        before: 'The data controller is Tomasz Cudzich, Marsów 95, 34-600 Limanowa, VAT ID 9452256748. I process the data submitted through this form solely to respond to your enquiry. You have the right to access, rectify and erase your data. Details in the ',
         linkLabel: 'Privacy Policy',
         after: '.',
       },
@@ -253,9 +253,9 @@ export const content = {
     footer: {
       copy: '© 2026 Tomasz Cudzich',
       loc: 'Software Engineer',
-      company: '【PEŁNA FIRMA Z CEIDG】',
-      nip: 'NIP 【NIP】',
-      address: '【ADRES】',
+      company: 'Tomasz Cudzich',
+      nip: 'NIP 9452256748',
+      address: 'Marsów 95, 34-600 Limanowa',
       email: 'kontakt@tomaszcudzich.pl',
       privacy: 'Privacy Policy',
     },

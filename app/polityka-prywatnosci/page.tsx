@@ -25,8 +25,8 @@ export default function Page() {
         <section className="legal__section">
           <h2>1. Administrator danych</h2>
           <p>
-            Administratorem Twoich danych osobowych jest 【PEŁNA FIRMA Z CEIDG】,
-            prowadząca działalność pod adresem 【ADRES】, NIP 【NIP】, REGON 【REGON】.
+            Administratorem Twoich danych osobowych jest Tomasz Cudzich,
+            prowadząca działalność pod adresem Marsów 95, 34-600 Limanowa, NIP 9452256748, REGON 522089148.
           </p>
           <p>
             Kontakt w sprawach dotyczących danych osobowych:{' '}
