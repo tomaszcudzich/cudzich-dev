@@ -23,6 +23,33 @@ export default function Page() {
     } catch {}
   }, []);
 
+  // Jedyna animacja na stronie: pojawienie się pasków specyfikacji przy scrollu.
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.add('reveal-on');
+    const bars = document.querySelectorAll<HTMLElement>('.spec-bar');
+    if (!('IntersectionObserver' in window)) {
+      bars.forEach((b) => b.classList.add('is-visible'));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15, rootMargin: '0px 0px -6% 0px' }
+    );
+    bars.forEach((b) => io.observe(b));
+    return () => {
+      io.disconnect();
+      root.classList.remove('reveal-on');
+    };
+  }, []);
+
   function handleLangChange(l: Lang) {
     setLang(l);
     try { localStorage.setItem('tc-lang', l); } catch {}

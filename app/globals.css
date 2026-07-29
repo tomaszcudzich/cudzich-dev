@@ -417,15 +417,25 @@ img { max-width: 100%; display: block; }
 .legal__section a:hover { opacity: 0.75; }
 
 /* ============================================================
-   Scroll reveal (element sygnaturowy — spięcie ruchu w Etapie 5)
+   Ruch — WYŁĄCZNIE pojawienie się pasków specyfikacji (MARKA 3.5)
+   Klasa .reveal-on dokłada JS po zamontowaniu — bez JS treść jest widoczna.
    ============================================================ */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity 700ms var(--ease), transform 700ms var(--ease); transition-delay: var(--reveal-delay, 0ms); }
-.reveal.is-visible { opacity: 1; transform: none; }
+.reveal-on .spec-bar { opacity: 0; transform: translateY(8px); transition: opacity 400ms var(--ease), transform 400ms var(--ease); }
+.reveal-on .spec-bar.is-visible { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal { opacity: 1; transform: none; transition: none; }
+  .reveal-on .spec-bar { opacity: 1; transform: none; transition: none; }
   .dot::after { animation: none; }
 }
+
+/* ============================================================
+   Focus klawiatury — widoczny na wszystkich elementach interaktywnych
+   ============================================================ */
+:focus-visible { outline: 2px solid var(--stempel); outline-offset: 2px; }
+.btn:focus-visible { outline-offset: 3px; }
+.field input:focus-visible, .field textarea:focus-visible { outline: none; }
+.field:focus-within { border-bottom-color: var(--stempel); }
+.field:focus-within label { color: var(--stempel); }
 
 /* ============================================================
    Responsive
