@@ -14,19 +14,20 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 【DATA】</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 29 lipca 2026</p>
 
         {/*
-          SZKIELET DOKUMENTU — WYMAGA WERYFIKACJI PRAWNEJ PRZED PUBLIKACJĄ.
-          Wszystkie miejsca oznaczone 【...】 uzupełnia Tomasz.
-          Nie publikuj tej strony, dopóki placeholdery nie zostaną wypełnione.
+          Placeholdery wypełnione. Dokument jest szkieletem przygotowanym jako
+          punkt wyjścia — przed publikacją zalecany przegląd przez prawnika /
+          specjalistę RODO, zwłaszcza przy dodaniu nowych usług lub analityki.
         */}
 
         <section className="legal__section">
           <h2>1. Administrator danych</h2>
           <p>
             Administratorem Twoich danych osobowych jest Tomasz Cudzich,
-            prowadząca działalność pod adresem Marsów 95, 34-600 Limanowa, NIP 9452256748, REGON 522089148.
+            jednoosobowa działalność gospodarcza, adres: Marsów 95, 34-600 Limanowa,
+            NIP 9452256748, REGON 522089148.
           </p>
           <p>
             Kontakt w sprawach dotyczących danych osobowych:{' '}
@@ -57,7 +58,7 @@ export default function Page() {
         <section className="legal__section">
           <h2>4. Jak długo przechowuję dane</h2>
           <p>
-            Korespondencję przechowuję przez 【OKRES — np. 24 miesiące】 od ostatniego
+            Korespondencję przechowuję przez 24 miesiące od ostatniego
             kontaktu, a następnie usuwam. Jeśli dojdzie do zawarcia umowy, dane
             rozliczeniowe przechowuję przez okres wymagany przepisami podatkowymi.
           </p>
@@ -75,7 +76,16 @@ export default function Page() {
               <strong>Vercel</strong> — hosting strony. Dostawca przetwarza techniczne logi
               dostępowe (m.in. adres IP, typ przeglądarki).
             </li>
-            <li>【EWENTUALNI POZOSTALI DOSTAWCY — np. poczta e-mail, księgowość】</li>
+            <li>
+              <strong>Apple (iCloud Mail)</strong> — obsługa poczty. Korespondencja
+              kierowana na adres kontakt@tomaszcudzich.pl przechodzi przez serwery
+              poczty iCloud.
+            </li>
+            <li>
+              <strong>Comarch</strong> — oprogramowanie do wystawiania faktur.
+              Jeśli dojdzie do współpracy, dane niezbędne do rozliczenia trafiają
+              do systemu fakturowego.
+            </li>
           </ul>
           <p>
             Część z tych podmiotów może przetwarzać dane poza Europejskim Obszarem
@@ -101,9 +111,13 @@ export default function Page() {
         <section className="legal__section">
           <h2>7. Pliki cookies</h2>
           <p>
-            【DO WERYFIKACJI: strona nie korzysta obecnie z narzędzi analitycznych ani
-            z cookies marketingowych. Jeśli to się zmieni — np. po dodaniu analityki —
-            ta sekcja wymaga uzupełnienia i prawdopodobnie banera zgody.】
+            Serwis nie korzysta z narzędzi analitycznych ani z cookies marketingowych
+            i nie śledzi użytkowników. Zapisuje wyłącznie Twój wybór języka w pamięci
+            przeglądarki (localStorage), co jest niezbędne do działania strony.
+          </p>
+          <p>
+            Jeśli w przyszłości dodane zostaną narzędzia analityczne, ta sekcja
+            zostanie zaktualizowana, a w razie potrzeby pojawi się baner zgody.
           </p>
         </section>
 
