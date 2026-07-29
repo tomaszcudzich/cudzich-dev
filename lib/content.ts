@@ -89,6 +89,11 @@ export const content = {
       labelRozwiazanieToku: 'Co buduję',
       labelEfekt: 'Efekt',
       labelTech: 'Technologia',
+      labelScreens: 'Zrzuty ekranu',
+      screensNote: 'Dane na zrzutach są testowe.',
+      screensClose: 'Zamknij',
+      screensPrev: 'Poprzedni',
+      screensNext: 'Następny',
     },
     oMnie: {
       eyebrow: 'Kto za tym stoi',
@@ -184,11 +189,11 @@ export const content = {
         'An inspection that lapsed, because the reminder was in someone’s head.',
         'Three versions of the same spreadsheet and nobody knows which is current.',
         'Hours every month on a report that should build itself.',
-        'A new hire learns the process for six months, because it is written down nowhere.',
-        'The question “how much of it do we have?”, which nobody can answer on the spot.',
+        'A new hire spends six months learning the process, because it is written down nowhere.',
+        'The question “how much of this do we have?” that nobody can answer on the spot.',
       ],
       close:
-        'Every one of these has a price. Usually nobody counts it, because it is paid in hours, not invoices.',
+        'Every one of these has a price. Usually nobody adds it up, because it’s paid in hours, not invoices.',
     },
     dlaKogo: {
       eyebrow: 'Scope',
@@ -200,7 +205,7 @@ export const content = {
         { title: 'Trade and sole traders', desc: 'Orders, documents, price lists, simple records instead of five spreadsheets.' },
       ],
       footer:
-        'Not on this list? If you do something repetitive in Excel, it can probably be automated. Write and we’ll check.',
+        'Not on this list? If you do something repetitive in Excel, it can probably be automated. Get in touch and we’ll take a look.',
     },
     proces: {
       eyebrow: 'Process',
@@ -212,13 +217,13 @@ export const content = {
         },
         {
           num: '02',
-          title: 'A working slice in two weeks',
-          desc: 'Not a mockup and not a presentation. A clickable app with one real process and your data. You’ll see whether it actually works before the decision on the whole.',
+          title: 'A working part in two weeks',
+          desc: 'Not a mockup and not a presentation. A clickable app with one real process and your data. You’ll see whether it actually works before you commit to the whole thing.',
         },
         {
           num: '03',
           title: 'Deployment and support',
-          desc: 'Launch, migrating data from spreadsheets, training the team, fixes after the first weeks of use. Then ongoing contact — I don’t disappear after handover.',
+          desc: 'Launch, data migration from spreadsheets, team training, fixes after the first weeks of use. Then ongoing contact — I don’t disappear after handover.',
         },
       ],
     },
@@ -235,6 +240,11 @@ export const content = {
       labelRozwiazanieToku: 'What I’m building',
       labelEfekt: 'Result',
       labelTech: 'Technology',
+      labelScreens: 'Screenshots',
+      screensNote: 'Screenshots use test data.',
+      screensClose: 'Close',
+      screensPrev: 'Previous',
+      screensNext: 'Next',
     },
     oMnie: {
       eyebrow: 'Who’s behind this',
@@ -243,24 +253,24 @@ export const content = {
         'I know what a warehouse looks like on a Friday afternoon. I know why “let’s just do it in Excel for now” always seems faster, and why after two years that spreadsheet has fourteen tabs. I was the person who remembered where everything was.',
         'Today I write software. It’s the same job, just from the other side of the desk: instead of working around a spreadsheet’s limits, I build a tool that doesn’t have them.',
         'I work alone and it stays that way. You talk to the person who writes the code — not an account manager who passes it on. One phone number, one responsibility, one deadline.',
-        'I use AI tools. Not to cut costs, but to deliver faster what used to take months. I answer for every line of code that reaches you.',
+        'I use AI tools. Not to cut costs, but to deliver in less time what used to take months. I stand behind every line of code that reaches you.',
       ],
     },
     cennik: {
       eyebrow: 'Ranges',
       title: 'So you know whether we’re talking about the same scale.',
       intro:
-        'I don’t sell an off-the-shelf product, so every quote is different. But I don’t like having to ask for a price, so here’s a starting point.',
+        'I don’t sell an off-the-shelf product, so every quote is different. But I don’t like it when you have to chase a price, so here’s a starting point.',
       tiers: [
-        { name: 'Tool', desc: 'One process, one form, data export.', price: 'from 3,000 zł · 1–2 weeks' },
-        { name: 'Departmental system', desc: 'Records, history, permissions, notifications, reports.', price: 'from 12,000 zł · 4–8 weeks' },
+        { name: 'Tool', desc: 'One process, one form, data export.', price: 'from PLN 3,000 · 1–2 weeks' },
+        { name: 'Departmental system', desc: 'Records, history, permissions, notifications, reports.', price: 'from PLN 12,000 · 4–8 weeks' },
         { name: 'Development and support', desc: 'Extending an existing system, support, fixes.', price: 'hourly or monthly retainer' },
       ],
       footnote: 'The first call and an initial estimate — free.',
     },
     kontakt: {
       title: 'Tell me about your process',
-      desc: 'Write two sentences about what you do by hand today. I’ll reply the same business day and we’ll set up a 30-minute call.',
+      desc: 'Tell me in two sentences what you do by hand today. I’ll reply the same business day and we’ll set up a 30-minute call.',
       form: {
         imie: 'Name',
         imiePh: 'John Smith',

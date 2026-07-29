@@ -4,7 +4,7 @@ import { useState, useRef } from 'react';
 import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
 
-// Formspree — sprawdź, czy ten formularz jest potwierdzony i wiadomości docierają.
+// Formspree — potwierdzony, dostarczalność przetestowana ręcznie (2026-07).
 const FORMSPREE_ID = 'mzdqvpoz';
 
 interface ContactProps {

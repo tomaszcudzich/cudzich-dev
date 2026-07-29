@@ -25,6 +25,8 @@ export type Wdrozenie = {
   technologia: string[];
   /** true = wdrożenie w toku (nagłówek „Co buduję", brak efektu) */
   wToku?: boolean;
+  /** zrzuty ekranu — dane na zrzutach są TESTOWE (firma testowa, generyczni kierowcy) */
+  screenshots?: { src: string; alt: TT }[];
   /** wewnętrzne — do potwierdzenia przez Tomasza; nie renderowane */
   doPotwierdzenia?: boolean;
 };
@@ -46,9 +48,15 @@ export const wdrozenia: Wdrozenie[] = [
     },
     efekt: {
       pl: 'Działa produkcyjnie i jest używana codziennie przez warsztat samochodowy. Stan opon całej floty widać od ręki — bez chodzenia do magazynu i bez pytania kogokolwiek.',
-      en: 'Running in production and used daily by the fleet workshop. The tyre status of the entire fleet is visible instantly — no trip to the warehouse, no asking anyone.',
+      en: 'Running in production and used daily by the vehicle workshop. The tyre status of the entire fleet is visible instantly — no trip to the warehouse, no asking anyone.',
     },
     technologia: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'NextAuth', 'Vercel'],
+    screenshots: [
+      { src: '/projekty/magazyn-opon/01_dashboard.png', alt: { pl: 'Panel główny — przegląd stanu floty i magazynu opon', en: 'Dashboard — fleet and tyre-stock overview' } },
+      { src: '/projekty/magazyn-opon/02_pojazdy.png', alt: { pl: 'Lista pojazdów floty z przypisanymi oponami', en: 'Fleet vehicle list with assigned tyres' } },
+      { src: '/projekty/magazyn-opon/03_komplety_opon.png', alt: { pl: 'Ewidencja kompletów opon', en: 'Tyre-set records' } },
+      { src: '/projekty/magazyn-opon/04_kierowcy.png', alt: { pl: 'Kartoteka kierowców', en: 'Driver records' } },
+    ],
   },
   {
     id: 'dane-floty',
@@ -81,11 +89,11 @@ export const wdrozenia: Wdrozenie[] = [
     },
     rozwiazanie: {
       pl: 'Narzędzie wczytujące pliki Orlen i TransAkt i generujące gotowe arkusze w dwóch docelowych formatach. Automatycznie oznacza duplikaty i błędne odczyty licznika. Działa w całości w przeglądarce — dane nie opuszczają komputera.',
-      en: 'A tool that reads the fuel-provider files and generates ready-made spreadsheets in two target formats. It automatically flags duplicates and faulty odometer readings. Runs entirely in the browser — the data never leaves the computer.',
+      en: 'A tool that reads the Orlen and TransAkt files and generates ready-made spreadsheets in two target formats. It automatically flags duplicates and faulty odometer readings. Runs entirely in the browser — the data never leaves the computer.',
     },
     efekt: {
       pl: 'Używane codziennie. Klient odzyskał ponad godzinę pracy tygodniowo — konwersja, która wymagała ręcznego przepisywania, to dziś kilka kliknięć.',
-      en: 'Used daily. The client got back over an hour of work per week — a conversion that meant manual re-typing is now a few clicks.',
+      en: 'Used daily. The client got back over an hour of work per week — a conversion that used to mean manual re-typing is now a few clicks.',
     },
     technologia: ['HTML', 'JavaScript', 'SheetJS', 'JSZip'],
   },

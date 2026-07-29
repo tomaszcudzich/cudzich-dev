@@ -1,5 +1,6 @@
 import { content, Lang } from '@/lib/content';
 import { wdrozenia, t as tt } from '@/lib/wdrozenia';
+import Screenshots from '@/components/Screenshots';
 
 export default function Wdrozenia({ lang }: { lang: Lang }) {
   const c = content[lang].wdrozenia;
@@ -54,6 +55,17 @@ export default function Wdrozenia({ lang }: { lang: Lang }) {
                     </ul>
                   </div>
                 </div>
+
+                {w.screenshots && w.screenshots.length > 0 && (
+                  <Screenshots
+                    images={w.screenshots.map((s) => ({ src: s.src, alt: tt(s.alt, lang) }))}
+                    label={c.labelScreens}
+                    note={c.screensNote}
+                    closeLabel={c.screensClose}
+                    prevLabel={c.screensPrev}
+                    nextLabel={c.screensNext}
+                  />
+                )}
               </article>
             );
           })}

@@ -335,6 +335,27 @@ img { max-width: 100%; display: block; }
 .wdr__text { color: var(--text-body); line-height: 1.75; max-width: 64ch; text-wrap: pretty; }
 .wdr__tech { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
 
+/* Galeria zrzutów (dane na zrzutach są testowe) */
+.shots { border-top: 1px solid var(--border); padding: 28px clamp(28px, 4vw, 48px) clamp(28px, 4vw, 48px); }
+.shots__head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
+.shots__label { color: var(--stempel); padding-top: 0; }
+.shots__note { font-family: var(--mono); font-size: 11px; letter-spacing: 0.02em; color: var(--text-faint); }
+.shots__grid { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.shots__thumb { display: block; width: 100%; padding: 0; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--tlo); cursor: zoom-in; transition: border-color var(--dur) var(--ease); }
+.shots__thumb:hover { border-color: var(--gold-dim); }
+.shots__thumb img { width: 100%; height: auto; display: block; aspect-ratio: 3 / 2; object-fit: cover; object-position: top left; }
+
+/* Lightbox — ciemny backdrop celowo, skupia wzrok na zrzucie */
+.lightbox { position: fixed; inset: 0; background: rgba(22, 25, 27, 0.93); z-index: 999; display: flex; align-items: center; justify-content: center; padding: clamp(16px, 4vw, 48px); cursor: zoom-out; }
+.lightbox__img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: var(--radius); cursor: default; }
+.lightbox__close { position: fixed; top: 18px; right: 22px; width: 44px; height: 44px; background: none; border: none; color: #fff; font-size: 22px; line-height: 1; cursor: pointer; z-index: 1000; transition: opacity var(--dur) var(--ease); }
+.lightbox__nav { position: fixed; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: var(--radius); color: #fff; font-size: 30px; line-height: 1; cursor: pointer; transition: background var(--dur) var(--ease); }
+.lightbox__nav--prev { left: clamp(10px, 3vw, 32px); }
+.lightbox__nav--next { right: clamp(10px, 3vw, 32px); }
+.lightbox__nav:hover { background: rgba(255, 255, 255, 0.16); }
+.lightbox__close:hover { opacity: 0.7; }
+.lightbox :focus-visible { outline-color: #fff; }
+
 /* ============================================================
    About — O mnie (MARKA 2.7)
    ============================================================ */
@@ -454,4 +475,6 @@ img { max-width: 100%; display: block; }
   .proces__step { grid-template-columns: 1fr; gap: 12px; }
   .footer__inner { grid-template-columns: 1fr; gap: 32px; }
   .hero__quote { font-size: clamp(38px, 12vw, 60px); }
+  .shots__grid { grid-template-columns: 1fr; }
+  .lightbox__nav { width: 44px; height: 44px; font-size: 24px; }
 }
