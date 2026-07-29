@@ -9,9 +9,7 @@ export default function Hero({ lang }: { lang: Lang }) {
         <div className="hero__lead">
           <span className="tagline hero__eyebrow">{t.eyebrow}</span>
 
-          <h1 className="display hero__quote">
-            <span aria-hidden="true" className="hero__quote-mark">„</span>{t.quote}<span aria-hidden="true" className="hero__quote-mark">"</span>
-          </h1>
+          <h1 className="display hero__quote">{t.quote}</h1>
 
           <p className="hero__subtitle">{t.subtitle}</p>
 

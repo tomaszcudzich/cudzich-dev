@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     locale: 'pl_PL',
     type: 'website',
     // TODO: 【GRAFIKA OG 1200×630】 — po dodaniu pliku do /public odkomentuj:
-    // images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Zapytaj Marka, on wie.' }],
+    // images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Tomasz Cudzich — systemy dla małych i średnich firm' }],
   },
   twitter: {
     card: 'summary_large_image',

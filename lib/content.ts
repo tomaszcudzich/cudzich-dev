@@ -23,16 +23,16 @@ export const content = {
     },
     hero: {
       eyebrow: 'Systemy dla małych i średnich firm',
-      quote: 'Zapytaj Marka, on wie.',
+      quote: 'Aplikacje webowe zamiast Excela i papierowej ewidencji.',
       subtitle:
-        'W małych firmach najważniejszy system to zwykle pamięć jednej osoby. Buduję aplikacje, które ją zastępują — dla firm z flotą, magazynem, warsztatem i grafikiem zleceń.',
+        'Buduję systemy dla firm z flotą, magazynem, warsztatem i grafikiem zleceń — tam, gdzie kluczowy proces trzyma się na arkuszu, zeszycie albo pamięci jednej osoby.',
       cta: 'Opowiedz mi o swoim procesie',
       ctaNote: '30 minut rozmowy. Bez slajdów, bez zobowiązań. Odpowiadam tego samego dnia roboczego.',
       ctaSecondary: 'Zobacz wdrożenia',
     },
     problem: {
       eyebrow: 'Brzmi znajomo?',
-      title: 'Excel nie jest problemem. Problemem jest to, co się dzieje, kiedy Marek bierze urlop.',
+      title: 'Excel nie jest problemem. Problemem jest to, co się dzieje, kiedy tej jednej osoby nie ma.',
       points: [
         'Plik, który otwiera tylko jedna osoba, bo tylko ona wie, gdzie co jest.',
         'Przegląd, który minął, bo przypomnienie było w czyjejś głowie.',
@@ -174,16 +174,16 @@ export const content = {
     hero: {
       // EN wariant hero do wyboru w Etapie 6 — na razie draft.
       eyebrow: 'Systems for small and mid-sized businesses',
-      quote: 'Ask Mark. He knows.',
+      quote: 'Web apps instead of Excel and paper record-keeping.',
       subtitle:
-        'In small companies the most important system is usually one person’s memory. I build applications that replace it — for firms with a fleet, a warehouse, a workshop and a job schedule.',
+        'I build systems for firms with a fleet, a warehouse, a workshop and a job schedule — where the key process runs on a spreadsheet, a notebook or one person’s memory.',
       cta: 'Tell me about your process',
       ctaNote: 'A 30-minute call. No slides, no strings. I reply the same business day.',
       ctaSecondary: 'See the work',
     },
     problem: {
       eyebrow: 'Sound familiar?',
-      title: 'Excel is not the problem. The problem is what happens when Mark takes a holiday.',
+      title: 'Excel is not the problem. The problem is what happens when that one person is away.',
       points: [
         'A file only one person opens, because only they know where everything is.',
         'An inspection that lapsed, because the reminder was in someone’s head.',
