@@ -36,18 +36,18 @@ export const content = {
       items: [
         {
           num: '01',
-          title: 'Aplikacje webowe dla biznesu',
-          desc: 'Narzędzia wewnętrzne i systemy operacyjne pisane pod konkretne procesy Twojej firmy. Interfejs projektowany dla Twoich ludzi, logika dopasowana do tego, jak naprawdę działacie.',
+          title: 'Systemy operacyjne dla firm',
+          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia. Aplikacja pod Wasz konkretny proces, dostępna z każdego urządzenia — zamiast Excela i papieru.',
         },
         {
           num: '02',
-          title: 'Strony i wizytówki firmowe',
-          desc: 'Strony budowane od podstaw — szybkie, czytelne i zaprojektowane tak, żeby pracowały na Twoją markę przez lata. Żadnych gotowych szablonów, żadnych kompromisów.',
+          title: 'Narzędzia i automatyzacje',
+          desc: 'Konwertery, integracje i pojedyncze narzędzia, które zastępują żmudną, ręczną robotę. Czasem to jeden ekran, który oszczędza godziny miesięcznie.',
         },
         {
           num: '03',
           title: 'Wsparcie i podwykonawstwo',
-          desc: 'Potrzebujesz sprawdzonego inżyniera do swojego projektu? Piszę solidny, czytelny kod i dotrzymuję terminów. Działa jak rozszerzenie Twojego zespołu — bez zbędnych formalności.',
+          desc: 'Sprawdzony inżynier do Twojego projektu. Solidny, czytelny kod i dotrzymane terminy — działam jak rozszerzenie Twojego zespołu, bez zbędnych formalności.',
         },
       ],
     },
@@ -138,7 +138,7 @@ export const content = {
     contact: {
       title1: 'Zacznijmy',
       title2: 'rozmowę.',
-      desc: 'Masz pomysł na narzędzie, system do przebudowania albo stronę do dowiezienia? Napisz kilka zdań — odpowiem tego samego dnia.',
+      desc: 'Masz proces, który dziś robicie ręcznie, albo system do przebudowania? Napisz kilka zdań — odpowiem tego samego dnia roboczego.',
       links: [
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -204,18 +204,18 @@ export const content = {
       items: [
         {
           num: '01',
-          title: 'Web applications for business',
-          desc: 'Internal tools and operational systems built around the way your company actually works. Logic written for your processes, interfaces designed for your people.',
+          title: 'Operational systems for business',
+          desc: 'Records, registries, fleets, warehouses, job schedules. An app built around your specific process, available from any device — instead of Excel and paper.',
         },
         {
           num: '02',
-          title: 'Company websites',
-          desc: 'Sites built from scratch — fast, clear and designed to work for your brand for years. No page builders, no templates, no shortcuts.',
+          title: 'Tools and automation',
+          desc: 'Converters, integrations and single-purpose tools that replace tedious manual work. Sometimes it’s one screen that saves hours every month.',
         },
         {
           num: '03',
           title: 'Engineering support',
-          desc: 'Need a reliable engineer for your project? I write clean, readable code and meet deadlines. Works like an extension of your team — without the overhead.',
+          desc: 'A reliable engineer for your project. Clean, readable code and deadlines met — I work as an extension of your team, without the overhead.',
         },
       ],
     },
@@ -306,7 +306,7 @@ export const content = {
     contact: {
       title1: "Let's start",
       title2: 'a conversation.',
-      desc: 'Got an idea for a tool, a system to rebuild, or a site to ship? Drop me a few lines — I reply the same day.',
+      desc: 'Got a process you still do by hand, or a system to rebuild? Drop me a few lines — I reply the same business day.',
       links: [
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
