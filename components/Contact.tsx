@@ -120,9 +120,7 @@ export default function Contact({ lang }: ContactProps) {
               <span>{f.success}</span>
             </span>
             {status === 'error' && (
-              <span style={{ fontFamily: 'var(--mono)', fontSize: '11px', color: '#e05a5a' }}>
-                {f.error}
-              </span>
+              <span className="form__error">{f.error}</span>
             )}
           </div>
 
