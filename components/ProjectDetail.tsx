@@ -59,6 +59,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
   const t = content[lang].projects;
   const project = t.items.find((p) => p.slug === slug);
   if (!project) return null;
+  const heroShot: string | undefined = project.screenshots[0];
 
   return (
     <>
@@ -66,12 +67,12 @@ export default function ProjectDetail({ slug }: { slug: string }) {
       <main>
         {/* Hero — screenshot w ramce na ciemnym tle */}
         <div className="proj-detail__hero">
-          {project.screenshots[0] ? (
+          {heroShot ? (
             <img
-              src={project.screenshots[0]}
+              src={heroShot}
               alt={project.name}
               className="proj-detail__hero-img"
-              onClick={() => setLightbox(project.screenshots[0])}
+              onClick={() => setLightbox(heroShot)}
             />
           ) : (
             <div className="proj-detail__hero-ph">
