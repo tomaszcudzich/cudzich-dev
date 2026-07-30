@@ -3,8 +3,8 @@ export type Lang = 'pl' | 'en';
 export const content = {
   pl: {
     meta: {
-      title: 'Aplikacje i systemy webowe dla firm — Tomasz Cudzich',
-      description: 'Systemy webowe dla małych i średnich firm: floty, magazyny, warsztaty, ewidencje — zamiast Excela i papieru. Piszę kod sam, rozmawiasz bezpośrednio ze mną.',
+      title: 'Strony, sklepy i aplikacje webowe — Tomasz Cudzich',
+      description: 'Strony firmowe, sklepy internetowe i systemy na zamówienie dla małych i średnich firm. Jedna osoba: projekt, kod, wdrożenie. Rozmawiasz bezpośrednio z autorem.',
     },
     nav: {
       services: 'Usługi',
@@ -14,38 +14,43 @@ export const content = {
       contact: 'Kontakt',
     },
     hero: {
-      tagline: 'Systemy dla małych i średnich firm',
-      title1: 'Aplikacje webowe',
-      title2: 'zamiast Excela i papieru',
-      desc: 'Buduję systemy dla małych i średnich firm — floty, magazyny, warsztaty, ewidencje. Tam, gdzie kluczowy proces trzyma się dziś na arkuszu, w zeszycie albo w pamięci jednej osoby. Rozmawiasz bezpośrednio z osobą, która pisze kod.',
+      tagline: 'Dla małych i średnich firm',
+      title1: 'Strony, sklepy i systemy',
+      title2: 'robione od podstaw',
+      desc: 'Wizytówka firmowa, sklep internetowy, aplikacja do zarządzania flotą, narzędzie do jednej żmudnej czynności. Jeśli ma działać w przeglądarce, jest w moim zakresie — prowadzę projekt od pierwszej rozmowy do wdrożenia. Rozmawiasz bezpośrednio z osobą, która pisze kod.',
       cta1: 'Porozmawiajmy o projekcie',
       cta2: 'Zobacz realizacje',
       live: 'Live na produkcji',
       scroll: 'Przewiń',
     },
     stats: [
-      { num: '120', unitSm: '',  label: 'Pojazdów w jednym systemie' },
-      { num: '3',   unitSm: '',  label: 'Systemy działające na produkcji' },
+      { num: '4',   unitSm: '',  label: 'Projekty prowadzone od podstaw' },
+      { num: '120', unitSm: '',  label: 'Pojazdów w jednym z systemów' },
       { num: '1',   unitSm: '',  label: 'Osoba: projekt, kod, wdrożenie' },
       { num: '24',  unitSm: 'h', label: 'Maks. czas odpowiedzi' },
     ],
     services: {
-      tag: '01 — 03',
+      tag: '01 — 04',
       title: 'Co robię',
-      sub: 'Trzy rodzaje zleceń, które przyjmuję najczęściej — od całego systemu dla firmy po jedno narzędzie do jednego problemu.',
+      sub: 'Cztery rodzaje zleceń — od jednej strony po system, na którym stoi codzienna praca firmy. Jeśli ma działać w przeglądarce, jest w moim zakresie.',
       items: [
         {
           num: '01',
-          title: 'Systemy operacyjne dla firm',
-          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia. Aplikacja pod Wasz konkretny proces, dostępna z każdego urządzenia — zamiast Excela i papieru.',
+          title: 'Strony i sklepy internetowe',
+          desc: 'Wizytówka, strona firmowa, sklep. Od jednej strony, która ma dobrze wyglądać i szybko się otwierać, po sprzedaż online z płatnościami i integracjami. Na gotowej platformie albo napisane od podstaw — wybieramy po tym, co ma robić, nie odwrotnie.',
         },
         {
           num: '02',
+          title: 'Systemy i aplikacje na zamówienie',
+          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod Wasz konkretny proces, dostępna z każdego urządzenia — zamiast Excela i papieru.',
+        },
+        {
+          num: '03',
           title: 'Narzędzia i automatyzacje',
           desc: 'Konwertery, integracje i pojedyncze narzędzia, które zastępują żmudną, ręczną robotę. Czasem to jeden ekran, który oszczędza godziny miesięcznie.',
         },
         {
-          num: '03',
+          num: '04',
           title: 'Wsparcie i podwykonawstwo',
           desc: 'Dołączam do Twojego projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Twoim repo i Twoim standardzie, kod zostaje u Ciebie.',
         },
@@ -54,6 +59,7 @@ export const content = {
     projects: {
       tag: 'Realizacje',
       title: 'Wdrożone i działające',
+      sub: 'Cztery projekty o różnej skali — od narzędzia, które robi jedną rzecz, po system, na którym stoi codzienna praca firmy. Twojego przypadku tu nie ma? Sposób pracy jest ten sam — napisz, co ma robić.',
       viewProject: 'Zobacz projekt',
       demoBadge: 'Dane demonstracyjne',
       demoNote: 'Zrzuty ekranu pochodzą z wersji demonstracyjnej — nazwy firm i osób są wygenerowane. Wersja produkcyjna pracuje na danych klienta, których nie publikuję.',
@@ -125,13 +131,41 @@ export const content = {
       title1: 'Jedna osoba.',
       title2: 'Pełna odpowiedzialność.',
       p1: 'Każdy projekt, który przyjmuję, prowadzę osobiście — od pierwszej rozmowy przez projekt i kod, aż po wdrożenie. Jeden rozmówca z pełną odpowiedzialnością za wynik.',
-      pExp: 'Dziewięć lat przepracowałem w branży motoryzacyjnej. Dlatego kiedy mówisz o kompletach opon, przeglądach albo rozliczaniu kart paliwowych, nie musisz mi tłumaczyć podstaw — rozmowę zaczynamy od tego, co system ma faktycznie robić.',
+      pExp: 'Dziewięć lat przepracowałem w firmie z branży motoryzacyjnej — nie w software house’ie. Wiem, jak proces wygląda od środka: kto co notuje, gdzie się gubią dane i dlaczego ludzie obchodzą system, który im przeszkadza. Twoja branża nie musi być moją — muszę tylko zadać właściwe pytania, zanim cokolwiek napiszę.',
       p2: 'Pracuję nowoczesnym stackiem i korzystam z narzędzi, które przyspieszają robotę — dlatego pierwszą działającą wersję widzisz w tygodniach, a nie po kwartale. Wszystko, co idzie na produkcję, przechodzi przez moje ręce i moją odpowiedzialność.',
       p3: 'Buduję tak, żeby dało się to utrzymać: prosta logika, czytelny kod, automatyczne kopie bazy od pierwszego dnia. System ma działać też w tygodniach, w których nikt mnie o niego nie pyta.',
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
       ],
+    },
+    process: {
+      tag: 'Jak pracuję',
+      title: 'Cztery kroki, bez niespodzianek',
+      sub: 'Ten sam przebieg niezależnie od tego, czy robimy wizytówkę, sklep, czy system dla całej firmy. Zmienia się skala, nie sposób pracy.',
+      steps: [
+        {
+          num: '01',
+          title: 'Rozmowa o tym, jak jest dziś',
+          desc: 'Pokazujesz, jak robicie to teraz — arkusz, zeszyt, obecna strona, cokolwiek. Ja pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem pracy.',
+        },
+        {
+          num: '02',
+          title: 'Wersja do obejrzenia',
+          desc: 'Zamiast opisów w dokumencie dostajesz działającą wersję w przeglądarce, na Twoich realnych przypadkach. Poprawki są tanie na tym etapie, nie po wdrożeniu.',
+        },
+        {
+          num: '03',
+          title: 'Wdrożenie',
+          desc: 'Uruchomienie na produkcji, przeniesienie danych, konta dla ludzi, kopie zapasowe od pierwszego dnia. Krótkie przejście przez aplikację z osobami, które będą z niej korzystać.',
+        },
+        {
+          num: '04',
+          title: 'Przekazanie i opieka',
+          desc: 'Kod, baza i dostępy są Twoje — repozytorium mogę przenieść na Twoje konto, hasła i konfiguracja trafiają do Ciebie na piśmie. Zostaję na poprawki i rozwój, ale nie jestem warunkiem, żeby to dalej działało.',
+        },
+      ],
+      note: 'Pracuję sam, więc pytanie „co, jeśli zniknę" jest uczciwe. Dlatego wszystko stoi na standardowych, powszechnych technologiach, kod jest czytelny i udokumentowany, a Ty masz do niego pełne prawa i dostępy. Każdy inny programista może to przejąć bez archeologii.',
     },
     stack: {
       title: 'Narzędzia, którym ufam',
@@ -174,8 +208,8 @@ export const content = {
 
   en: {
     meta: {
-      title: 'Web apps and systems for small businesses — Tomasz Cudzich',
-      description: 'Web systems for small and mid-sized businesses: fleets, warehouses, workshops, records — instead of Excel and paper. I write the code myself; you talk directly to me.',
+      title: 'Websites, online stores and web apps — Tomasz Cudzich',
+      description: 'Company websites, online stores and custom systems for small and mid-sized businesses. One person: design, code, deployment. You talk directly to the author.',
     },
     nav: {
       services: 'Services',
@@ -185,38 +219,43 @@ export const content = {
       contact: 'Contact',
     },
     hero: {
-      tagline: 'Systems for small and mid-sized businesses',
-      title1: 'Web apps',
-      title2: 'instead of Excel and paper',
-      desc: 'I build systems for small and mid-sized businesses — fleets, warehouses, workshops, records. Where the key process still runs on a spreadsheet, a notebook or one person’s memory. You talk directly to the person who writes the code.',
+      tagline: 'For small and mid-sized businesses',
+      title1: 'Websites, stores and systems',
+      title2: 'built from scratch',
+      desc: 'A company website, an online store, a fleet management app, a tool for one tedious task. If it runs in a browser, it is within my scope — and I run the project from the first conversation to deployment. You talk directly to the person who writes the code.',
       cta1: "Let's talk about your project",
       cta2: 'See the work',
       live: 'Live in production',
       scroll: 'Scroll',
     },
     stats: [
-      { num: '120', unitSm: '',  label: 'Vehicles in one system' },
-      { num: '3',   unitSm: '',  label: 'Systems running in production' },
+      { num: '4',   unitSm: '',  label: 'Projects run from scratch' },
+      { num: '120', unitSm: '',  label: 'Vehicles in one of the systems' },
       { num: '1',   unitSm: '',  label: 'Person: design, code, deployment' },
       { num: '24',  unitSm: 'h', label: 'Max response time' },
     ],
     services: {
-      tag: '01 — 03',
+      tag: '01 — 04',
       title: 'What I do',
-      sub: 'The three kinds of work I take on most often — from a full system for a company to a single tool for a single problem.',
+      sub: 'Four kinds of work — from a single page to the system your daily operations run on. If it works in a browser, it is within my scope.',
       items: [
         {
           num: '01',
-          title: 'Operational systems for business',
-          desc: 'Records, registries, fleets, warehouses, job schedules. An app built around your specific process, available from any device — instead of Excel and paper.',
+          title: 'Websites and online stores',
+          desc: 'A one-pager, a company site, a store. From a single page that has to look good and load fast, to selling online with payments and integrations. On an existing platform or written from scratch — chosen by what it has to do, not the other way round.',
         },
         {
           num: '02',
+          title: 'Custom systems and applications',
+          desc: 'Records, registries, fleets, warehouses, job schedules, sign-ups. An app built around your specific process, available from any device — instead of Excel and paper.',
+        },
+        {
+          num: '03',
           title: 'Tools and automation',
           desc: 'Converters, integrations and single-purpose tools that replace tedious manual work. Sometimes it’s one screen that saves hours every month.',
         },
         {
-          num: '03',
+          num: '04',
           title: 'Engineering support',
           desc: 'I join your project as a subcontractor — taking on a specific module or an entire layer. I work in your repo and your conventions; the code stays with you.',
         },
@@ -225,6 +264,7 @@ export const content = {
     projects: {
       tag: 'Selected work',
       title: 'Deployed and running',
+      sub: 'Four projects at different scales — from a tool that does one thing to a system a company’s daily work depends on. Your case not here? The way I work is the same — tell me what it has to do.',
       viewProject: 'View project',
       demoBadge: 'Demo data',
       demoNote: 'The screenshots come from a demo build — company and person names are generated. The production version runs on client data, which I don’t publish.',
@@ -296,13 +336,41 @@ export const content = {
       title1: 'One person.',
       title2: 'Full ownership.',
       p1: 'Every project I take on, I run personally — from the first conversation through design and code to deployment. One point of contact with full accountability for the outcome.',
-      pExp: 'I spent nine years working in the automotive industry. So when you talk about tyre sets, service inspections or fuel-card billing, you don’t have to explain the basics — we start the conversation at what the system actually has to do.',
+      pExp: 'I spent nine years working inside an automotive company — not at a software house. I know what a process looks like from the inside: who writes what down, where data gets lost, and why people work around a system that gets in their way. Your industry doesn’t have to be mine — I just have to ask the right questions before I write anything.',
       p2: 'I work with a modern stack and use tools that speed the work up — which is why you see the first working version in weeks, not after a quarter. Everything that goes to production passes through my hands and my accountability.',
       p3: 'I build for maintainability: simple logic, readable code, automatic database backups from day one. The system has to keep running in the weeks when nobody asks me about it.',
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
       ],
+    },
+    process: {
+      tag: 'How I work',
+      title: 'Four steps, no surprises',
+      sub: 'The same sequence whether we build a one-pager, a store or a system for the whole company. The scale changes, the way of working doesn’t.',
+      steps: [
+        {
+          num: '01',
+          title: 'A conversation about how it works today',
+          desc: 'You show me how you do it now — the spreadsheet, the notebook, the current site, whatever it is. I keep asking until I understand it. I come back with a list of what has to happen and a price range, before any work starts.',
+        },
+        {
+          num: '02',
+          title: 'A version you can look at',
+          desc: 'Instead of descriptions in a document, you get a working version in the browser, running on your real cases. Changes are cheap at this stage, not after launch.',
+        },
+        {
+          num: '03',
+          title: 'Deployment',
+          desc: 'Going live, moving the data across, accounts for your people, backups from day one. A short walkthrough with the people who will actually use it.',
+        },
+        {
+          num: '04',
+          title: 'Handover and care',
+          desc: 'The code, the database and the access are yours — I can transfer the repository to your account, and passwords and configuration are handed over in writing. I stay on for fixes and further work, but I am not a condition for it to keep running.',
+        },
+      ],
+      note: 'I work alone, so “what if you disappear” is a fair question. That is why everything runs on standard, widely used technology, the code is readable and documented, and you hold full rights and access to it. Any other developer can take it over without archaeology.',
     },
     stack: {
       title: 'Tools I trust',

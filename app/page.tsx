@@ -6,6 +6,7 @@ import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
 import Services from '@/components/Services';
 import Projects from '@/components/Projects';
+import Process from '@/components/Process';
 import About from '@/components/About';
 import Stack from '@/components/Stack';
 import Contact from '@/components/Contact';
@@ -54,6 +55,7 @@ export default function Page() {
         <Hero lang={lang} />
         <Services lang={lang} />
         <Projects lang={lang} />
+        <Process lang={lang} />
         <About lang={lang} />
         <Stack lang={lang} />
         <Contact lang={lang} />

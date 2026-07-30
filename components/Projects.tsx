@@ -13,6 +13,7 @@ export default function Projects({ lang }: { lang: Lang }) {
             <span className="line" />
           </div>
           <h2 className="section__title">{t.title}</h2>
+          <p className="section__sub">{t.sub}</p>
         </div>
 
         <div className="proj-grid">
