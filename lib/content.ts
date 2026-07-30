@@ -9,6 +9,7 @@ export const content = {
     nav: {
       services: 'Usługi',
       work: 'Projekty',
+      process: 'Jak pracuję',
       about: 'O mnie',
       stack: 'Stack',
       contact: 'Kontakt',
@@ -214,6 +215,7 @@ export const content = {
     nav: {
       services: 'Services',
       work: 'Work',
+      process: 'How I work',
       about: 'About',
       stack: 'Stack',
       contact: 'Contact',
