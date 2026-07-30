@@ -17,6 +17,7 @@ export default function About({ lang }: { lang: Lang }) {
           </h2>
           <div className="about__copy">
             <p dangerouslySetInnerHTML={{ __html: t.p1 }} />
+            <p>{t.pExp}</p>
             <p>{t.p2}</p>
             <p>{t.p3}</p>
           </div>

@@ -125,6 +125,7 @@ export const content = {
       title1: 'Jedna osoba.',
       title2: 'Pełna odpowiedzialność.',
       p1: 'Każdy projekt, który przyjmuję, prowadzę osobiście — od pierwszej rozmowy przez projekt i kod, aż po wdrożenie. Jeden rozmówca z pełną odpowiedzialnością za wynik.',
+      pExp: 'Dziewięć lat przepracowałem w branży motoryzacyjnej. Dlatego kiedy mówisz o kompletach opon, przeglądach albo rozliczaniu kart paliwowych, nie musisz mi tłumaczyć podstaw — rozmowę zaczynamy od tego, co system ma faktycznie robić.',
       p2: 'Pracuję nowoczesnym stackiem i korzystam z narzędzi, które przyspieszają robotę — dlatego pierwszą działającą wersję widzisz w tygodniach, a nie po kwartale. Wszystko, co idzie na produkcję, przechodzi przez moje ręce i moją odpowiedzialność.',
       p3: 'Buduję tak, żeby dało się to utrzymać: prosta logika, czytelny kod, automatyczne kopie bazy od pierwszego dnia. System ma działać też w tygodniach, w których nikt mnie o niego nie pyta.',
       facts: [
@@ -295,6 +296,7 @@ export const content = {
       title1: 'One person.',
       title2: 'Full ownership.',
       p1: 'Every project I take on, I run personally — from the first conversation through design and code to deployment. One point of contact with full accountability for the outcome.',
+      pExp: 'I spent nine years working in the automotive industry. So when you talk about tyre sets, service inspections or fuel-card billing, you don’t have to explain the basics — we start the conversation at what the system actually has to do.',
       p2: 'I work with a modern stack and use tools that speed the work up — which is why you see the first working version in weeks, not after a quarter. Everything that goes to production passes through my hands and my accountability.',
       p3: 'I build for maintainability: simple logic, readable code, automatic database backups from day one. The system has to keep running in the weeks when nobody asks me about it.',
       facts: [
