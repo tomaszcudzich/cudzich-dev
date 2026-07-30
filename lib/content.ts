@@ -32,7 +32,7 @@ export const content = {
     services: {
       tag: '01 — 03',
       title: 'Co robię',
-      sub: 'Trzy obszary — jeden standard. Prowadzę każdy projekt od pierwszej rozmowy do wdrożenia na produkcję.',
+      sub: 'Trzy rodzaje zleceń, które przyjmuję najczęściej — od całego systemu dla firmy po jedno narzędzie do jednego problemu.',
       items: [
         {
           num: '01',
@@ -47,7 +47,7 @@ export const content = {
         {
           num: '03',
           title: 'Wsparcie i podwykonawstwo',
-          desc: 'Sprawdzony inżynier do Twojego projektu. Solidny, czytelny kod i dotrzymane terminy — działam jak rozszerzenie Twojego zespołu, bez zbędnych formalności.',
+          desc: 'Dołączam do Twojego projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Twoim repo i Twoim standardzie, kod zostaje u Ciebie.',
         },
       ],
     },
@@ -124,7 +124,7 @@ export const content = {
       title2: 'Pełna odpowiedzialność.',
       p1: 'Każdy projekt, który przyjmuję, prowadzę osobiście — od pierwszej rozmowy przez projekt i kod, aż po wdrożenie. Jeden rozmówca z pełną odpowiedzialnością za wynik.',
       p2: 'Pracuję z nowoczesnym stackiem i korzystam z najlepszych dostępnych narzędzi — w tym AI. Nie po to, żeby ciąć koszty, ale żeby dostarczać szybciej bez kompromisów jakościowych.',
-      p3: 'Traktuję każdy projekt jak rzemiosło: logika ma być prosta, kod czytelny, a system ma działać bez problemów przez lata.',
+      p3: 'Buduję tak, żeby dało się to utrzymać: prosta logika, czytelny kod, automatyczne kopie bazy od pierwszego dnia. System ma działać też w tygodniach, w których nikt mnie o niego nie pyta.',
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
@@ -200,7 +200,7 @@ export const content = {
     services: {
       tag: '01 — 03',
       title: 'What I do',
-      sub: 'Three areas — one standard. I run every project from the first conversation to production launch.',
+      sub: 'The three kinds of work I take on most often — from a full system for a company to a single tool for a single problem.',
       items: [
         {
           num: '01',
@@ -215,7 +215,7 @@ export const content = {
         {
           num: '03',
           title: 'Engineering support',
-          desc: 'A reliable engineer for your project. Clean, readable code and deadlines met — I work as an extension of your team, without the overhead.',
+          desc: 'I join your project as a subcontractor — taking on a specific module or an entire layer. I work in your repo and your conventions; the code stays with you.',
         },
       ],
     },
@@ -292,7 +292,7 @@ export const content = {
       title2: 'Full ownership.',
       p1: 'Every project I take on, I run personally — from the first conversation through design and code to deployment. One point of contact with full accountability for the outcome.',
       p2: 'I work with a modern stack and use the best tools available — including AI. Not to cut corners, but to deliver faster without sacrificing quality.',
-      p3: 'I treat every project as craft: simple logic, readable code, a system that runs without issues for years.',
+      p3: 'I build for maintainability: simple logic, readable code, automatic database backups from day one. The system has to keep running in the weeks when nobody asks me about it.',
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
