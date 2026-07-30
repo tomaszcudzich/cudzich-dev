@@ -24,10 +24,10 @@ export const content = {
       scroll: 'Przewiń',
     },
     stats: [
-      { num: 'Full',   unitSm: 'stack', label: 'Frontend · Backend · DB' },
-      { num: 'Custom', unitSm: '',      label: 'Każdy projekt od podstaw' },
-      { num: 'Deploy', unitSm: '',      label: 'Od projektu do produkcji' },
-      { num: '24',     unitSm: 'h',     label: 'Czas odpowiedzi' },
+      { num: '120', unitSm: '',  label: 'Pojazdów w jednym systemie' },
+      { num: '3',   unitSm: '',  label: 'Systemy działające na produkcji' },
+      { num: '1',   unitSm: '',  label: 'Osoba: projekt, kod, wdrożenie' },
+      { num: '24',  unitSm: 'h', label: 'Maks. czas odpowiedzi' },
     ],
     services: {
       tag: '01 — 03',
@@ -138,7 +138,7 @@ export const content = {
     contact: {
       title1: 'Zacznijmy',
       title2: 'rozmowę.',
-      desc: 'Masz proces, który dziś robicie ręcznie, albo system do przebudowania? Napisz kilka zdań — odpowiem tego samego dnia roboczego.',
+      desc: 'Masz proces, który dziś robicie ręcznie, albo system do przebudowania? Napisz kilka zdań — odpowiadam w ciągu 24 godzin w dni robocze.',
       links: [
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -192,10 +192,10 @@ export const content = {
       scroll: 'Scroll',
     },
     stats: [
-      { num: 'Full',   unitSm: 'stack', label: 'Frontend · Backend · DB' },
-      { num: 'Custom', unitSm: '',      label: 'Every project from scratch' },
-      { num: 'Deploy', unitSm: '',      label: 'Concept to production' },
-      { num: '24',     unitSm: 'h',     label: 'Response time' },
+      { num: '120', unitSm: '',  label: 'Vehicles in one system' },
+      { num: '3',   unitSm: '',  label: 'Systems running in production' },
+      { num: '1',   unitSm: '',  label: 'Person: design, code, deployment' },
+      { num: '24',  unitSm: 'h', label: 'Max response time' },
     ],
     services: {
       tag: '01 — 03',
@@ -306,7 +306,7 @@ export const content = {
     contact: {
       title1: "Let's start",
       title2: 'a conversation.',
-      desc: 'Got a process you still do by hand, or a system to rebuild? Drop me a few lines — I reply the same business day.',
+      desc: 'Got a process you still do by hand, or a system to rebuild? Drop me a few lines — I reply within 24 hours on business days.',
       links: [
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
