@@ -10,6 +10,7 @@ export const content = {
       services: 'Usługi',
       work: 'Projekty',
       process: 'Jak pracuję',
+      pricing: 'Cennik',
       about: 'O mnie',
       stack: 'Stack',
       contact: 'Kontakt',
@@ -168,6 +169,44 @@ export const content = {
       ],
       note: 'Pracuję sam, więc pytanie „co, jeśli zniknę" jest uczciwe. Dlatego wszystko stoi na standardowych, powszechnych technologiach, kod jest czytelny i udokumentowany, a Ty masz do niego pełne prawa i dostępy. Każdy inny programista może to przejąć bez archeologii.',
     },
+    pricing: {
+      tag: 'Cennik',
+      title: 'Żebyś wiedział, czy rozmawiamy o tej samej skali',
+      sub: 'Nie sprzedaję gotowca, więc każda wycena jest inna. Ale nie lubię, kiedy o cenę trzeba dopytywać — poniżej punkt wyjścia i to, co za nim stoi.',
+      items: [
+        {
+          name: 'Narzędzie i automatyzacja',
+          price: 'od 3 000 zł',
+          scope: 'Jeden proces: import plików, przeliczenie, eksport gotowego zestawienia. Działa w przeglądarce, realizacja w dniach, nie tygodniach.',
+        },
+        {
+          name: 'System dla firmy',
+          price: 'od 15 000 zł',
+          scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie na produkcji i przejście przez aplikację z Waszym zespołem.',
+        },
+        {
+          name: 'Strona firmowa',
+          price: 'od 4 000 zł',
+          scope: 'Do pięciu podstron, teksty na podstawie rozmowy, formularz kontaktowy, klauzula RODO, wdrożenie razem z domeną i certyfikatem.',
+        },
+        {
+          name: 'Sklep internetowy',
+          price: 'wycena po rozmowie',
+          scope: 'Zakres bywa zbyt różny, żeby podać uczciwe „od" — sklep na gotowej platformie i sklep pisany od podstaw to dwa różne światy. Widełki dostajesz na pierwszej rozmowie, przed jakąkolwiek pracą.',
+        },
+        {
+          name: 'Podwykonawstwo',
+          price: '170–200 zł / h',
+          scope: 'Rozliczenie godzinowe, praca w Twoim repozytorium i Twoim standardzie. Dla firm i innych wykonawców.',
+        },
+        {
+          name: 'Opieka po wdrożeniu',
+          price: 'od 400 zł / mc',
+          scope: 'Monitoring, kopie zapasowe, aktualizacje i drobne poprawki w ramach godziny miesięcznie. Opcjonalna — system ma działać także bez niej.',
+        },
+      ],
+      note: 'Kwoty są netto i są punktem wyjścia, nie widełkami „do". Na koszt wpływa liczba procesów, integracje z tym, co już macie, i to, czy trzeba przenieść dane ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena — bezpłatnie, bez zobowiązania.',
+    },
     stack: {
       title: 'Narzędzia, którym ufam',
       label: 'Stack technologiczny',
@@ -216,6 +255,7 @@ export const content = {
       services: 'Services',
       work: 'Work',
       process: 'How I work',
+      pricing: 'Pricing',
       about: 'About',
       stack: 'Stack',
       contact: 'Contact',
@@ -373,6 +413,44 @@ export const content = {
         },
       ],
       note: 'I work alone, so “what if you disappear” is a fair question. That is why everything runs on standard, widely used technology, the code is readable and documented, and you hold full rights and access to it. Any other developer can take it over without archaeology.',
+    },
+    pricing: {
+      tag: 'Pricing',
+      title: 'So you know whether we’re talking about the same scale',
+      sub: 'I don’t sell an off-the-shelf product, so every quote is different. But I don’t like it when you have to ask for a price — here is the starting point and what stands behind it.',
+      items: [
+        {
+          name: 'Tool and automation',
+          price: 'from 3,000 PLN',
+          scope: 'One process: file import, processing, export of a finished report. Runs in the browser, delivered in days rather than weeks.',
+        },
+        {
+          name: 'System for a company',
+          price: 'from 15,000 PLN',
+          scope: 'Records, change history, accounts with permissions, reports, automatic database backups, deployment to production and a walkthrough with your team.',
+        },
+        {
+          name: 'Company website',
+          price: 'from 4,000 PLN',
+          scope: 'Up to five pages, copy based on our conversation, contact form, GDPR notice, deployment together with the domain and certificate.',
+        },
+        {
+          name: 'Online store',
+          price: 'quoted after a call',
+          scope: 'The scope varies too much for an honest “from” — a store on an existing platform and one written from scratch are two different worlds. You get a range on the first call, before any work starts.',
+        },
+        {
+          name: 'Engineering support',
+          price: '170–200 PLN / h',
+          scope: 'Billed hourly, working in your repository and your conventions. For companies and for other contractors.',
+        },
+        {
+          name: 'Post-launch care',
+          price: 'from 400 PLN / mo',
+          scope: 'Monitoring, backups, updates and small fixes within one hour per month. Optional — the system has to run without it too.',
+        },
+      ],
+      note: 'Amounts are net and are a starting point, not a cap. The cost depends on the number of processes, integrations with what you already run, and whether data has to be migrated from an older solution. The first conversation and an initial estimate are free, with no obligation.',
     },
     stack: {
       title: 'Tools I trust',
