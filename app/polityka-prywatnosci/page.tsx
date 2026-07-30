@@ -14,12 +14,13 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 29 lipca 2026</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 30 lipca 2026</p>
 
         {/*
-          Placeholdery wypełnione. Dokument jest szkieletem przygotowanym jako
-          punkt wyjścia — przed publikacją zalecany przegląd przez prawnika /
-          specjalistę RODO, zwłaszcza przy dodaniu nowych usług lub analityki.
+          Dokument jest szkieletem przygotowanym jako punkt wyjścia — przed
+          publikacją zalecany przegląd przez prawnika / specjalistę RODO.
+          2026-07-30: dopisana analityka bezciasteczkowa (Vercel Web Analytics)
+          oraz informacja o przekazywaniu źródła wejścia razem z formularzem.
         */}
 
         <section className="legal__section">
@@ -42,6 +43,15 @@ export default function Page() {
             imię, nazwę firmy, adres e-mail oraz treść wiadomości. Przetwarzam je w jednym
             celu — żeby odpowiedzieć na Twoje zapytanie i, jeśli zdecydujesz się na
             współpracę, przygotować ofertę.
+          </p>
+          <p>
+            Razem z wiadomością z formularza otrzymuję informację o źródle wejścia na stronę
+            — czyli parametry kampanii z linku (jeśli link je zawierał) albo domenę, z której
+            do mnie trafiłeś. Służy to wyłącznie do oceny, które działania informacyjne mają sens.
+          </p>
+          <p>
+            Niezależnie od formularza zbierane są zbiorcze statystyki odwiedzin — opisane
+            w punkcie 7.
           </p>
           <p>Nie profiluję użytkowników i nie podejmuję wobec nich decyzji w sposób zautomatyzowany.</p>
         </section>
@@ -73,8 +83,9 @@ export default function Page() {
               wysłana formularzem przechodzi przez serwery tego dostawcy.
             </li>
             <li>
-              <strong>Vercel</strong> — hosting strony. Dostawca przetwarza techniczne logi
-              dostępowe (m.in. adres IP, typ przeglądarki).
+              <strong>Vercel</strong> — hosting strony oraz statystyki odwiedzin
+              (Vercel Web Analytics). Dostawca przetwarza techniczne logi dostępowe
+              (m.in. adres IP, typ przeglądarki) oraz zbiorcze dane o ruchu.
             </li>
             <li>
               <strong>Apple (iCloud Mail)</strong> — obsługa poczty. Korespondencja
@@ -109,15 +120,26 @@ export default function Page() {
         </section>
 
         <section className="legal__section">
-          <h2>7. Pliki cookies</h2>
+          <h2>7. Pliki cookies i statystyki odwiedzin</h2>
           <p>
-            Serwis nie korzysta z narzędzi analitycznych ani z cookies marketingowych
-            i nie śledzi użytkowników. Zapisuje wyłącznie Twój wybór języka w pamięci
-            przeglądarki (localStorage), co jest niezbędne do działania strony.
+            Serwis <strong>nie zapisuje na Twoim urządzeniu plików cookies</strong> — ani
+            własnych, ani analitycznych, ani marketingowych. W pamięci przeglądarki
+            (localStorage) zapisywany jest wyłącznie Twój wybór języka, co jest niezbędne
+            do działania strony.
           </p>
           <p>
-            Jeśli w przyszłości dodane zostaną narzędzia analityczne, ta sekcja
-            zostanie zaktualizowana, a w razie potrzeby pojawi się baner zgody.
+            Do zliczania odwiedzin korzystam z <strong>Vercel Web Analytics</strong> — narzędzia
+            działającego bez plików cookies i bez identyfikowania poszczególnych osób. Zbierane
+            są dane zbiorcze: liczba wyświetleń, adres odwiedzanej podstrony, kraj, rodzaj
+            urządzenia i źródło wejścia. Nie tworzę profili, nie łączę tych danych z Twoją
+            osobą i nie śledzę Cię na innych stronach.
+          </p>
+          <p>
+            Podstawą prawną jest art. 6 ust. 1 lit. f RODO — prawnie uzasadniony interes
+            polegający na prowadzeniu statystyki odwiedzin i utrzymaniu serwisu. Ponieważ
+            narzędzie nie zapisuje żadnych informacji na Twoim urządzeniu, jego działanie
+            nie wymaga Twojej zgody ani banera cookies. Wobec tego przetwarzania możesz
+            wnieść sprzeciw, pisząc na adres podany w punkcie 1.
           </p>
         </section>
 
