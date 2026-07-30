@@ -3,8 +3,8 @@ export type Lang = 'pl' | 'en';
 export const content = {
   pl: {
     meta: {
-      title: 'Tomasz Cudzich — Software Engineer',
-      description: 'Projektuję i wdrażam precyzyjne aplikacje webowe. Rozmawiasz bezpośrednio z osobą, która pisze kod.',
+      title: 'Aplikacje i systemy webowe dla firm — Tomasz Cudzich',
+      description: 'Systemy webowe dla małych i średnich firm: floty, magazyny, warsztaty, ewidencje — zamiast Excela i papieru. Piszę kod sam, rozmawiasz bezpośrednio ze mną.',
     },
     nav: {
       services: 'Usługi',
@@ -171,8 +171,8 @@ export const content = {
 
   en: {
     meta: {
-      title: 'Tomasz Cudzich — Software Engineer',
-      description: 'I design and build precise web applications. You talk directly to the person writing the code.',
+      title: 'Web apps and systems for small businesses — Tomasz Cudzich',
+      description: 'Web systems for small and mid-sized businesses: fleets, warehouses, workshops, records — instead of Excel and paper. I write the code myself; you talk directly to me.',
     },
     nav: {
       services: 'Services',

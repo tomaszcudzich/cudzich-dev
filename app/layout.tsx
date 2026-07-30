@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
-const title = 'Tomasz Cudzich — Software Engineer';
-const description = 'Buduję precyzyjne aplikacje webowe dla polskich przedsiębiorstw. Jednoosobowa firma B2B — pełna odpowiedzialność, bez pośredników.';
+const title = 'Aplikacje i systemy webowe dla firm — Tomasz Cudzich';
+const description = 'Systemy webowe dla małych i średnich firm: floty, magazyny, warsztaty, ewidencje — zamiast Excela i papieru. Piszę kod sam, rozmawiasz bezpośrednio ze mną.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
