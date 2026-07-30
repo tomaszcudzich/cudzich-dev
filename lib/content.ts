@@ -217,6 +217,7 @@ export const content = {
       title2: 'rozmowę.',
       desc: 'Masz proces, który dziś robicie ręcznie, albo system do przebudowania? Napisz kilka zdań — odpowiadam w ciągu 24 godzin w dni robocze.',
       links: [
+        { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
@@ -242,6 +243,8 @@ export const content = {
       loc: 'Software Engineer',
       company: 'Tomasz Cudzich',
       legal: 'NIP 9452256748 · Marsów 95, 34-600 Limanowa',
+      phone: '664 962 979',
+      phoneHref: 'tel:+48664962979',
       privacy: 'Polityka prywatności',
     },
   },
@@ -462,6 +465,7 @@ export const content = {
       title2: 'a conversation.',
       desc: 'Got a process you still do by hand, or a system to rebuild? Drop me a few lines — I reply within 24 hours on business days.',
       links: [
+        { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
         { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
@@ -487,6 +491,8 @@ export const content = {
       loc: 'Software Engineer',
       company: 'Tomasz Cudzich',
       legal: 'VAT ID 9452256748 · Marsów 95, 34-600 Limanowa',
+      phone: '+48 664 962 979',
+      phoneHref: 'tel:+48664962979',
       privacy: 'Privacy Policy',
     },
   },

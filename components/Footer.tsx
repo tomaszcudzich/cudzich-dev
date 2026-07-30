@@ -16,6 +16,7 @@ export default function Footer({ lang }: { lang: Lang }) {
 
       <div className="wrap footer__legal">
         <span className="footer__legal-line">{t.legal}</span>
+        <a className="footer__legal-link" href={t.phoneHref}>{t.phone}</a>
         <Link className="footer__legal-link" href="/polityka-prywatnosci">{t.privacy}</Link>
       </div>
     </footer>
