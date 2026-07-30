@@ -285,7 +285,7 @@ img { max-width: 100%; display: block; }
 .stats-grid { display: grid; grid-template-columns: 1fr 1fr; }
 .stat { border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 30px 28px 26px; transition: background var(--dur) var(--ease); }
 .stat:hover { background: var(--surface); }
-.stat__num { font-family: var(--serif); font-weight: 300; font-size: clamp(46px, 4vw, 58px); line-height: 1; color: var(--gold); letter-spacing: -0.01em; display: flex; align-items: baseline; gap: 6px; }
+.stat__num { font-family: var(--mono); font-weight: 300; font-size: clamp(40px, 3.2vw, 48px); line-height: 1; color: var(--gold); letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 6px; }
 .stat__num .unit-sm { font-size: 0.42em; color: var(--text-dim); font-family: var(--mono); letter-spacing: 0; }
 .stat__label { margin-top: 14px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-dim); }
 .live-badge { display: inline-flex; align-items: center; gap: 11px; margin-top: 26px; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--text-dim); }
@@ -362,7 +362,7 @@ img { max-width: 100%; display: block; }
 .proj-detail__aside { border-top: 1px solid var(--border); padding-top: 40px; }
 .proj-detail__stats { display: flex; flex-direction: column; gap: 0; margin-bottom: 48px; }
 .proj-detail__stat { padding: 24px 0; border-bottom: 1px solid var(--border); }
-.proj-detail__stat .n { font-family: var(--serif); font-weight: 300; font-size: clamp(40px, 4vw, 58px); line-height: 1; color: var(--gold); }
+.proj-detail__stat .n { font-family: var(--mono); font-weight: 300; font-size: clamp(32px, 2.8vw, 42px); line-height: 1.05; color: var(--gold); letter-spacing: -0.02em; }
 .proj-detail__stat .l { margin-top: 10px; font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-dim); display: block; }
 .proj-detail__pills-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-faint); margin-bottom: 16px; }
 .proj-detail__screens { margin-bottom: 80px; }
