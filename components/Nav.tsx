@@ -24,6 +24,8 @@ export default function Nav({ lang, onLangChange, prefix = '' }: NavProps) {
   const links = [
     { href: `${prefix}#uslugi`,  label: t.services },
     { href: `${prefix}#projekty`, label: t.work },
+    { href: `${prefix}#jak-pracuje`, label: t.process },
+    { href: `${prefix}#cennik`, label: t.pricing },
     { href: `${prefix}#o-mnie`,  label: t.about },
     { href: `${prefix}#stack`,   label: t.stack },
     { href: `${prefix}#kontakt`, label: t.contact },

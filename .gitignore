@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Wewnętrzne dokumenty robocze — zawierają dane klientów i ustalenia biznesowe.
+# Zostają lokalnie, nie trafiają do publicznego repozytorium.
+MARKA.md
+PROMPT-CLAUDE-CODE.md
+INWENTARZ.md

@@ -1,16 +1,28 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
+import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
+const title = 'Strony, sklepy i aplikacje webowe — Tomasz Cudzich';
+const description = 'Strony firmowe, sklepy internetowe i systemy na zamówienie dla małych i średnich firm. Jedna osoba: projekt, kod, wdrożenie. Rozmawiasz bezpośrednio z autorem.';
+
 export const metadata: Metadata = {
-  title: 'Tomasz Cudzich — Software Engineer',
-  description: 'Buduję precyzyjne aplikacje webowe dla polskich przedsiębiorstw. Jednoosobowa firma B2B — pełna odpowiedzialność, bez pośredników.',
+  metadataBase: new URL(SITE_URL),
+  title,
+  description,
+  alternates: { canonical: '/' },
   openGraph: {
-    title: 'Tomasz Cudzich — Software Engineer',
-    description: 'Precyzyjne aplikacje webowe szyte na miarę.',
-    url: 'https://cudzich.dev',
+    title,
+    description,
+    url: SITE_URL,
     siteName: 'Tomasz Cudzich',
     locale: 'pl_PL',
     type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
   },
 };
 
@@ -25,7 +37,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Statystyki odwiedzin bez plików cookies — patrz /polityka-prywatnosci */}
+        <Analytics />
+      </body>
     </html>
   );
 }

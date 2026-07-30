@@ -1,9 +1,10 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
+import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
 
-// Po rejestracji na formspree.io wstaw swój form ID:
+// Formspree — potwierdzony, dostarczalność przetestowana ręcznie (2026-07).
 const FORMSPREE_ID = 'mzdqvpoz';
 
 interface ContactProps {
@@ -18,6 +19,24 @@ export default function Contact({ lang }: ContactProps) {
   const formRef = useRef<HTMLFormElement>(null);
 
   const [focused, setFocused] = useState<Record<string, boolean>>({});
+
+  // Skąd przyszło zapytanie — trafia do treści maila, żeby było wiadomo,
+  // czy kontakt jest z wysłanej oferty, z wyszukiwarki, czy bezpośredni.
+  const [source, setSource] = useState('');
+
+  useEffect(() => {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const utm = ['utm_source', 'utm_medium', 'utm_campaign']
+        .map((k) => params.get(k))
+        .filter(Boolean)
+        .join(' / ');
+      const host = document.referrer ? new URL(document.referrer).hostname : '';
+      setSource([utm, host && `z: ${host}`].filter(Boolean).join(' | ') || 'wejscie bezposrednie');
+    } catch {
+      setSource('nieznane');
+    }
+  }, []);
 
   const handleFocus = (name: string) => setFocused((s) => ({ ...s, [name]: true }));
   const handleBlur = (name: string, value: string) => {
@@ -109,6 +128,18 @@ export default function Contact({ lang }: ContactProps) {
             );
           })}
 
+          {/* Honeypot — Formspree odrzuca zgłoszenie, jeśli boty wypełnią to pole */}
+          <input
+            type="text"
+            name="_gotcha"
+            tabIndex={-1}
+            autoComplete="off"
+            aria-hidden="true"
+            style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+          />
+          <input type="hidden" name="_subject" value="Zapytanie ze strony tomaszcudzich.pl" />
+          <input type="hidden" name="zrodlo" value={source} />
+
           <div className="form__actions">
             <button className="btn btn--gold" type="submit" disabled={status === 'sending'}>
               {status === 'sending' ? '...' : f.send}
@@ -124,6 +155,12 @@ export default function Contact({ lang }: ContactProps) {
               </span>
             )}
           </div>
+
+          <p className="form__rodo">
+            {t.rodo.before}
+            <Link href="/polityka-prywatnosci">{t.rodo.linkLabel}</Link>
+            {t.rodo.after}
+          </p>
         </form>
       </div>
     </section>

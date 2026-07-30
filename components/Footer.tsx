@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
 
 export default function Footer({ lang }: { lang: Lang }) {
@@ -11,6 +12,12 @@ export default function Footer({ lang }: { lang: Lang }) {
           <span className="footer__diamond"><span>TC</span></span>
         </span>
         <span className="footer__c">{t.loc}</span>
+      </div>
+
+      <div className="wrap footer__legal">
+        <span className="footer__legal-line">{t.legal}</span>
+        <a className="footer__legal-link" href={t.phoneHref}>{t.phone}</a>
+        <Link className="footer__legal-link" href="/polityka-prywatnosci">{t.privacy}</Link>
       </div>
     </footer>
   );

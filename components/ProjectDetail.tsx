@@ -59,6 +59,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
   const t = content[lang].projects;
   const project = t.items.find((p) => p.slug === slug);
   if (!project) return null;
+  const heroShot: string | undefined = project.screenshots[0];
 
   return (
     <>
@@ -66,13 +67,16 @@ export default function ProjectDetail({ slug }: { slug: string }) {
       <main>
         {/* Hero — screenshot w ramce na ciemnym tle */}
         <div className="proj-detail__hero">
-          {project.screenshots[0] ? (
-            <img
-              src={project.screenshots[0]}
-              alt={project.name}
-              className="proj-detail__hero-img"
-              onClick={() => setLightbox(project.screenshots[0])}
-            />
+          {heroShot ? (
+            <figure className="proj-detail__hero-fig">
+              <img
+                src={heroShot}
+                alt={project.name}
+                className="proj-detail__hero-img"
+                onClick={() => setLightbox(heroShot)}
+              />
+              <figcaption className="proj-detail__hero-cap">{t.demoNote}</figcaption>
+            </figure>
           ) : (
             <div className="proj-detail__hero-ph">
               <span className="proj-detail__hero-name">{project.name}</span>
@@ -127,7 +131,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           {project.screenshots.length > 0 && (
             <div className="proj-detail__screens reveal">
               <p className="proj-detail__pills-label" style={{ marginBottom: '24px' }}>
-                {lang === 'pl' ? 'Screenshoty' : 'Screenshots'}
+                {lang === 'pl' ? 'Screenshoty' : 'Screenshots'} · {t.demoBadge}
               </p>
               <div className="proj-detail__screens-grid">
                 {project.screenshots.map((src, i) => (
