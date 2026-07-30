@@ -68,12 +68,15 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         {/* Hero — screenshot w ramce na ciemnym tle */}
         <div className="proj-detail__hero">
           {heroShot ? (
-            <img
-              src={heroShot}
-              alt={project.name}
-              className="proj-detail__hero-img"
-              onClick={() => setLightbox(heroShot)}
-            />
+            <figure className="proj-detail__hero-fig">
+              <img
+                src={heroShot}
+                alt={project.name}
+                className="proj-detail__hero-img"
+                onClick={() => setLightbox(heroShot)}
+              />
+              <figcaption className="proj-detail__hero-cap">{t.demoNote}</figcaption>
+            </figure>
           ) : (
             <div className="proj-detail__hero-ph">
               <span className="proj-detail__hero-name">{project.name}</span>
@@ -128,7 +131,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
           {project.screenshots.length > 0 && (
             <div className="proj-detail__screens reveal">
               <p className="proj-detail__pills-label" style={{ marginBottom: '24px' }}>
-                {lang === 'pl' ? 'Screenshoty' : 'Screenshots'}
+                {lang === 'pl' ? 'Screenshoty' : 'Screenshots'} · {t.demoBadge}
               </p>
               <div className="proj-detail__screens-grid">
                 {project.screenshots.map((src, i) => (

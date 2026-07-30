@@ -55,6 +55,8 @@ export const content = {
       tag: 'Realizacje',
       title: 'Wdrożone i działające',
       viewProject: 'Zobacz projekt',
+      demoBadge: 'Dane demonstracyjne',
+      demoNote: 'Zrzuty ekranu pochodzą z wersji demonstracyjnej — nazwy firm i osób są wygenerowane. Wersja produkcyjna pracuje na danych klienta, których nie publikuję.',
       items: [
         {
           slug: 'magazyn-opon',
@@ -223,6 +225,8 @@ export const content = {
       tag: 'Selected work',
       title: 'Deployed and running',
       viewProject: 'View project',
+      demoBadge: 'Demo data',
+      demoNote: 'The screenshots come from a demo build — company and person names are generated. The production version runs on client data, which I don’t publish.',
       items: [
         {
           slug: 'magazyn-opon',

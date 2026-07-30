@@ -25,7 +25,10 @@ export default function Projects({ lang }: { lang: Lang }) {
             >
               <div className="proj-card__thumb">
                 {project.screenshots[0] ? (
-                  <img src={project.screenshots[0]} alt={project.name} />
+                  <>
+                    <img src={project.screenshots[0]} alt={project.name} />
+                    <span className="demo-badge">{t.demoBadge}</span>
+                  </>
                 ) : (
                   <div className="proj-card__ph">
                     <span className="proj-card__ph-name">{project.name}</span>
