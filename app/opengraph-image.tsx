@@ -4,7 +4,7 @@ import { ImageResponse } from 'next/og';
 // Generowana z kodu, żeby nie trzymać osobnego pliku graficznego w repo.
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
-export const alt = 'Tomasz Cudzich — systemy dla firm, które przerosły arkusz kalkulacyjny';
+export const alt = 'Tomasz Cudzich — systemy, strony i sklepy dla firm';
 
 const GOLD = '#C9A84C';
 const BG = '#0A0A0A';
@@ -36,11 +36,11 @@ export default function Image() {
 
         {/* środek: obietnica */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <div style={{ fontSize: 62, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
-            Systemy dla firm, które
+          <div style={{ fontSize: 66, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
+            Systemy, strony i sklepy —
           </div>
-          <div style={{ fontSize: 62, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
-            przerosły arkusz kalkulacyjny
+          <div style={{ fontSize: 66, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
+            robię je sam
           </div>
         </div>
 

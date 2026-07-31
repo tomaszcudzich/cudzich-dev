@@ -1,9 +1,10 @@
 export type Lang = 'pl' | 'en';
 
 /**
- * Wersja polska jest pisana konsekwentnie w formie „Państwo".
- * Przy dodawaniu tekstów NIE mieszać z formą „Ty" — mieszanie form
- * jest gorsze w odbiorze niż którakolwiek z nich osobno.
+ * Wersja polska jest pisana konsekwentnie w formie „Ty", powściągliwie:
+ * pełne zdania, bez luzu i slangu, z minimalną liczbą bezpośrednich zwrotów
+ * (tam gdzie się da — bezosobowo). NIE mieszać z „Państwo" ani z „Wy" —
+ * mieszanie form jest gorsze w odbiorze niż którakolwiek z nich osobno.
  */
 export const content = {
   pl: {
@@ -22,11 +23,11 @@ export const content = {
     },
     hero: {
       tagline: 'Dla małych i średnich firm',
-      title1: 'Systemy dla firm, które',
-      title2: 'przerosły arkusz kalkulacyjny',
+      title1: 'Systemy, strony i sklepy —',
+      title2: 'robię je sam',
       desc: 'Ewidencje, floty, magazyny, zlecenia, rejestracje — wszędzie tam, gdzie proces przestał mieścić się w Excelu, mailach i notatkach. Projektuję i wdrażam aplikacje webowe dla małych i średnich firm, realizuję również strony firmowe i sklepy. Każdy projekt prowadzę osobiście, od zebrania wymagań po wdrożenie produkcyjne.',
-      cta1: 'Proszę opisać swój proces',
-      cta2: 'Realizacje',
+      cta1: 'Opisz swój proces',
+      cta2: 'Zobacz realizacje',
       live: 'Live na produkcji',
       scroll: 'Przewiń',
     },
@@ -38,7 +39,7 @@ export const content = {
         {
           num: '01',
           title: 'Systemy i aplikacje na zamówienie',
-          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod Państwa konkretny proces, dostępna z każdego urządzenia — zamiast arkusza i papieru.',
+          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod konkretny proces w firmie, dostępna z każdego urządzenia — zamiast arkusza i papieru.',
         },
         {
           num: '02',
@@ -53,14 +54,14 @@ export const content = {
         {
           num: '04',
           title: 'Wsparcie i podwykonawstwo',
-          desc: 'Dołączam do Państwa projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Państwa repozytorium i Państwa standardzie, kod zostaje u Państwa.',
+          desc: 'Dołączam do projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Twoim repozytorium i Twoim standardzie, kod zostaje u Ciebie.',
         },
       ],
     },
     projects: {
       tag: 'Realizacje',
       title: 'Wdrożone i działające',
-      sub: 'Cztery projekty o różnej skali — od narzędzia, które robi jedną rzecz, po system obsługujący całe wydarzenie. Państwa przypadku tu nie ma? Sposób pracy pozostaje ten sam.',
+      sub: 'Cztery projekty o różnej skali — od narzędzia, które robi jedną rzecz, po system obsługujący całe wydarzenie. Twojego przypadku tu nie ma? Sposób pracy pozostaje ten sam.',
       viewProject: 'Zobacz projekt',
       demoBadge: 'Dane zastępcze',
       demoNote: 'Zrzuty ekranu prezentują dane zastępcze — nazwy firm i osób są wygenerowane. Wersja produkcyjna pracuje na danych klienta, których nie publikuję.',
@@ -130,8 +131,8 @@ export const content = {
       title2: 'nie tylko techniczne',
       paras: [
         'Zanim zacząłem tworzyć oprogramowanie, przez ponad siedem lat pracowałem w sprzedaży i administracji — w firmach z branży motoryzacyjnej i energetycznej. Nadzorowałem flotę pojazdów, prowadziłem ewidencję kosztów i fakturowanie.',
-        'Proces, który chcą Państwo uporządkować, prawdopodobnie kiedyś prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima albo w systemie CRM, który nie był do tego przeznaczony. Wiem, w których miejscach takie rozwiązania zawodzą i dlaczego pracownicy omijają system, który im przeszkadza.',
-        'Państwa branży nie znam i nie będę tego udawał. Rozpoznaję natomiast moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
+        'Proces, który chcesz uporządkować, prawdopodobnie kiedyś prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima albo w systemie CRM, który nie był do tego przeznaczony. Wiem, w których miejscach takie rozwiązania zawodzą i dlaczego pracownicy omijają system, który im przeszkadza.',
+        'Twojej branży nie znam i nie będę tego udawał. Rozpoznaję natomiast moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
         'Pierwszą działającą wersję przedstawiam w ciągu kilku tygodni, nie kwartałów. Pracuję nad jednym projektem jednocześnie i nie przekazuję go dalej — wszystko, co trafia na produkcję, przechodzi przez moje ręce.',
       ],
       facts: [
@@ -147,12 +148,12 @@ export const content = {
         {
           num: '01',
           title: 'Rozmowa o tym, jak jest dziś',
-          desc: 'Pokazują mi Państwo, jak wygląda to teraz — arkusz, zeszyt, obecna strona, cokolwiek jest w użyciu. Pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem prac.',
+          desc: 'Pokazujesz mi, jak wygląda to teraz — arkusz, zeszyt, obecna strona, cokolwiek jest w użyciu. Pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem prac.',
         },
         {
           num: '02',
           title: 'Wersja do obejrzenia',
-          desc: 'Zamiast opisów w dokumencie otrzymują Państwo działającą wersję w przeglądarce, na własnych, realnych przypadkach. Poprawki na tym etapie są tanie — po wdrożeniu przestają być.',
+          desc: 'Zamiast opisów w dokumencie dostajesz działającą wersję w przeglądarce, na własnych, realnych przypadkach. Poprawki na tym etapie są tanie — po wdrożeniu przestają być.',
         },
         {
           num: '03',
@@ -162,7 +163,7 @@ export const content = {
         {
           num: '04',
           title: 'Przekazanie i opieka',
-          desc: 'Kod, baza danych i dostępy pozostają Państwa własnością. Repozytorium przenoszę na wskazane konto, hasła i konfigurację przekazuję na piśmie. Rozwiązanie opiera się na powszechnie stosowanych technologiach, dzięki czemu działa niezależnie ode mnie, a jego przejęcie przez innego programistę nie wymaga dodatkowej pracy. Pozostaję do dyspozycji przy rozwoju i poprawkach, ale nie jestem warunkiem działania systemu.',
+          desc: 'Kod, baza danych i dostępy pozostają Twoją własnością. Repozytorium przenoszę na wskazane konto, hasła i konfigurację przekazuję na piśmie. Rozwiązanie opiera się na powszechnie stosowanych technologiach, dzięki czemu działa niezależnie ode mnie, a jego przejęcie przez innego programistę nie wymaga dodatkowej pracy. Pozostaję do dyspozycji przy rozwoju i poprawkach, ale nie jestem warunkiem działania systemu.',
         },
       ],
     },
@@ -192,7 +193,7 @@ export const content = {
             {
               name: 'System dla firmy',
               price: 'od 15 000 zł',
-              scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie produkcyjne i przejście przez aplikację z Państwa zespołem.',
+              scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie produkcyjne i przejście przez aplikację z zespołem, który będzie z niej korzystać.',
             },
           ],
         },
@@ -202,7 +203,7 @@ export const content = {
             {
               name: 'Podwykonawstwo',
               price: '170–200 zł / h',
-              scope: 'Rozliczenie godzinowe, praca w Państwa repozytorium i Państwa standardzie. Dla firm i innych wykonawców.',
+              scope: 'Rozliczenie godzinowe, praca w Twoim repozytorium i Twoim standardzie. Dla firm i innych wykonawców.',
             },
             {
               name: 'Opieka po wdrożeniu',
@@ -212,7 +213,7 @@ export const content = {
           ],
         },
       ],
-      note: 'Kwoty są netto i stanowią punkt wyjścia, nie widełki „do". Na koszt wpływa liczba procesów, integracje z tym, co już Państwo mają, oraz to, czy dane trzeba przenieść ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
+      note: 'Kwoty są netto i stanowią punkt wyjścia, nie widełki „do". Na koszt wpływa liczba procesów, integracje z tym, co już u Ciebie działa, oraz to, czy dane trzeba przenieść ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
     },
     faq: {
       tag: 'Pytania',
@@ -238,9 +239,9 @@ export const content = {
       items: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Prisma', 'Vercel'],
     },
     contact: {
-      title1: 'Proszę opisać,',
+      title1: 'Opisz,',
       title2: 'jak wygląda to dzisiaj',
-      desc: 'Nie muszą Państwo wiedzieć, jakiego rozwiązania szukają ani jak je nazwać. Wystarczy kilka zdań o tym, które czynności wykonywane są dziś ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
+      desc: 'Nie musisz wiedzieć, jakiego rozwiązania szukasz ani jak je nazwać. Wystarczy kilka zdań o tym, które czynności wykonywane są dziś ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
@@ -252,13 +253,13 @@ export const content = {
         email:   'Email',
         emailPh: 'jan@firma.pl',
         msg:     'Wiadomość',
-        msgPh:   'Kilka zdań o tym, co dziś robią Państwo ręcznie...',
+        msgPh:   'Kilka zdań o tym, co dziś robisz ręcznie...',
         send:    'Wyślij wiadomość',
         success: 'Dziękuję — odezwę się wkrótce',
-        error:   'Coś poszło nie tak — proszę spróbować ponownie.',
+        error:   'Coś poszło nie tak — spróbuj ponownie.',
       },
       rodo: {
-        before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Państwu prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
+        before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
         linkLabel: 'Polityce prywatności',
         after: '.',
       },
