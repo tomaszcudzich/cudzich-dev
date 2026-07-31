@@ -2,7 +2,6 @@ import { content, Lang } from '@/lib/content';
 
 export default function Hero({ lang }: { lang: Lang }) {
   const t = content[lang].hero;
-  const stats = content[lang].stats;
 
   return (
     <section className="hero" id="hero">
@@ -26,21 +25,6 @@ export default function Hero({ lang }: { lang: Lang }) {
               <span>{t.cta2}</span>
               <span className="arrow">→</span>
             </a>
-          </div>
-        </div>
-
-        <div className="hero__side reveal" style={{ ['--reveal-delay' as string]: '200ms' }}>
-          <div className="hero__stats">
-            <div className="stats-grid">
-              {stats.map((s, i) => (
-                <div className="stat" key={i}>
-                  <div className="stat__num">
-                    {s.num}{s.unitSm && <span className="unit-sm">{s.unitSm}</span>}
-                  </div>
-                  <div className="stat__label">{s.label}</div>
-                </div>
-              ))}
-            </div>
           </div>
         </div>
 

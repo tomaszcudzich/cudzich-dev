@@ -1,10 +1,15 @@
 export type Lang = 'pl' | 'en';
 
+/**
+ * Wersja polska jest pisana konsekwentnie w formie „Państwo".
+ * Przy dodawaniu tekstów NIE mieszać z formą „Ty" — mieszanie form
+ * jest gorsze w odbiorze niż którakolwiek z nich osobno.
+ */
 export const content = {
   pl: {
     meta: {
-      title: 'Strony, sklepy i aplikacje webowe — Tomasz Cudzich',
-      description: 'Strony firmowe, sklepy internetowe i systemy na zamówienie dla małych i średnich firm. Jedna osoba: projekt, kod, wdrożenie. Rozmawiasz bezpośrednio z autorem.',
+      title: 'Systemy, strony i sklepy dla firm — Tomasz Cudzich | Limanowa, Nowy Sącz, Kraków',
+      description: 'Projektuję i wdrażam systemy dla firm, w których procesy prowadzone są na arkuszach i papierze. Strony firmowe i sklepy. Jedna osoba: projekt, kod, wdrożenie.',
     },
     nav: {
       services: 'Usługi',
@@ -17,63 +22,56 @@ export const content = {
     },
     hero: {
       tagline: 'Dla małych i średnich firm',
-      title1: 'Strony, sklepy i systemy',
-      title2: 'robione od podstaw',
-      desc: 'Wizytówka firmowa, sklep internetowy, aplikacja do zarządzania flotą, narzędzie do jednej żmudnej czynności. Jeśli ma działać w przeglądarce, jest w moim zakresie — prowadzę projekt od pierwszej rozmowy do wdrożenia. Rozmawiasz bezpośrednio z osobą, która pisze kod.',
-      cta1: 'Porozmawiajmy o projekcie',
-      cta2: 'Zobacz realizacje',
+      title1: 'Systemy dla firm, które',
+      title2: 'przerosły arkusz kalkulacyjny',
+      desc: 'Ewidencje, floty, magazyny, zlecenia, rejestracje — wszędzie tam, gdzie proces przestał mieścić się w Excelu, mailach i notatkach. Projektuję i wdrażam aplikacje webowe dla małych i średnich firm, realizuję również strony firmowe i sklepy. Każdy projekt prowadzę osobiście, od zebrania wymagań po wdrożenie produkcyjne.',
+      cta1: 'Proszę opisać swój proces',
+      cta2: 'Realizacje',
       live: 'Live na produkcji',
       scroll: 'Przewiń',
     },
-    stats: [
-      { num: '4',   unitSm: '',  label: 'Projekty prowadzone od podstaw' },
-      { num: '120', unitSm: '',  label: 'Pojazdów w jednym z systemów' },
-      { num: '1',   unitSm: '',  label: 'Osoba: projekt, kod, wdrożenie' },
-      { num: '24',  unitSm: 'h', label: 'Maks. czas odpowiedzi' },
-    ],
     services: {
       tag: '01 — 04',
       title: 'Co robię',
-      sub: 'Cztery rodzaje zleceń — od jednej strony po system, na którym stoi codzienna praca firmy. Jeśli ma działać w przeglądarce, jest w moim zakresie.',
+      sub: 'Cztery rodzaje zleceń — od jednej strony po system, na którym stoi codzienna praca firmy.',
       items: [
         {
           num: '01',
-          title: 'Strony i sklepy internetowe',
-          desc: 'Wizytówka, strona firmowa, sklep. Od jednej strony, która ma dobrze wyglądać i szybko się otwierać, po sprzedaż online z płatnościami i integracjami. Na gotowej platformie albo napisane od podstaw — wybieramy po tym, co ma robić, nie odwrotnie.',
+          title: 'Systemy i aplikacje na zamówienie',
+          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod Państwa konkretny proces, dostępna z każdego urządzenia — zamiast arkusza i papieru.',
         },
         {
           num: '02',
-          title: 'Systemy i aplikacje na zamówienie',
-          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod Wasz konkretny proces, dostępna z każdego urządzenia — zamiast Excela i papieru.',
+          title: 'Strony i sklepy internetowe',
+          desc: 'Wizytówka, strona firmowa, sklep. Od jednej strony, która ma dobrze wyglądać i szybko się otwierać, po sprzedaż online z płatnościami i integracjami. Na gotowej platformie albo napisane od podstaw — o wyborze decyduje zakres, nie odwrotnie.',
         },
         {
           num: '03',
           title: 'Narzędzia i automatyzacje',
-          desc: 'Konwertery, integracje i pojedyncze narzędzia, które zastępują żmudną, ręczną robotę. Czasem to jeden ekran, który oszczędza godziny miesięcznie.',
+          desc: 'Konwertery, integracje i pojedyncze narzędzia, które zastępują żmudną, ręczną pracę. Czasem to jeden ekran, który oszczędza godziny miesięcznie.',
         },
         {
           num: '04',
           title: 'Wsparcie i podwykonawstwo',
-          desc: 'Dołączam do Twojego projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Twoim repo i Twoim standardzie, kod zostaje u Ciebie.',
+          desc: 'Dołączam do Państwa projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Państwa repozytorium i Państwa standardzie, kod zostaje u Państwa.',
         },
       ],
     },
     projects: {
       tag: 'Realizacje',
       title: 'Wdrożone i działające',
-      sub: 'Cztery projekty o różnej skali — od narzędzia, które robi jedną rzecz, po system, na którym stoi codzienna praca firmy. Twojego przypadku tu nie ma? Sposób pracy jest ten sam — napisz, co ma robić.',
+      sub: 'Cztery projekty o różnej skali — od narzędzia, które robi jedną rzecz, po system obsługujący całe wydarzenie. Państwa przypadku tu nie ma? Sposób pracy pozostaje ten sam.',
       viewProject: 'Zobacz projekt',
-      demoBadge: 'Dane demonstracyjne',
-      demoNote: 'Zrzuty ekranu pochodzą z wersji demonstracyjnej — nazwy firm i osób są wygenerowane. Wersja produkcyjna pracuje na danych klienta, których nie publikuję.',
+      demoBadge: 'Dane zastępcze',
+      demoNote: 'Zrzuty ekranu prezentują dane zastępcze — nazwy firm i osób są wygenerowane. Wersja produkcyjna pracuje na danych klienta, których nie publikuję.',
       items: [
         {
           slug: 'magazyn-opon',
           flag: 'Produkcja · 2026',
           name: 'Magazyn Opon',
-          desc: 'System do zarządzania flotą i oponami dla zakładu produkcyjnego z branży spożywczej. Pełna kontrola nad kompletami opon, przeglądami i kosztami eksploatacji — w jednym miejscu, dostępna z każdego urządzenia.',
-          longDesc: 'System flotowy dla zakładu produkcyjnego (branża spożywcza) zarządzającego 120 pojazdami. Wcześniej, żeby sprawdzić, czy dany komplet opon jest na stanie, trzeba było iść do magazynu — a gdy go tam nie było, pozostawało pytać kierowców albo polegać na pamięci. Ewidencja istniała wyłącznie w głowach ludzi.\n\nAplikacja webowa z kartotekami pojazdów, kierowców i kompletów opon zastąpiła ten proces jednym spójnym interfejsem. Pełna historia wymian sezonowych, katalog opon, logowanie z obsługą wielu użytkowników, automatyczne kopie bazy. Stan opon całej floty jest widoczny od ręki — bez chodzenia do magazynu i bez pytania kogokolwiek.',
+          desc: 'Przed wdrożeniem komplety opon prowadzone były w arkuszu, terminy przeglądów pilnowane z pamięci, a koszty eksploatacji rozproszone po fakturach. System zbiera to w jednym miejscu: 120 pojazdów, pełna historia każdego kompletu, przypomnienia przed wymianą i bieżący podgląd kosztów. Dostępny również z telefonu, bezpośrednio na hali.',
+          longDesc: 'Przed wdrożeniem komplety opon prowadzone były w arkuszu, terminy przeglądów pilnowane z pamięci, a koszty eksploatacji rozproszone po fakturach. Żeby sprawdzić, czy dany komplet jest na stanie, trzeba było iść do magazynu albo pytać kierowców.\n\nSystem zbiera to w jednym miejscu: 120 pojazdów, kartoteki pojazdów, kierowców i kompletów opon, pełna historia każdego kompletu, przypomnienia przed wymianą i bieżący podgląd kosztów eksploatacji. Logowanie z obsługą wielu użytkowników, automatyczne kopie bazy. Dostępny również z telefonu, bezpośrednio na hali.\n\nWcześniej sam nadzorowałem flotę pojazdów — wymagania do tego systemu znałem z własnej pracy.\n\nWdrożony produkcyjnie w 2026 roku. Zrzuty ekranu prezentują dane zastępcze.',
           pills: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'NextAuth', 'Vercel'],
-          link: 'Zapytaj o szczegóły wdrożenia',
           screenshots: [
             '/projekty/magazyn-opon/01_dashboard.png',
             '/projekty/magazyn-opon/02_pojazdy.png',
@@ -86,13 +84,25 @@ export const content = {
           ],
         },
         {
+          slug: 'system-obslugi-zawodow',
+          flag: 'W toku · październik 2026',
+          name: 'SKYLOS Twisted Trail, system obsługi zawodów',
+          desc: 'Kompletna obsługa zawodów sportowych w jednym systemie: biuro zawodów, kontrola weterynaryjna, stake out, sędziowie, wolontariusze, punkt wydawania posiłków i moduł dla kibiców. Siedem grup użytkowników, każda z odrębnym dostępem. Wdrożenie na zawodach Twisted Trail w październiku 2026.',
+          longDesc: 'Zawody sportowe obsługiwane są zwykle na arkuszach i papierze: zgłoszenia przyjmowane mailem, kontrola weterynaryjna odhaczana na wydruku, podział stake outu ustalany na miejscu, sędziowie i wolontariusze koordynowani telefonicznie.\n\nSystem obejmuje całe wydarzenie: biuro zawodów, kontrolę weterynaryjną, stake out, sędziów, wolontariuszy, punkt wydawania posiłków oraz moduł dla kibiców. Każda grupa pracuje na własnym dostępie — zawodnik zgłasza się i sprawdza status, weterynarz potwierdza kontrolę z telefonu, wolontariusz otrzymuje grafik, organizator ma podgląd całości.\n\nWdrożenie: zawody Twisted Trail, październik 2026.',
+          pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
+          screenshots: [],
+          stats: [
+            { num: '7', label: 'Grup użytkowników' },
+            { num: 'X 2026', label: 'Planowane wdrożenie' },
+          ],
+        },
+        {
           slug: 'konwerter-paliwowy',
           flag: 'Produkcja · 2026',
           name: 'Konwerter kart paliwowych',
-          desc: 'Narzędzie, które zamienia surowe pliki z kart flotowych na gotowe arkusze rozliczeniowe — w kilka kliknięć, w całości w przeglądarce.',
-          longDesc: 'Dane o tankowaniach z kart flotowych przychodziły w formatach, których nie dało się wprost wczytać do systemu rozliczeń. Zestawienia powstawały przez ręczne przepisywanie — czasochłonnie i z ryzykiem błędu.\n\nNarzędzie wczytuje pliki Orlen i TransAkt i generuje gotowe arkusze w dwóch docelowych formatach. Automatycznie oznacza duplikaty i błędne odczyty licznika, zanim trafią do rozliczenia. Działa w całości w przeglądarce — dane nie opuszczają komputera.',
+          desc: 'Dane z kart flotowych wymagały comiesięcznego, ręcznego przepisywania do arkusza rozliczeniowego — czasochłonnego i podatnego na błędy, które ujawniały się dopiero przy zamknięciu okresu. Narzędzie przetwarza plik źródłowy i zwraca gotowe zestawienie. Działa w całości w przeglądarce, dane nie opuszczają komputera użytkownika.',
+          longDesc: 'Dane z kart flotowych wymagały comiesięcznego, ręcznego przepisywania do arkusza rozliczeniowego — czasochłonnego i podatnego na błędy, które ujawniały się dopiero przy zamknięciu okresu.\n\nNarzędzie wczytuje pliki Orlen i TransAkt i generuje gotowe zestawienia w dwóch docelowych formatach. Automatycznie oznacza duplikaty i błędne odczyty licznika, zanim trafią do rozliczenia. Działa w całości w przeglądarce, dane nie opuszczają komputera użytkownika.',
           pills: ['HTML', 'JavaScript', 'SheetJS', 'JSZip'],
-          link: 'Zapytaj o szczegóły wdrożenia',
           screenshots: [],
           stats: [
             { num: '1h+', label: 'Oszczędność tygodniowo' },
@@ -103,39 +113,27 @@ export const content = {
           slug: 'dane-floty',
           flag: 'Produkcja · 2026',
           name: 'System danych floty (PWA)',
-          desc: 'Aplikacja PWA z danymi technicznymi 120 pojazdów — dostępna z telefonu, również bez zasięgu.',
-          longDesc: 'Dane techniczne floty nie były nigdzie zapisane w dostępnej formie — funkcjonowały z pamięci. W warsztacie albo w trasie nie było jak szybko sprawdzić, co dotyczy konkretnego auta.\n\nAplikacja PWA działa również offline — komplet danych technicznych floty jest dostępny z telefonu, a dane są cache’owane lokalnie na urządzeniu. Własna warstwa logowania. Dane o każdym pojeździe są zawsze pod ręką — bez dzwonienia do biura i bez wracania po dokumenty.',
+          desc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika — kierowca w trasie musiał telefonować, żeby je zweryfikować. Aplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci.',
+          longDesc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika. Kierowca w trasie albo mechanik w warsztacie musieli telefonować do biura, żeby zweryfikować podstawową informację o aucie.\n\nAplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci — dane są cache’owane lokalnie na urządzeniu. Własna warstwa logowania.',
           pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
-          link: 'Zapytaj o szczegóły wdrożenia',
           screenshots: [],
           stats: [
             { num: '120', label: 'Pojazdów' },
             { num: 'Offline', label: 'Działa bez zasięgu' },
           ],
         },
-        {
-          slug: 'rejestracja-zawodow',
-          flag: 'W toku · sierpień 2026',
-          name: 'System rejestracji zawodników',
-          desc: 'Publiczny formularz zgłoszeniowy i panel organizatora zawodów sportowych — zamiast zgłoszeń mailem i w arkuszu.',
-          longDesc: 'Rejestracja zawodników prowadzona mailem i w arkuszu. Organizator ręcznie zbiera zgłoszenia, weryfikuje ich kompletność i układa listy startowe.\n\nBuduję publiczny formularz zgłoszeniowy i panel organizatora: weryfikacja zgłoszeń, zarządzanie kategoriami, generowanie list startowych, eksport danych.',
-          pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
-          link: 'Zapytaj o szczegóły wdrożenia',
-          screenshots: [],
-          stats: [
-            { num: 'VIII 2026', label: 'Planowane wdrożenie' },
-          ],
-        },
       ],
     },
     about: {
       tag: 'O mnie',
-      title1: 'Jedna osoba.',
-      title2: 'Pełna odpowiedzialność.',
-      p1: 'Każdy projekt, który przyjmuję, prowadzę osobiście — od pierwszej rozmowy przez projekt i kod, aż po wdrożenie. Jeden rozmówca z pełną odpowiedzialnością za wynik.',
-      pExp: 'Dziewięć lat przepracowałem w firmie z branży motoryzacyjnej — nie w software house’ie. Wiem, jak proces wygląda od środka: kto co notuje, gdzie się gubią dane i dlaczego ludzie obchodzą system, który im przeszkadza. Twoja branża nie musi być moją — muszę tylko zadać właściwe pytania, zanim cokolwiek napiszę.',
-      p2: 'Pracuję nowoczesnym stackiem i korzystam z narzędzi, które przyspieszają robotę — dlatego pierwszą działającą wersję widzisz w tygodniach, a nie po kwartale. Wszystko, co idzie na produkcję, przechodzi przez moje ręce i moją odpowiedzialność.',
-      p3: 'Buduję tak, żeby dało się to utrzymać: prosta logika, czytelny kod, automatyczne kopie bazy od pierwszego dnia. System ma działać też w tygodniach, w których nikt mnie o niego nie pyta.',
+      title1: 'Doświadczenie operacyjne,',
+      title2: 'nie tylko techniczne',
+      paras: [
+        'Zanim zacząłem tworzyć oprogramowanie, przez ponad siedem lat pracowałem w sprzedaży i administracji — w firmach z branży motoryzacyjnej i energetycznej. Nadzorowałem flotę pojazdów, prowadziłem ewidencję kosztów i fakturowanie.',
+        'Proces, który chcą Państwo uporządkować, prawdopodobnie kiedyś prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima albo w systemie CRM, który nie był do tego przeznaczony. Wiem, w których miejscach takie rozwiązania zawodzą i dlaczego pracownicy omijają system, który im przeszkadza.',
+        'Państwa branży nie znam i nie będę tego udawał. Rozpoznaję natomiast moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
+        'Pierwszą działającą wersję przedstawiam w ciągu kilku tygodni, nie kwartałów. Pracuję nad jednym projektem jednocześnie i nie przekazuję go dalej — wszystko, co trafia na produkcję, przechodzi przez moje ręce.',
+      ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
@@ -144,68 +142,95 @@ export const content = {
     process: {
       tag: 'Jak pracuję',
       title: 'Cztery kroki, bez niespodzianek',
-      sub: 'Ten sam przebieg niezależnie od tego, czy robimy wizytówkę, sklep, czy system dla całej firmy. Zmienia się skala, nie sposób pracy.',
+      sub: 'Ten sam przebieg niezależnie od tego, czy powstaje strona, sklep, czy system dla całej firmy. Zmienia się skala, nie sposób pracy.',
       steps: [
         {
           num: '01',
           title: 'Rozmowa o tym, jak jest dziś',
-          desc: 'Pokazujesz, jak robicie to teraz — arkusz, zeszyt, obecna strona, cokolwiek. Ja pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem pracy.',
+          desc: 'Pokazują mi Państwo, jak wygląda to teraz — arkusz, zeszyt, obecna strona, cokolwiek jest w użyciu. Pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem prac.',
         },
         {
           num: '02',
           title: 'Wersja do obejrzenia',
-          desc: 'Zamiast opisów w dokumencie dostajesz działającą wersję w przeglądarce, na Twoich realnych przypadkach. Poprawki są tanie na tym etapie, nie po wdrożeniu.',
+          desc: 'Zamiast opisów w dokumencie otrzymują Państwo działającą wersję w przeglądarce, na własnych, realnych przypadkach. Poprawki na tym etapie są tanie — po wdrożeniu przestają być.',
         },
         {
           num: '03',
           title: 'Wdrożenie',
-          desc: 'Uruchomienie na produkcji, przeniesienie danych, konta dla ludzi, kopie zapasowe od pierwszego dnia. Krótkie przejście przez aplikację z osobami, które będą z niej korzystać.',
+          desc: 'Uruchomienie na produkcji, przeniesienie danych, konta dla pracowników, kopie zapasowe od pierwszego dnia. Krótkie przejście przez aplikację z osobami, które będą z niej korzystać.',
         },
         {
           num: '04',
           title: 'Przekazanie i opieka',
-          desc: 'Kod, baza i dostępy są Twoje — repozytorium mogę przenieść na Twoje konto, hasła i konfiguracja trafiają do Ciebie na piśmie. Zostaję na poprawki i rozwój, ale nie jestem warunkiem, żeby to dalej działało.',
+          desc: 'Kod, baza danych i dostępy pozostają Państwa własnością. Repozytorium przenoszę na wskazane konto, hasła i konfigurację przekazuję na piśmie. Rozwiązanie opiera się na powszechnie stosowanych technologiach, dzięki czemu działa niezależnie ode mnie, a jego przejęcie przez innego programistę nie wymaga dodatkowej pracy. Pozostaję do dyspozycji przy rozwoju i poprawkach, ale nie jestem warunkiem działania systemu.',
         },
       ],
-      note: 'Pracuję sam, więc pytanie „co, jeśli zniknę" jest uczciwe. Dlatego wszystko stoi na standardowych, powszechnych technologiach, kod jest czytelny i udokumentowany, a Ty masz do niego pełne prawa i dostępy. Każdy inny programista może to przejąć bez archeologii.',
     },
     pricing: {
       tag: 'Cennik',
-      title: 'Żebyś wiedział, czy rozmawiamy o tej samej skali',
-      sub: 'Nie sprzedaję gotowca, więc każda wycena jest inna. Ale nie lubię, kiedy o cenę trzeba dopytywać — poniżej punkt wyjścia i to, co za nim stoi.',
-      items: [
+      title: 'Żeby było wiadomo, czy rozmawiamy o tej samej skali',
+      sub: 'Nie sprzedaję gotowego produktu, więc każda wycena jest inna. Nie lubię jednak, kiedy o cenę trzeba dopytywać — poniżej punkt wyjścia i to, co za nim stoi.',
+      groups: [
         {
-          name: 'Narzędzie i automatyzacja',
-          price: 'od 3 000 zł',
-          scope: 'Jeden proces: import plików, przeliczenie, eksport gotowego zestawienia. Działa w przeglądarce, realizacja w dniach, nie tygodniach.',
+          label: 'Projekty',
+          items: [
+            {
+              name: 'Narzędzie i automatyzacja',
+              price: 'od 3 000 zł',
+              scope: 'Jeden proces: wczytanie pliku, przeliczenie, eksport gotowego zestawienia. Działa w przeglądarce, realizacja w dniach, nie tygodniach.',
+            },
+            {
+              name: 'Strona firmowa',
+              price: 'od 4 000 zł',
+              scope: 'Do pięciu podstron, teksty na podstawie rozmowy, formularz kontaktowy, klauzula RODO, wdrożenie razem z domeną i certyfikatem.',
+            },
+            {
+              name: 'Sklep internetowy',
+              price: 'wycena po rozmowie',
+              scope: 'Zakres bywa zbyt różny, żeby podać uczciwe „od" — sklep na gotowej platformie i sklep pisany od podstaw to dwa różne przedsięwzięcia. Widełki przedstawiam na pierwszej rozmowie, przed rozpoczęciem prac.',
+            },
+            {
+              name: 'System dla firmy',
+              price: 'od 15 000 zł',
+              scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie produkcyjne i przejście przez aplikację z Państwa zespołem.',
+            },
+          ],
         },
         {
-          name: 'System dla firmy',
-          price: 'od 15 000 zł',
-          scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie na produkcji i przejście przez aplikację z Waszym zespołem.',
-        },
-        {
-          name: 'Strona firmowa',
-          price: 'od 4 000 zł',
-          scope: 'Do pięciu podstron, teksty na podstawie rozmowy, formularz kontaktowy, klauzula RODO, wdrożenie razem z domeną i certyfikatem.',
-        },
-        {
-          name: 'Sklep internetowy',
-          price: 'wycena po rozmowie',
-          scope: 'Zakres bywa zbyt różny, żeby podać uczciwe „od" — sklep na gotowej platformie i sklep pisany od podstaw to dwa różne światy. Widełki dostajesz na pierwszej rozmowie, przed jakąkolwiek pracą.',
-        },
-        {
-          name: 'Podwykonawstwo',
-          price: '170–200 zł / h',
-          scope: 'Rozliczenie godzinowe, praca w Twoim repozytorium i Twoim standardzie. Dla firm i innych wykonawców.',
-        },
-        {
-          name: 'Opieka po wdrożeniu',
-          price: 'od 400 zł / mc',
-          scope: 'Monitoring, kopie zapasowe, aktualizacje i drobne poprawki w ramach godziny miesięcznie. Opcjonalna — system ma działać także bez niej.',
+          label: 'Współpraca stała',
+          items: [
+            {
+              name: 'Podwykonawstwo',
+              price: '170–200 zł / h',
+              scope: 'Rozliczenie godzinowe, praca w Państwa repozytorium i Państwa standardzie. Dla firm i innych wykonawców.',
+            },
+            {
+              name: 'Opieka po wdrożeniu',
+              price: 'od 400 zł / mc',
+              scope: 'Monitoring, kopie zapasowe, aktualizacje i drobne poprawki w ramach godziny miesięcznie. Opcjonalna — system ma działać także bez niej.',
+            },
+          ],
         },
       ],
-      note: 'Kwoty są netto i są punktem wyjścia, nie widełkami „do". Na koszt wpływa liczba procesów, integracje z tym, co już macie, i to, czy trzeba przenieść dane ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena — bezpłatnie, bez zobowiązania.',
+      note: 'Kwoty są netto i stanowią punkt wyjścia, nie widełki „do". Na koszt wpływa liczba procesów, integracje z tym, co już Państwo mają, oraz to, czy dane trzeba przenieść ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
+    },
+    faq: {
+      tag: 'Pytania',
+      title: 'Trzy rzeczy, o które pytają najczęściej',
+      items: [
+        {
+          q: 'Ile trwa realizacja?',
+          a: 'Narzędzie — kilka dni. Strona firmowa — od dwóch do czterech tygodni. System dla firmy — od trzech tygodni, zależnie od liczby procesów. Termin przedstawiam razem z wyceną, przed rozpoczęciem prac.',
+        },
+        {
+          q: 'Czy dane z obecnego rozwiązania zostaną przeniesione?',
+          a: 'Tak, migracja danych jest częścią wdrożenia. Arkusze, istniejąca baza lub eksport z poprzedniego systemu — weryfikuję je na próbce przed rozpoczęciem prac.',
+        },
+        {
+          q: 'Co w sytuacji, gdy zakres zmieni się w trakcie?',
+          a: 'Pierwsza wersja powstaje w formie działającego prototypu, nie dokumentu. Zmiany na tym etapie wymagają rozmowy, a nie przebudowy.',
+        },
+      ],
     },
     stack: {
       title: 'Narzędzia, którym ufam',
@@ -213,9 +238,9 @@ export const content = {
       items: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Prisma', 'Vercel'],
     },
     contact: {
-      title1: 'Zacznijmy',
-      title2: 'rozmowę.',
-      desc: 'Masz proces, który dziś robicie ręcznie, albo system do przebudowania? Napisz kilka zdań — odpowiadam w ciągu 24 godzin w dni robocze.',
+      title1: 'Proszę opisać,',
+      title2: 'jak wygląda to dzisiaj',
+      desc: 'Nie muszą Państwo wiedzieć, jakiego rozwiązania szukają ani jak je nazwać. Wystarczy kilka zdań o tym, które czynności wykonywane są dziś ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
@@ -227,13 +252,13 @@ export const content = {
         email:   'Email',
         emailPh: 'jan@firma.pl',
         msg:     'Wiadomość',
-        msgPh:   'Kilka zdań o projekcie...',
+        msgPh:   'Kilka zdań o tym, co dziś robią Państwo ręcznie...',
         send:    'Wyślij wiadomość',
         success: 'Dziękuję — odezwę się wkrótce',
-        error:   'Coś poszło nie tak — spróbuj ponownie.',
+        error:   'Coś poszło nie tak — proszę spróbować ponownie.',
       },
       rodo: {
-        before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
+        before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Państwu prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
         linkLabel: 'Polityce prywatności',
         after: '.',
       },
@@ -251,8 +276,8 @@ export const content = {
 
   en: {
     meta: {
-      title: 'Websites, online stores and web apps — Tomasz Cudzich',
-      description: 'Company websites, online stores and custom systems for small and mid-sized businesses. One person: design, code, deployment. You talk directly to the author.',
+      title: 'Systems, websites and stores for business — Tomasz Cudzich',
+      description: 'I design and deploy systems for companies whose processes still run on spreadsheets and paper. Company websites and online stores. One person: design, code, deployment.',
     },
     nav: {
       services: 'Services',
@@ -265,34 +290,28 @@ export const content = {
     },
     hero: {
       tagline: 'For small and mid-sized businesses',
-      title1: 'Websites, stores and systems',
-      title2: 'built from scratch',
-      desc: 'A company website, an online store, a fleet management app, a tool for one tedious task. If it runs in a browser, it is within my scope — and I run the project from the first conversation to deployment. You talk directly to the person who writes the code.',
-      cta1: "Let's talk about your project",
-      cta2: 'See the work',
+      title1: 'Systems for companies that',
+      title2: 'have outgrown the spreadsheet',
+      desc: 'Records, fleets, warehouses, job orders, sign-ups — wherever a process no longer fits in Excel, email and handwritten notes. I design and deploy web applications for small and mid-sized businesses, and I also build company websites and online stores. I run every project personally, from gathering requirements to the production launch.',
+      cta1: 'Describe your process',
+      cta2: 'Selected work',
       live: 'Live in production',
       scroll: 'Scroll',
     },
-    stats: [
-      { num: '4',   unitSm: '',  label: 'Projects run from scratch' },
-      { num: '120', unitSm: '',  label: 'Vehicles in one of the systems' },
-      { num: '1',   unitSm: '',  label: 'Person: design, code, deployment' },
-      { num: '24',  unitSm: 'h', label: 'Max response time' },
-    ],
     services: {
       tag: '01 — 04',
       title: 'What I do',
-      sub: 'Four kinds of work — from a single page to the system your daily operations run on. If it works in a browser, it is within my scope.',
+      sub: 'Four kinds of work — from a single page to the system a company’s daily operations run on.',
       items: [
         {
           num: '01',
-          title: 'Websites and online stores',
-          desc: 'A one-pager, a company site, a store. From a single page that has to look good and load fast, to selling online with payments and integrations. On an existing platform or written from scratch — chosen by what it has to do, not the other way round.',
+          title: 'Custom systems and applications',
+          desc: 'Records, registries, fleets, warehouses, job orders, sign-ups. An application built around your specific process, available from any device — instead of spreadsheets and paper.',
         },
         {
           num: '02',
-          title: 'Custom systems and applications',
-          desc: 'Records, registries, fleets, warehouses, job schedules, sign-ups. An app built around your specific process, available from any device — instead of Excel and paper.',
+          title: 'Websites and online stores',
+          desc: 'A one-pager, a company site, a store. From a single page that has to look good and load fast, to selling online with payments and integrations. On an existing platform or written from scratch — the scope decides, not the other way round.',
         },
         {
           num: '03',
@@ -302,26 +321,25 @@ export const content = {
         {
           num: '04',
           title: 'Engineering support',
-          desc: 'I join your project as a subcontractor — taking on a specific module or an entire layer. I work in your repo and your conventions; the code stays with you.',
+          desc: 'I join your project as a subcontractor — taking on a specific module or an entire layer. I work in your repository and your conventions; the code stays with you.',
         },
       ],
     },
     projects: {
       tag: 'Selected work',
       title: 'Deployed and running',
-      sub: 'Four projects at different scales — from a tool that does one thing to a system a company’s daily work depends on. Your case not here? The way I work is the same — tell me what it has to do.',
+      sub: 'Four projects at different scales — from a tool that does one thing to a system running an entire event. Your case not listed? The way I work stays the same.',
       viewProject: 'View project',
-      demoBadge: 'Demo data',
-      demoNote: 'The screenshots come from a demo build — company and person names are generated. The production version runs on client data, which I don’t publish.',
+      demoBadge: 'Placeholder data',
+      demoNote: 'The screenshots show placeholder data — company and person names are generated. The production version runs on client data, which I don’t publish.',
       items: [
         {
           slug: 'magazyn-opon',
           flag: 'Production · 2026',
           name: 'Magazyn Opon',
-          desc: 'A fleet and tyre management system for a food-industry manufacturing plant. Full oversight of tyre sets, inspections and running costs — in one place, accessible from any device.',
-          longDesc: 'A fleet system for a food-industry manufacturing plant operating 120 vehicles. Before it, checking whether a given tyre set was in stock meant walking to the warehouse — and when it was not there, asking the drivers or relying on memory. The records existed only in people’s heads.\n\nA web application with records of vehicles, drivers and tyre sets replaced that process with one consistent interface. Full history of seasonal changes, a tyre catalogue, multi-user login, automatic database snapshots. The tyre status of the whole fleet is visible instantly — no trip to the warehouse, no asking anyone.',
+          desc: 'Before the rollout, tyre sets were tracked in a spreadsheet, inspection dates were kept in someone’s head, and running costs were scattered across invoices. The system brings it together: 120 vehicles, the full history of every set, reminders before a change and a live view of costs. Available from a phone as well, right on the shop floor.',
+          longDesc: 'Before the rollout, tyre sets were tracked in a spreadsheet, inspection dates were kept in someone’s head, and running costs were scattered across invoices. Checking whether a set was in stock meant walking to the warehouse or asking the drivers.\n\nThe system brings it together: 120 vehicles, records of vehicles, drivers and tyre sets, the full history of every set, reminders before a change and a live view of running costs. Multi-user login, automatic database backups. Available from a phone as well, right on the shop floor.\n\nI used to run a vehicle fleet myself — I knew the requirements for this system from my own work.\n\nDeployed to production in 2026. The screenshots show placeholder data.',
           pills: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL', 'NextAuth', 'Vercel'],
-          link: 'Ask about the deployment',
           screenshots: [
             '/projekty/magazyn-opon/01_dashboard.png',
             '/projekty/magazyn-opon/02_pojazdy.png',
@@ -334,13 +352,25 @@ export const content = {
           ],
         },
         {
+          slug: 'system-obslugi-zawodow',
+          flag: 'In progress · October 2026',
+          name: 'SKYLOS Twisted Trail, event management system',
+          desc: 'Complete management of a sports event in one system: race office, veterinary check, stake out, judges, volunteers, catering point and a module for spectators. Seven user groups, each with its own access. Going live at the Twisted Trail event in October 2026.',
+          longDesc: 'Sports events are usually run on spreadsheets and paper: entries taken by email, veterinary checks ticked off on a printout, stake out assigned on site, judges and volunteers coordinated by phone.\n\nThe system covers the whole event: race office, veterinary check, stake out, judges, volunteers, catering point and a module for spectators. Each group works with its own access — a competitor signs up and checks their status, the vet confirms a check from a phone, a volunteer receives their schedule, the organiser sees the whole picture.\n\nGoing live at the Twisted Trail event, October 2026.',
+          pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
+          screenshots: [],
+          stats: [
+            { num: '7', label: 'User groups' },
+            { num: 'Oct 2026', label: 'Planned launch' },
+          ],
+        },
+        {
           slug: 'konwerter-paliwowy',
           flag: 'Production · 2026',
           name: 'Fuel-card converter',
-          desc: 'A tool that turns raw fuel-card files into ready-made billing spreadsheets — in a few clicks, entirely in the browser.',
-          longDesc: 'Fuel-card refuelling data arrived in formats that could not be loaded straight into the billing system. Reports were produced by manual re-typing — slow and error-prone.\n\nThe tool reads the Orlen and TransAkt files and generates ready-made spreadsheets in two target formats. It automatically flags duplicates and faulty odometer readings before they reach billing. It runs entirely in the browser — the data never leaves the computer.',
+          desc: 'Fuel-card data had to be retyped into a billing spreadsheet every month — slow work, prone to errors that only surfaced when the period was closed. The tool processes the source file and returns a finished report. It runs entirely in the browser; the data never leaves the user’s computer.',
+          longDesc: 'Fuel-card data had to be retyped into a billing spreadsheet every month — slow work, prone to errors that only surfaced when the accounting period was closed.\n\nThe tool reads the Orlen and TransAkt files and generates finished reports in two target formats. It automatically flags duplicates and faulty odometer readings before they reach billing. It runs entirely in the browser; the data never leaves the user’s computer.',
           pills: ['HTML', 'JavaScript', 'SheetJS', 'JSZip'],
-          link: 'Ask about the deployment',
           screenshots: [],
           stats: [
             { num: '1h+', label: 'Saved per week' },
@@ -351,39 +381,27 @@ export const content = {
           slug: 'dane-floty',
           flag: 'Production · 2026',
           name: 'Fleet data system (PWA)',
-          desc: 'A PWA holding the technical data of 120 vehicles — available from a phone, offline too.',
-          longDesc: 'The fleet’s technical data was not written down anywhere accessible — it lived in memory. In the workshop or on the road, there was no quick way to check the details of a specific vehicle.\n\nThe PWA works offline too — the full technical data of the fleet is available from a phone, cached locally on the device. A custom auth layer. Details for every vehicle are always at hand — no calling the office, no going back for paperwork.',
+          desc: 'Technical data for the vehicles lived in a ring binder and in the manager’s memory — a driver on the road had to call in to verify it. The application makes the full details of 120 vehicles available straight from a phone, including out of network coverage.',
+          longDesc: 'Technical data for the vehicles lived in a ring binder and in the manager’s memory. A driver on the road, or a mechanic in the workshop, had to call the office to verify a basic detail about a vehicle.\n\nThe application makes the full details of 120 vehicles available straight from a phone, including out of network coverage — the data is cached locally on the device. A custom authentication layer.',
           pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
-          link: 'Ask about the deployment',
           screenshots: [],
           stats: [
             { num: '120', label: 'Vehicles' },
             { num: 'Offline', label: 'Works without signal' },
           ],
         },
-        {
-          slug: 'rejestracja-zawodow',
-          flag: 'In progress · August 2026',
-          name: 'Competitor registration system',
-          desc: 'A public entry form and an organiser panel for a sports-event organiser — instead of entries by email and spreadsheet.',
-          longDesc: 'Competitor registration handled over email and in a spreadsheet. The organiser collects entries by hand, checks them for completeness and builds the start lists.\n\nI’m building a public entry form and an organiser panel: entry verification, category management, start-list generation and data export.',
-          pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
-          link: 'Ask about the deployment',
-          screenshots: [],
-          stats: [
-            { num: 'Aug 2026', label: 'Planned launch' },
-          ],
-        },
       ],
     },
     about: {
       tag: 'About',
-      title1: 'One person.',
-      title2: 'Full ownership.',
-      p1: 'Every project I take on, I run personally — from the first conversation through design and code to deployment. One point of contact with full accountability for the outcome.',
-      pExp: 'I spent nine years working inside an automotive company — not at a software house. I know what a process looks like from the inside: who writes what down, where data gets lost, and why people work around a system that gets in their way. Your industry doesn’t have to be mine — I just have to ask the right questions before I write anything.',
-      p2: 'I work with a modern stack and use tools that speed the work up — which is why you see the first working version in weeks, not after a quarter. Everything that goes to production passes through my hands and my accountability.',
-      p3: 'I build for maintainability: simple logic, readable code, automatic database backups from day one. The system has to keep running in the weeks when nobody asks me about it.',
+      title1: 'Operational experience,',
+      title2: 'not only technical',
+      paras: [
+        'Before I started building software, I spent more than seven years in sales and administration — in companies from the automotive and energy sectors. I supervised a vehicle fleet, kept cost records and handled invoicing.',
+        'The process you want to put in order is probably one I once ran by hand: in a spreadsheet, on paper, in Comarch Optima or in a CRM that was never meant for it. I know where those arrangements break down, and why staff work around a system that gets in their way.',
+        'I don’t know your industry and I won’t pretend otherwise. What I do recognise is the moment someone says: “we do this by hand, because that’s how it has always been done”.',
+        'I present the first working version within weeks, not quarters. I work on one project at a time and I don’t hand it off — everything that reaches production passes through my hands.',
+      ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
@@ -392,68 +410,95 @@ export const content = {
     process: {
       tag: 'How I work',
       title: 'Four steps, no surprises',
-      sub: 'The same sequence whether we build a one-pager, a store or a system for the whole company. The scale changes, the way of working doesn’t.',
+      sub: 'The same sequence whether we build a website, a store or a system for the whole company. The scale changes, the way of working doesn’t.',
       steps: [
         {
           num: '01',
           title: 'A conversation about how it works today',
-          desc: 'You show me how you do it now — the spreadsheet, the notebook, the current site, whatever it is. I keep asking until I understand it. I come back with a list of what has to happen and a price range, before any work starts.',
+          desc: 'You show me how it is done now — the spreadsheet, the notebook, the current site, whatever is in use. I keep asking until I understand it. I come back with a list of what has to happen and a price range, before any work starts.',
         },
         {
           num: '02',
           title: 'A version you can look at',
-          desc: 'Instead of descriptions in a document, you get a working version in the browser, running on your real cases. Changes are cheap at this stage, not after launch.',
+          desc: 'Instead of descriptions in a document, you get a working version in the browser, running on your own real cases. Changes are cheap at this stage — after launch they stop being cheap.',
         },
         {
           num: '03',
           title: 'Deployment',
-          desc: 'Going live, moving the data across, accounts for your people, backups from day one. A short walkthrough with the people who will actually use it.',
+          desc: 'Going live, migrating the data, accounts for your staff, backups from day one. A short walkthrough with the people who will actually use it.',
         },
         {
           num: '04',
           title: 'Handover and care',
-          desc: 'The code, the database and the access are yours — I can transfer the repository to your account, and passwords and configuration are handed over in writing. I stay on for fixes and further work, but I am not a condition for it to keep running.',
+          desc: 'The code, the database and the access remain your property. I transfer the repository to the account you specify, and hand over passwords and configuration in writing. The solution is built on widely used technology, so it runs independently of me and another developer can take it over without extra work. I remain available for further work and fixes, but I am not a condition for the system to run.',
         },
       ],
-      note: 'I work alone, so “what if you disappear” is a fair question. That is why everything runs on standard, widely used technology, the code is readable and documented, and you hold full rights and access to it. Any other developer can take it over without archaeology.',
     },
     pricing: {
       tag: 'Pricing',
       title: 'So you know whether we’re talking about the same scale',
       sub: 'I don’t sell an off-the-shelf product, so every quote is different. But I don’t like it when you have to ask for a price — here is the starting point and what stands behind it.',
-      items: [
+      groups: [
         {
-          name: 'Tool and automation',
-          price: 'from 3,000 PLN',
-          scope: 'One process: file import, processing, export of a finished report. Runs in the browser, delivered in days rather than weeks.',
+          label: 'Projects',
+          items: [
+            {
+              name: 'Tool and automation',
+              price: 'from 3,000 PLN',
+              scope: 'One process: read the file, process it, export a finished report. Runs in the browser, delivered in days rather than weeks.',
+            },
+            {
+              name: 'Company website',
+              price: 'from 4,000 PLN',
+              scope: 'Up to five pages, copy based on our conversation, contact form, GDPR notice, deployment together with the domain and certificate.',
+            },
+            {
+              name: 'Online store',
+              price: 'quoted after a call',
+              scope: 'The scope varies too much for an honest “from” — a store on an existing platform and one written from scratch are two different undertakings. You get a range on the first call, before any work starts.',
+            },
+            {
+              name: 'System for a company',
+              price: 'from 15,000 PLN',
+              scope: 'Records, change history, accounts with permissions, reports, automatic database backups, production deployment and a walkthrough with your team.',
+            },
+          ],
         },
         {
-          name: 'System for a company',
-          price: 'from 15,000 PLN',
-          scope: 'Records, change history, accounts with permissions, reports, automatic database backups, deployment to production and a walkthrough with your team.',
-        },
-        {
-          name: 'Company website',
-          price: 'from 4,000 PLN',
-          scope: 'Up to five pages, copy based on our conversation, contact form, GDPR notice, deployment together with the domain and certificate.',
-        },
-        {
-          name: 'Online store',
-          price: 'quoted after a call',
-          scope: 'The scope varies too much for an honest “from” — a store on an existing platform and one written from scratch are two different worlds. You get a range on the first call, before any work starts.',
-        },
-        {
-          name: 'Engineering support',
-          price: '170–200 PLN / h',
-          scope: 'Billed hourly, working in your repository and your conventions. For companies and for other contractors.',
-        },
-        {
-          name: 'Post-launch care',
-          price: 'from 400 PLN / mo',
-          scope: 'Monitoring, backups, updates and small fixes within one hour per month. Optional — the system has to run without it too.',
+          label: 'Ongoing work',
+          items: [
+            {
+              name: 'Engineering support',
+              price: '170–200 PLN / h',
+              scope: 'Billed hourly, working in your repository and your conventions. For companies and for other contractors.',
+            },
+            {
+              name: 'Post-launch care',
+              price: 'from 400 PLN / mo',
+              scope: 'Monitoring, backups, updates and small fixes within one hour per month. Optional — the system has to run without it too.',
+            },
+          ],
         },
       ],
       note: 'Amounts are net and are a starting point, not a cap. The cost depends on the number of processes, integrations with what you already run, and whether data has to be migrated from an older solution. The first conversation and an initial estimate are free, with no obligation.',
+    },
+    faq: {
+      tag: 'Questions',
+      title: 'The three things people ask most often',
+      items: [
+        {
+          q: 'How long does it take?',
+          a: 'A tool — a few days. A company website — two to four weeks. A system for a company — from three weeks, depending on the number of processes. You get the timeline together with the quote, before any work starts.',
+        },
+        {
+          q: 'Will the data from our current solution be migrated?',
+          a: 'Yes, data migration is part of the rollout. Spreadsheets, an existing database or an export from the previous system — I verify them on a sample before the work begins.',
+        },
+        {
+          q: 'What happens if the scope changes along the way?',
+          a: 'The first version is a working prototype, not a document. Changes at that stage take a conversation, not a rebuild.',
+        },
+      ],
     },
     stack: {
       title: 'Tools I trust',
@@ -461,9 +506,9 @@ export const content = {
       items: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Prisma', 'Vercel'],
     },
     contact: {
-      title1: "Let's start",
-      title2: 'a conversation.',
-      desc: 'Got a process you still do by hand, or a system to rebuild? Drop me a few lines — I reply within 24 hours on business days.',
+      title1: 'Tell me',
+      title2: 'how it works today',
+      desc: 'You don’t need to know what solution you are looking for, or what to call it. A few sentences about which tasks are still done by hand are enough. I reply within 24 hours on business days. The first conversation and an initial estimate are free, with no obligation.',
       links: [
         { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
@@ -475,7 +520,7 @@ export const content = {
         email:   'Email',
         emailPh: 'john@company.com',
         msg:     'Message',
-        msgPh:   'A few lines about the project...',
+        msgPh:   'A few lines about what you still do by hand...',
         send:    'Send message',
         success: 'Thank you — I\'ll be in touch soon',
         error:   'Something went wrong — please try again.',

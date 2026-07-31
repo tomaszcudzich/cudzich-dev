@@ -16,10 +16,9 @@ export default function About({ lang }: { lang: Lang }) {
             <em>{t.title2}</em>
           </h2>
           <div className="about__copy">
-            <p dangerouslySetInnerHTML={{ __html: t.p1 }} />
-            <p>{t.pExp}</p>
-            <p>{t.p2}</p>
-            <p>{t.p3}</p>
+            {t.paras.map((para) => (
+              <p key={para.slice(0, 24)}>{para}</p>
+            ))}
           </div>
         </div>
       </div>

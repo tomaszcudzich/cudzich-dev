@@ -14,7 +14,7 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 30 lipca 2026</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 31 lipca 2026</p>
 
         {/*
           Dokument jest szkieletem przygotowanym jako punkt wyjścia — przed
@@ -26,7 +26,7 @@ export default function Page() {
         <section className="legal__section">
           <h2>1. Administrator danych</h2>
           <p>
-            Administratorem Twoich danych osobowych jest Tomasz Cudzich,
+            Administratorem Państwa danych osobowych jest Tomasz Cudzich,
             jednoosobowa działalność gospodarcza, adres: Marsów 95, 34-600 Limanowa,
             NIP 9452256748, REGON 522089148.
           </p>
@@ -39,15 +39,16 @@ export default function Page() {
         <section className="legal__section">
           <h2>2. Jakie dane zbieram i w jakim celu</h2>
           <p>
-            Zbieram wyłącznie dane, które sam przekazujesz przez formularz kontaktowy:
+            Zbieram wyłącznie dane, które przekazują mi Państwo przez formularz kontaktowy:
             imię, nazwę firmy, adres e-mail oraz treść wiadomości. Przetwarzam je w jednym
-            celu — żeby odpowiedzieć na Twoje zapytanie i, jeśli zdecydujesz się na
-            współpracę, przygotować ofertę.
+            celu — żeby odpowiedzieć na Państwa zapytanie i, w razie podjęcia współpracy,
+            przygotować ofertę.
           </p>
           <p>
             Razem z wiadomością z formularza otrzymuję informację o źródle wejścia na stronę
             — czyli parametry kampanii z linku (jeśli link je zawierał) albo domenę, z której
-            do mnie trafiłeś. Służy to wyłącznie do oceny, które działania informacyjne mają sens.
+            trafili Państwo na stronę. Służy to wyłącznie do oceny, które działania
+            informacyjne mają sens.
           </p>
           <p>
             Niezależnie od formularza zbierane są zbiorcze statystyki odwiedzin — opisane
@@ -59,7 +60,7 @@ export default function Page() {
         <section className="legal__section">
           <h2>3. Podstawa prawna</h2>
           <p>
-            Art. 6 ust. 1 lit. b RODO — podjęcie działań na Twoje żądanie przed zawarciem
+            Art. 6 ust. 1 lit. b RODO — podjęcie działań na Państwa żądanie przed zawarciem
             umowy, oraz art. 6 ust. 1 lit. f RODO — prawnie uzasadniony interes
             administratora polegający na prowadzeniu korespondencji biznesowej.
           </p>
@@ -106,15 +107,15 @@ export default function Page() {
         </section>
 
         <section className="legal__section">
-          <h2>6. Twoje prawa</h2>
+          <h2>6. Państwa prawa</h2>
           <p>
-            Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia
-            przetwarzania, przenoszenia oraz wniesienia sprzeciwu wobec przetwarzania.
-            Aby skorzystać z tych praw, napisz na{' '}
+            Mają Państwo prawo dostępu do swoich danych, ich sprostowania, usunięcia,
+            ograniczenia przetwarzania, przenoszenia oraz wniesienia sprzeciwu wobec
+            przetwarzania. Aby skorzystać z tych praw, proszę napisać na{' '}
             <a href="mailto:kontakt@tomaszcudzich.pl">kontakt@tomaszcudzich.pl</a>.
           </p>
           <p>
-            Przysługuje Ci również prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych
+            Przysługuje Państwu również prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych
             Osobowych (ul. Stawki 2, 00-193 Warszawa).
           </p>
         </section>
@@ -122,24 +123,24 @@ export default function Page() {
         <section className="legal__section">
           <h2>7. Pliki cookies i statystyki odwiedzin</h2>
           <p>
-            Serwis <strong>nie zapisuje na Twoim urządzeniu plików cookies</strong> — ani
+            Serwis <strong>nie zapisuje na Państwa urządzeniu plików cookies</strong> — ani
             własnych, ani analitycznych, ani marketingowych. W pamięci przeglądarki
-            (localStorage) zapisywany jest wyłącznie Twój wybór języka, co jest niezbędne
+            (localStorage) zapisywany jest wyłącznie wybór języka, co jest niezbędne
             do działania strony.
           </p>
           <p>
             Do zliczania odwiedzin korzystam z <strong>Vercel Web Analytics</strong> — narzędzia
             działającego bez plików cookies i bez identyfikowania poszczególnych osób. Zbierane
             są dane zbiorcze: liczba wyświetleń, adres odwiedzanej podstrony, kraj, rodzaj
-            urządzenia i źródło wejścia. Nie tworzę profili, nie łączę tych danych z Twoją
-            osobą i nie śledzę Cię na innych stronach.
+            urządzenia i źródło wejścia. Nie tworzę profili, nie łączę tych danych
+            z konkretną osobą i nie śledzę nikogo na innych stronach.
           </p>
           <p>
             Podstawą prawną jest art. 6 ust. 1 lit. f RODO — prawnie uzasadniony interes
             polegający na prowadzeniu statystyki odwiedzin i utrzymaniu serwisu. Ponieważ
-            narzędzie nie zapisuje żadnych informacji na Twoim urządzeniu, jego działanie
-            nie wymaga Twojej zgody ani banera cookies. Wobec tego przetwarzania możesz
-            wnieść sprzeciw, pisząc na adres podany w punkcie 1.
+            narzędzie nie zapisuje żadnych informacji na Państwa urządzeniu, jego działanie
+            nie wymaga Państwa zgody ani banera cookies. Wobec tego przetwarzania mogą
+            Państwo wnieść sprzeciw, pisząc na adres podany w punkcie 1.
           </p>
         </section>
 

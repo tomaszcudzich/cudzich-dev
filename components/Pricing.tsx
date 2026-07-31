@@ -15,19 +15,24 @@ export default function Pricing({ lang }: { lang: Lang }) {
           <p className="section__sub">{t.sub}</p>
         </div>
 
-        <div className="price-list">
-          {t.items.map((item, i) => (
-            <article
-              className="price-row reveal"
-              key={item.name}
-              style={i > 0 ? { ['--reveal-delay' as string]: `${i * 60}ms` } : undefined}
-            >
-              <h3 className="price-row__name">{item.name}</h3>
-              <span className="price-row__price">{item.price}</span>
-              <p className="price-row__scope">{item.scope}</p>
-            </article>
-          ))}
-        </div>
+        {t.groups.map((group) => (
+          <div className="price-group" key={group.label}>
+            <p className="price-group__label reveal">{group.label}</p>
+            <div className="price-list">
+              {group.items.map((item, i) => (
+                <article
+                  className="price-row reveal"
+                  key={item.name}
+                  style={i > 0 ? { ['--reveal-delay' as string]: `${i * 60}ms` } : undefined}
+                >
+                  <h3 className="price-row__name">{item.name}</h3>
+                  <span className="price-row__price">{item.price}</span>
+                  <p className="price-row__scope">{item.scope}</p>
+                </article>
+              ))}
+            </div>
+          </div>
+        ))}
 
         <p className="price-note reveal">{t.note}</p>
       </div>

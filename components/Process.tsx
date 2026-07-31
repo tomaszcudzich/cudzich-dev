@@ -30,8 +30,6 @@ export default function Process({ lang }: { lang: Lang }) {
             </article>
           ))}
         </div>
-
-        <p className="process-note reveal">{t.note}</p>
       </div>
     </section>
   );
