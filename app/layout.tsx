@@ -4,7 +4,7 @@ import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
 const title = 'Systemy, strony i sklepy dla firm — Tomasz Cudzich | Limanowa, Nowy Sącz, Kraków';
-const description = 'Projektuję i wdrażam systemy dla firm, w których procesy prowadzone są na arkuszach i papierze. Strony firmowe i sklepy. Jedna osoba: projekt, kod, wdrożenie.';
+const description = 'Systemy, strony i sklepy internetowe pisane od podstaw, pod konkretny proces. Ewidencje, floty, magazyny, zlecenia, rejestracje. Limanowa, Nowy Sącz, Kraków.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

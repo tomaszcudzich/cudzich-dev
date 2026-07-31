@@ -4,7 +4,7 @@ import { ImageResponse } from 'next/og';
 // Generowana z kodu, żeby nie trzymać osobnego pliku graficznego w repo.
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
-export const alt = 'Tomasz Cudzich — systemy, strony i sklepy dla firm';
+export const alt = 'Tomasz Cudzich — oprogramowanie dla firm na zamówienie';
 
 const GOLD = '#C9A84C';
 const BG = '#0A0A0A';
@@ -30,17 +30,17 @@ export default function Image() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
           <div style={{ width: 56, height: 1, background: GOLD }} />
           <div style={{ fontSize: 20, letterSpacing: 6, color: GOLD, textTransform: 'uppercase' }}>
-            Dla małych i średnich firm
+            Limanowa · Nowy Sącz · Kraków · zdalnie
           </div>
         </div>
 
         {/* środek: obietnica */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <div style={{ fontSize: 66, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
-            Systemy, strony i sklepy —
+          <div style={{ fontSize: 72, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
+            Oprogramowanie dla firm —
           </div>
-          <div style={{ fontSize: 66, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
-            robię je sam
+          <div style={{ fontSize: 72, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
+            na zamówienie
           </div>
         </div>
 

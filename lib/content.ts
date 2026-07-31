@@ -10,7 +10,7 @@ export const content = {
   pl: {
     meta: {
       title: 'Systemy, strony i sklepy dla firm — Tomasz Cudzich | Limanowa, Nowy Sącz, Kraków',
-      description: 'Projektuję i wdrażam systemy dla firm, w których procesy prowadzone są na arkuszach i papierze. Strony firmowe i sklepy. Jedna osoba: projekt, kod, wdrożenie.',
+      description: 'Systemy, strony i sklepy internetowe pisane od podstaw, pod konkretny proces. Ewidencje, floty, magazyny, zlecenia, rejestracje. Limanowa, Nowy Sącz, Kraków.',
     },
     nav: {
       services: 'Usługi',
@@ -22,11 +22,11 @@ export const content = {
       contact: 'Kontakt',
     },
     hero: {
-      tagline: 'Dla małych i średnich firm',
-      title1: 'Systemy, strony i sklepy —',
-      title2: 'robię je sam',
-      desc: 'Ewidencje, floty, magazyny, zlecenia, rejestracje — wszędzie tam, gdzie proces przestał mieścić się w Excelu, mailach i notatkach. Projektuję i wdrażam aplikacje webowe dla małych i średnich firm, realizuję również strony firmowe i sklepy. Każdy projekt prowadzę osobiście, od zebrania wymagań po wdrożenie produkcyjne.',
-      cta1: 'Opisz swój proces',
+      tagline: 'Limanowa · Nowy Sącz · Kraków · zdalnie',
+      title1: 'Oprogramowanie dla firm —',
+      title2: 'na zamówienie',
+      desc: 'Systemy, strony i sklepy. Pisane od podstaw, pod konkretny proces — nie składane z szablonu. Najczęściej: ewidencje, floty, magazyny, zlecenia i rejestracje.',
+      cta1: 'Napisz, czego potrzebujesz',
       cta2: 'Zobacz realizacje',
       live: 'Live na produkcji',
       scroll: 'Przewiń',
@@ -34,27 +34,27 @@ export const content = {
     services: {
       tag: '01 — 04',
       title: 'Co robię',
-      sub: 'Cztery rodzaje zleceń — od jednej strony po system, na którym stoi codzienna praca firmy.',
+      sub: 'Cztery rodzaje zleceń, które przyjmuję.',
       items: [
         {
           num: '01',
           title: 'Systemy i aplikacje na zamówienie',
-          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod konkretny proces w firmie, dostępna z każdego urządzenia — zamiast arkusza i papieru.',
+          desc: 'Kartoteki, ewidencje, floty, magazyny, zlecenia, rejestracje. Aplikacja pod konkretny proces, dostępna z każdego urządzenia.',
         },
         {
           num: '02',
           title: 'Strony i sklepy internetowe',
-          desc: 'Wizytówka, strona firmowa, sklep. Od jednej strony, która ma dobrze wyglądać i szybko się otwierać, po sprzedaż online z płatnościami i integracjami. Na gotowej platformie albo napisane od podstaw — o wyborze decyduje zakres, nie odwrotnie.',
+          desc: 'Wizytówka, strona firmowa, sklep ze sprzedażą online. Na gotowej platformie albo napisane od podstaw — decyduje zakres.',
         },
         {
           num: '03',
           title: 'Narzędzia i automatyzacje',
-          desc: 'Konwertery, integracje i pojedyncze narzędzia, które zastępują żmudną, ręczną pracę. Czasem to jeden ekran, który oszczędza godziny miesięcznie.',
+          desc: 'Konwertery, integracje, pojedyncze narzędzia. Zastępują czynności wykonywane dziś ręcznie.',
         },
         {
           num: '04',
           title: 'Wsparcie i podwykonawstwo',
-          desc: 'Dołączam do projektu jako podwykonawca — biorę na siebie konkretny moduł albo całą warstwę. Pracuję w Twoim repozytorium i Twoim standardzie, kod zostaje u Ciebie.',
+          desc: 'Konkretny moduł albo cała warstwa w cudzym projekcie. Praca w Twoim repozytorium i Twoim standardzie.',
         },
       ],
     },
@@ -127,13 +127,13 @@ export const content = {
     },
     about: {
       tag: 'O mnie',
-      title1: 'Doświadczenie operacyjne,',
-      title2: 'nie tylko techniczne',
+      title1: 'Siedem lat w firmach,',
+      title2: 'zanim zacząłem pisać kod',
       paras: [
-        'Zanim zacząłem tworzyć oprogramowanie, przez ponad siedem lat pracowałem w sprzedaży i administracji — w firmach z branży motoryzacyjnej i energetycznej. Nadzorowałem flotę pojazdów, prowadziłem ewidencję kosztów i fakturowanie.',
-        'Proces, który chcesz uporządkować, prawdopodobnie kiedyś prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima albo w systemie CRM, który nie był do tego przeznaczony. Wiem, w których miejscach takie rozwiązania zawodzą i dlaczego pracownicy omijają system, który im przeszkadza.',
-        'Twojej branży nie znam i nie będę tego udawał. Rozpoznaję natomiast moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
-        'Pierwszą działającą wersję przedstawiam w ciągu kilku tygodni, nie kwartałów. Pracuję nad jednym projektem jednocześnie i nie przekazuję go dalej — wszystko, co trafia na produkcję, przechodzi przez moje ręce.',
+        'Ponad siedem lat w sprzedaży i administracji — motoryzacja i energetyka. Nadzór nad flotą pojazdów, ewidencja kosztów, fakturowanie.',
+        'Procesy, które dziś przenoszę do aplikacji, wcześniej prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima i w CRM-ie, który nie był do tego przeznaczony.',
+        'Twojej branży nie znam i nie będę tego udawał. Znam moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
+        'Pierwszą działającą wersję pokazuję w ciągu kilku tygodni. Pracuję nad jednym projektem naraz.',
       ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -143,27 +143,27 @@ export const content = {
     process: {
       tag: 'Jak pracuję',
       title: 'Cztery kroki, bez niespodzianek',
-      sub: 'Ten sam przebieg niezależnie od tego, czy powstaje strona, sklep, czy system dla całej firmy. Zmienia się skala, nie sposób pracy.',
+      sub: 'Ten sam przebieg przy stronie i przy systemie. Zmienia się skala.',
       steps: [
         {
           num: '01',
           title: 'Rozmowa o tym, jak jest dziś',
-          desc: 'Pokazujesz mi, jak wygląda to teraz — arkusz, zeszyt, obecna strona, cokolwiek jest w użyciu. Pytam, dopóki nie zrozumiem. Wychodzę z listą tego, co ma się dziać, i widełkami kosztu przed rozpoczęciem prac.',
+          desc: 'Pokazujesz, jak wygląda to teraz — arkusz, zeszyt, obecna strona. Wychodzę z listą wymagań i widełkami kosztu, przed rozpoczęciem prac.',
         },
         {
           num: '02',
           title: 'Wersja do obejrzenia',
-          desc: 'Zamiast opisów w dokumencie dostajesz działającą wersję w przeglądarce, na własnych, realnych przypadkach. Poprawki na tym etapie są tanie — po wdrożeniu przestają być.',
+          desc: 'Działający prototyp w przeglądarce, na Twoich danych — zamiast dokumentu do zatwierdzenia. Poprawki na tym etapie są tanie.',
         },
         {
           num: '03',
           title: 'Wdrożenie',
-          desc: 'Uruchomienie na produkcji, przeniesienie danych, konta dla pracowników, kopie zapasowe od pierwszego dnia. Krótkie przejście przez aplikację z osobami, które będą z niej korzystać.',
+          desc: 'Uruchomienie na produkcji, przeniesienie danych, konta dla pracowników, kopie zapasowe. Przejście przez aplikację z zespołem.',
         },
         {
           num: '04',
           title: 'Przekazanie i opieka',
-          desc: 'Kod, baza danych i dostępy pozostają Twoją własnością. Repozytorium przenoszę na wskazane konto, hasła i konfigurację przekazuję na piśmie. Rozwiązanie opiera się na powszechnie stosowanych technologiach, dzięki czemu działa niezależnie ode mnie, a jego przejęcie przez innego programistę nie wymaga dodatkowej pracy. Pozostaję do dyspozycji przy rozwoju i poprawkach, ale nie jestem warunkiem działania systemu.',
+          desc: 'Kod, baza i dostępy są Twoje. Repozytorium przenoszę na wskazane konto, hasła i konfigurację przekazuję na piśmie. Powszechnie stosowane technologie — przejęcie przez innego programistę nie wymaga dodatkowej pracy.',
         },
       ],
     },
@@ -239,9 +239,9 @@ export const content = {
       items: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Prisma', 'Vercel'],
     },
     contact: {
-      title1: 'Opisz,',
-      title2: 'jak wygląda to dzisiaj',
-      desc: 'Nie musisz wiedzieć, jakiego rozwiązania szukasz ani jak je nazwać. Wystarczy kilka zdań o tym, które czynności wykonywane są dziś ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
+      title1: 'Napisz,',
+      title2: 'czego potrzebujesz',
+      desc: 'Nie musisz wiedzieć, jak to się nazywa. Wystarczy opis tego, co dziś robi się ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena — bezpłatnie.',
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
@@ -278,7 +278,7 @@ export const content = {
   en: {
     meta: {
       title: 'Systems, websites and stores for business — Tomasz Cudzich',
-      description: 'I design and deploy systems for companies whose processes still run on spreadsheets and paper. Company websites and online stores. One person: design, code, deployment.',
+      description: 'Systems, websites and online stores written from scratch, around one specific process. Records, fleets, warehouses, job orders, sign-ups.',
     },
     nav: {
       services: 'Services',
@@ -290,11 +290,11 @@ export const content = {
       contact: 'Contact',
     },
     hero: {
-      tagline: 'For small and mid-sized businesses',
-      title1: 'Systems for companies that',
-      title2: 'have outgrown the spreadsheet',
-      desc: 'Records, fleets, warehouses, job orders, sign-ups — wherever a process no longer fits in Excel, email and handwritten notes. I design and deploy web applications for small and mid-sized businesses, and I also build company websites and online stores. I run every project personally, from gathering requirements to the production launch.',
-      cta1: 'Describe your process',
+      tagline: 'Limanowa · Nowy Sącz · Kraków · remote',
+      title1: 'Custom software',
+      title2: 'for business',
+      desc: 'Systems, websites and online stores. Written from scratch, around a specific process — not assembled from a template. Most often: records, fleets, warehouses, job orders and sign-ups.',
+      cta1: 'Tell me what you need',
       cta2: 'Selected work',
       live: 'Live in production',
       scroll: 'Scroll',
@@ -302,27 +302,27 @@ export const content = {
     services: {
       tag: '01 — 04',
       title: 'What I do',
-      sub: 'Four kinds of work — from a single page to the system a company’s daily operations run on.',
+      sub: 'The four kinds of work I take on.',
       items: [
         {
           num: '01',
           title: 'Custom systems and applications',
-          desc: 'Records, registries, fleets, warehouses, job orders, sign-ups. An application built around your specific process, available from any device — instead of spreadsheets and paper.',
+          desc: 'Records, registries, fleets, warehouses, job orders, sign-ups. An application built around one specific process, available from any device.',
         },
         {
           num: '02',
           title: 'Websites and online stores',
-          desc: 'A one-pager, a company site, a store. From a single page that has to look good and load fast, to selling online with payments and integrations. On an existing platform or written from scratch — the scope decides, not the other way round.',
+          desc: 'A one-pager, a company site, a store with online sales. On an existing platform or written from scratch — the scope decides.',
         },
         {
           num: '03',
           title: 'Tools and automation',
-          desc: 'Converters, integrations and single-purpose tools that replace tedious manual work. Sometimes it’s one screen that saves hours every month.',
+          desc: 'Converters, integrations, single-purpose tools. They replace work still done by hand.',
         },
         {
           num: '04',
           title: 'Engineering support',
-          desc: 'I join your project as a subcontractor — taking on a specific module or an entire layer. I work in your repository and your conventions; the code stays with you.',
+          desc: 'A specific module or an entire layer inside someone else’s project. Working in your repository and your conventions.',
         },
       ],
     },
@@ -395,13 +395,13 @@ export const content = {
     },
     about: {
       tag: 'About',
-      title1: 'Operational experience,',
-      title2: 'not only technical',
+      title1: 'Seven years in business,',
+      title2: 'before I started writing code',
       paras: [
-        'Before I started building software, I spent more than seven years in sales and administration — in companies from the automotive and energy sectors. I supervised a vehicle fleet, kept cost records and handled invoicing.',
-        'The process you want to put in order is probably one I once ran by hand: in a spreadsheet, on paper, in Comarch Optima or in a CRM that was never meant for it. I know where those arrangements break down, and why staff work around a system that gets in their way.',
-        'I don’t know your industry and I won’t pretend otherwise. What I do recognise is the moment someone says: “we do this by hand, because that’s how it has always been done”.',
-        'I present the first working version within weeks, not quarters. I work on one project at a time and I don’t hand it off — everything that reaches production passes through my hands.',
+        'More than seven years in sales and administration — automotive and energy. Fleet supervision, cost records, invoicing.',
+        'The processes I now move into applications, I used to run by hand: in a spreadsheet, on paper, in Comarch Optima and in a CRM that was never meant for it.',
+        'I don’t know your industry and I won’t pretend otherwise. I do know the moment someone says: “we do this by hand, because that’s how it has always been done”.',
+        'I show the first working version within a few weeks. I work on one project at a time.',
       ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -411,27 +411,27 @@ export const content = {
     process: {
       tag: 'How I work',
       title: 'Four steps, no surprises',
-      sub: 'The same sequence whether we build a website, a store or a system for the whole company. The scale changes, the way of working doesn’t.',
+      sub: 'The same sequence for a website and for a system. Only the scale changes.',
       steps: [
         {
           num: '01',
           title: 'A conversation about how it works today',
-          desc: 'You show me how it is done now — the spreadsheet, the notebook, the current site, whatever is in use. I keep asking until I understand it. I come back with a list of what has to happen and a price range, before any work starts.',
+          desc: 'You show me how it is done now — the spreadsheet, the notebook, the current site. I come back with a list of requirements and a price range, before any work starts.',
         },
         {
           num: '02',
           title: 'A version you can look at',
-          desc: 'Instead of descriptions in a document, you get a working version in the browser, running on your own real cases. Changes are cheap at this stage — after launch they stop being cheap.',
+          desc: 'A working prototype in the browser, on your own data — instead of a document to sign off. Changes are cheap at this stage.',
         },
         {
           num: '03',
           title: 'Deployment',
-          desc: 'Going live, migrating the data, accounts for your staff, backups from day one. A short walkthrough with the people who will actually use it.',
+          desc: 'Going live, migrating the data, accounts for your staff, backups. A walkthrough with the team.',
         },
         {
           num: '04',
           title: 'Handover and care',
-          desc: 'The code, the database and the access remain your property. I transfer the repository to the account you specify, and hand over passwords and configuration in writing. The solution is built on widely used technology, so it runs independently of me and another developer can take it over without extra work. I remain available for further work and fixes, but I am not a condition for the system to run.',
+          desc: 'The code, the database and the access are yours. I transfer the repository to the account you specify and hand over passwords and configuration in writing. Widely used technology — another developer can take it over without extra work.',
         },
       ],
     },
@@ -508,8 +508,8 @@ export const content = {
     },
     contact: {
       title1: 'Tell me',
-      title2: 'how it works today',
-      desc: 'You don’t need to know what solution you are looking for, or what to call it. A few sentences about which tasks are still done by hand are enough. I reply within 24 hours on business days. The first conversation and an initial estimate are free, with no obligation.',
+      title2: 'what you need',
+      desc: 'You don’t need to know what it is called. A description of what is still done by hand is enough. I reply within 24 hours on business days. The first conversation and an initial estimate — free of charge.',
       links: [
         { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
