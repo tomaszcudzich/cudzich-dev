@@ -1,4 +1,5 @@
 import { content, Lang } from '@/lib/content';
+import { PHONE } from '@/lib/site';
 
 export default function Hero({ lang }: { lang: Lang }) {
   const t = content[lang].hero;
@@ -26,6 +27,9 @@ export default function Hero({ lang }: { lang: Lang }) {
               <span className="arrow">→</span>
             </a>
           </div>
+          <p className="hero__note reveal" style={{ ['--reveal-delay' as string]: '300ms' }}>
+            {t.note} {t.callLabel} <a href={PHONE.href}>{PHONE.display}</a>
+          </p>
         </div>
 
       </div>

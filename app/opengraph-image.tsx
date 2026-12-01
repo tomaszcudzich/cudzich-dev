@@ -4,7 +4,7 @@ import { ImageResponse } from 'next/og';
 // Generowana z kodu, żeby nie trzymać osobnego pliku graficznego w repo.
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
-export const alt = 'Tomasz Cudzich — oprogramowanie dla firm na zamówienie';
+export const alt = 'Tomasz Cudzich — Excel, zeszyt, pamięć jednej osoby: zamieniam to w aplikację dla całej firmy';
 
 const GOLD = '#C9A84C';
 const BG = '#0A0A0A';
@@ -36,11 +36,11 @@ export default function Image() {
 
         {/* środek: obietnica */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <div style={{ fontSize: 72, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
-            Oprogramowanie dla firm —
+          <div style={{ fontSize: 54, color: TEXT, lineHeight: 1.15, letterSpacing: -1 }}>
+            Excel, zeszyt, pamięć jednej osoby —
           </div>
-          <div style={{ fontSize: 72, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
-            na zamówienie
+          <div style={{ fontSize: 54, color: GOLD, lineHeight: 1.15, letterSpacing: -1 }}>
+            zamieniam to w aplikację dla całej firmy
           </div>
         </div>
 
@@ -49,7 +49,7 @@ export default function Image() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
             <div style={{ fontSize: 30, color: TEXT, letterSpacing: 1 }}>Tomasz Cudzich</div>
             <div style={{ fontSize: 19, color: DIM, letterSpacing: 4, textTransform: 'uppercase' }}>
-              Software Engineer
+              Aplikacje dla firm
             </div>
           </div>
           <div style={{ fontSize: 24, color: GOLD, letterSpacing: 2 }}>tomaszcudzich.pl</div>

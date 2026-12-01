@@ -3,6 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
+import { EN_ENABLED } from '@/lib/site';
 import Nav from './Nav';
 import Footer from './Footer';
 
@@ -11,6 +12,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
   const [lightbox, setLightbox] = useState<string | null>(null);
 
   useEffect(() => {
+    if (!EN_ENABLED) return;
     try {
       const saved = localStorage.getItem('tc-lang') as Lang | null;
       if (saved === 'en') setLang('en');
@@ -97,6 +99,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
               <span>{project.flag}</span>
             </div>
             <h1 className="proj-detail__title">{project.name}</h1>
+            <p className="proj-card__result proj-detail__result">{project.result}</p>
           </div>
 
           <div className="proj-detail__body">

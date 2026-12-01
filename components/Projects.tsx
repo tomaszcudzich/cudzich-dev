@@ -42,6 +42,7 @@ export default function Projects({ lang }: { lang: Lang }) {
                   <span>{project.flag}</span>
                 </div>
                 <h3 className="proj-card__name">{project.name}</h3>
+                <p className="proj-card__result">{project.result}</p>
                 <p className="proj-card__desc">{project.desc}</p>
                 <div className="pills">
                   {project.pills.map((p) => (
