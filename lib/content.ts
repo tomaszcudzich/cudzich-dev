@@ -9,8 +9,8 @@ export type Lang = 'pl' | 'en';
 export const content = {
   pl: {
     meta: {
-      title: 'Systemy, strony i sklepy dla firm — Tomasz Cudzich | Limanowa, Nowy Sącz, Kraków',
-      description: 'Systemy, strony i sklepy internetowe pisane od podstaw, pod konkretny proces. Ewidencje, floty, magazyny, zlecenia, rejestracje. Limanowa, Nowy Sącz, Kraków.',
+      title: 'Aplikacje i strony dla firm — Tomasz Cudzich, Limanowa',
+      description: 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Limanowa, Nowy Sącz, Kraków. Bezpłatna wycena.',
     },
     nav: {
       role: 'Aplikacje dla firm',
@@ -264,7 +264,7 @@ export const content = {
         msgPh:   'Kilka zdań o tym, co dziś robisz ręcznie...',
         send:    'Wyślij wiadomość',
         success: 'Dziękuję — odezwę się wkrótce',
-        error:   'Nie udało się wysłać — zadzwoń: 664 962 979.',
+        error:   'Nie udało się wysłać — zadzwoń: 664 962 979 albo napisz: kontakt@tomaszcudzich.pl.',
       },
       rodo: {
         before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',

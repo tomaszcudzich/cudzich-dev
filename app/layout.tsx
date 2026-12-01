@@ -3,8 +3,8 @@ import { Analytics } from '@vercel/analytics/next';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
-const title = 'Systemy, strony i sklepy dla firm — Tomasz Cudzich | Limanowa, Nowy Sącz, Kraków';
-const description = 'Systemy, strony i sklepy internetowe pisane od podstaw, pod konkretny proces. Ewidencje, floty, magazyny, zlecenia, rejestracje. Limanowa, Nowy Sącz, Kraków.';
+const title = 'Aplikacje i strony dla firm — Tomasz Cudzich, Limanowa';
+const description = 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Limanowa, Nowy Sącz, Kraków. Bezpłatna wycena.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
