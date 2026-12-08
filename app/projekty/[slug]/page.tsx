@@ -12,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const project = content.pl.projects.items.find((p) => p.slug === slug);
   if (!project) return {};
 
-  const title = `${project.name} — wdrożenie | Tomasz Cudzich`;
+  const title = `${project.name} — wdrożenie | VL Code`;
   const description = project.desc;
 
   return {
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title,
       description,
       url: `/projekty/${slug}`,
-      siteName: 'Tomasz Cudzich',
+      siteName: 'VL Code',
       locale: 'pl_PL',
       type: 'article',
     },

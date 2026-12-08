@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Polityka prywatności — Tomasz Cudzich',
-  description: 'Zasady przetwarzania danych osobowych w serwisie tomaszcudzich.pl.',
+  title: 'Polityka prywatności — VL Code',
+  description: 'Zasady przetwarzania danych osobowych w serwisie vlcode.pl.',
   alternates: { canonical: '/polityka-prywatnosci' },
 };
 
@@ -14,20 +14,21 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 31 lipca 2026</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 8 grudnia 2026</p>
 
         {/*
           Dokument jest szkieletem przygotowanym jako punkt wyjścia — przed
           publikacją zalecany przegląd przez prawnika / specjalistę RODO.
           2026-07-30: dopisana analityka bezciasteczkowa (Vercel Web Analytics)
           oraz informacja o przekazywaniu źródła wejścia razem z formularzem.
+          2026-12-08: marka VL Code, hosting i statystyki przeniesione z Vercel do Cloudflare.
         */}
 
         <section className="legal__section">
           <h2>1. Administrator danych</h2>
           <p>
             Administratorem Twoich danych osobowych jest Tomasz Cudzich,
-            jednoosobowa działalność gospodarcza, adres: Marsów 95, 34-600 Limanowa,
+            jednoosobowa działalność gospodarcza działająca pod marką VL Code, adres: Marsów 95, 34-600 Limanowa,
             NIP 9452256748, REGON 522089148.
           </p>
           <p>
@@ -84,8 +85,8 @@ export default function Page() {
               wysłana formularzem przechodzi przez serwery tego dostawcy.
             </li>
             <li>
-              <strong>Vercel</strong> — hosting strony oraz statystyki odwiedzin
-              (Vercel Web Analytics). Dostawca przetwarza techniczne logi dostępowe
+              <strong>Cloudflare</strong> — hosting strony oraz statystyki odwiedzin
+              (Cloudflare Web Analytics). Dostawca przetwarza techniczne logi dostępowe
               (m.in. adres IP, typ przeglądarki) oraz zbiorcze dane o ruchu.
             </li>
             <li>
@@ -129,7 +130,7 @@ export default function Page() {
             do działania strony.
           </p>
           <p>
-            Do zliczania odwiedzin korzystam z <strong>Vercel Web Analytics</strong> — narzędzia
+            Do zliczania odwiedzin korzystam z <strong>Cloudflare Web Analytics</strong> — narzędzia
             działającego bez plików cookies i bez identyfikowania poszczególnych osób. Zbierane
             są dane zbiorcze: liczba wyświetleń, adres odwiedzanej podstrony, kraj, rodzaj
             urządzenia i źródło wejścia. Nie tworzę profili, nie łączę tych danych z Twoją

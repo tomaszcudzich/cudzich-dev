@@ -1,16 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  async redirects() {
-    return [
-      // Projekt zmienił nazwę i slug (2026-07-31) — stary adres był już w sitemapie.
-      {
-        source: '/projekty/rejestracja-zawodow',
-        destination: '/projekty/system-obslugi-zawodow',
-        permanent: true,
-      },
-    ];
-  },
+  // Strona to czyste pliki statyczne (folder out/), serwowane przez Cloudflare.
+  // Przekierowania są w public/_redirects, bo eksport statyczny nie obsługuje redirects().
+  output: 'export',
 };
 
 export default nextConfig;

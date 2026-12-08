@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
-import { Analytics } from '@vercel/analytics/next';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
-const title = 'Aplikacje i strony dla firm — Tomasz Cudzich, Limanowa';
-const description = 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Limanowa, Nowy Sącz, Kraków. Bezpłatna wycena.';
+const title = 'Aplikacje dla firm — VL Code';
+const description = 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Bezpłatna wycena.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -15,7 +14,7 @@ export const metadata: Metadata = {
     title,
     description,
     url: SITE_URL,
-    siteName: 'Tomasz Cudzich',
+    siteName: 'VL Code',
     locale: 'pl_PL',
     type: 'website',
   },
@@ -39,8 +38,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         {children}
-        {/* Statystyki odwiedzin bez plików cookies — patrz /polityka-prywatnosci */}
-        <Analytics />
       </body>
     </html>
   );

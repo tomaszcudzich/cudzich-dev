@@ -2,6 +2,9 @@ import type { MetadataRoute } from 'next';
 import { content } from '@/lib/content';
 import { SITE_URL } from '@/lib/site';
 
+// Eksport statyczny: plik generowany raz przy budowaniu.
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 

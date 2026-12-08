@@ -45,3 +45,6 @@ next-env.d.ts
 MARKA.md
 PROMPT-CLAUDE-CODE.md
 INWENTARZ.md
+
+# cloudflare
+.wrangler

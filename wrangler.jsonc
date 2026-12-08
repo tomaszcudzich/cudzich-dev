@@ -1,0 +1,15 @@
+// Cloudflare Workers: tylko pliki statyczne z out/ (npm run deploy).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vlcode",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page"
+  },
+  // Rekordy DNS dla tych adresów Cloudflare zakłada sam. www → vlcode.pl robi reguła przekierowania w panelu.
+  "routes": [
+    { "pattern": "vlcode.pl", "custom_domain": true },
+    { "pattern": "www.vlcode.pl", "custom_domain": true }
+  ]
+}

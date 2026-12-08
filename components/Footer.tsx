@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
+import { VlMark } from '@/components/VlLogo';
 
 export default function Footer({ lang }: { lang: Lang }) {
   const t = content[lang].footer;
@@ -9,7 +10,7 @@ export default function Footer({ lang }: { lang: Lang }) {
       <div className="wrap footer__inner">
         <span className="footer__c">{t.copy}</span>
         <span className="footer__mark">
-          <span className="footer__diamond"><span>TC</span></span>
+          <VlMark className="footer__vl" />
         </span>
         <span className="footer__c">{t.loc}</span>
       </div>

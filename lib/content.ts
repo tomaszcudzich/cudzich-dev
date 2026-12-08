@@ -9,8 +9,8 @@ export type Lang = 'pl' | 'en';
 export const content = {
   pl: {
     meta: {
-      title: 'Aplikacje i strony dla firm — Tomasz Cudzich, Limanowa',
-      description: 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Limanowa, Nowy Sącz, Kraków. Bezpłatna wycena.',
+      title: 'Aplikacje dla firm — VL Code',
+      description: 'Excel, zeszyt, pamięć jednej osoby — zamieniam to w aplikację dla całej firmy. Ewidencje, floty, magazyny. Bezpłatna wycena.',
     },
     nav: {
       role: 'Aplikacje dla firm',
@@ -23,7 +23,7 @@ export const content = {
       call: 'Zadzwoń',
     },
     hero: {
-      tagline: 'Limanowa · Nowy Sącz · Kraków · zdalnie',
+      tagline: 'Ewidencje · floty · magazyny',
       title1: 'Excel, zeszyt, pamięć jednej osoby —',
       title2: 'zamieniam to w\u00A0aplikację dla całej firmy',
       desc: 'Ewidencje, floty, magazyny, zlecenia, rejestracje. Moje systemy działają codziennie w firmie ze 120 pojazdami. Dwudniowe zawody sportowe ze 131 zgłoszeniami prowadzone były w mojej aplikacji — uczestnicy ocenili ją średnio na 9,5\u00A0na\u00A010.',
@@ -273,10 +273,10 @@ export const content = {
       },
     },
     footer: {
-      copy: '© 2026 Tomasz Cudzich',
+      copy: '© 2026 VL Code',
       loc: 'Aplikacje dla firm',
       company: 'Tomasz Cudzich',
-      legal: 'NIP 9452256748 · Marsów 95, 34-600 Limanowa',
+      legal: 'Tomasz Cudzich · NIP 9452256748 · Marsów 95, 34-600 Limanowa',
       phone: '664 962 979',
       phoneHref: 'tel:+48664962979',
       privacy: 'Polityka prywatności',
@@ -285,7 +285,7 @@ export const content = {
 
   en: {
     meta: {
-      title: 'Systems, websites and stores for business — Tomasz Cudzich',
+      title: 'Systems, websites and stores for business — VL Code',
       description: 'Systems, websites and online stores written from scratch, around one specific process. Records, fleets, warehouses, job orders, sign-ups.',
     },
     nav: {
@@ -299,7 +299,7 @@ export const content = {
       call: 'Call',
     },
     hero: {
-      tagline: 'Limanowa · Nowy Sącz · Kraków · remote',
+      tagline: 'Records · fleets · warehouses',
       title1: 'Custom software',
       title2: 'for business',
       desc: 'Systems, websites and online stores. Written from scratch, around a specific process — not assembled from a template. Most often: records, fleets, warehouses, job orders and sign-ups.',
@@ -549,10 +549,10 @@ export const content = {
       },
     },
     footer: {
-      copy: '© 2026 Tomasz Cudzich',
+      copy: '© 2026 VL Code',
       loc: 'Software for business',
       company: 'Tomasz Cudzich',
-      legal: 'VAT ID 9452256748 · Marsów 95, 34-600 Limanowa',
+      legal: 'Tomasz Cudzich · VAT ID 9452256748 · Marsów 95, 34-600 Limanowa',
       phone: '+48 664 962 979',
       phoneHref: 'tel:+48664962979',
       privacy: 'Privacy Policy',

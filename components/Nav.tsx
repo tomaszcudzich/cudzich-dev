@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { content, Lang } from '@/lib/content';
 import { EN_ENABLED, PHONE } from '@/lib/site';
+import { VlMark, VlWordmark } from '@/components/VlLogo';
 
 interface NavProps {
   lang: Lang;
@@ -35,10 +36,10 @@ export default function Nav({ lang, onLangChange, prefix = '' }: NavProps) {
     <>
       <header className={`nav${scrolled ? ' scrolled' : ''}`} id="nav">
         <div className="wrap nav__inner">
-          <a className="logo" href={`${prefix}#top`} aria-label={`Tomasz Cudzich — ${t.role}`}>
-            <span className="logo__diamond"><span>TC</span></span>
+          <a className="logo" href={`${prefix}#top`} aria-label={`VL Code — ${t.role}`}>
+            <VlMark className="logo__mark" />
             <span className="logo__text">
-              <span className="logo__name">Tomasz Cudzich</span>
+              <VlWordmark className="logo__name" />
               <span className="logo__role">{t.role}</span>
             </span>
           </a>

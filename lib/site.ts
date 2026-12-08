@@ -1,5 +1,5 @@
 /** Kanoniczny adres produkcyjny. Jedno źródło prawdy dla metadanych, robots i sitemapy. */
-export const SITE_URL = 'https://tomaszcudzich.pl';
+export const SITE_URL = 'https://vlcode.pl';
 
 export const PHONE = { display: '664 962 979', href: 'tel:+48664962979' };
 

@@ -137,7 +137,7 @@ export default function Contact({ lang }: ContactProps) {
             aria-hidden="true"
             style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
           />
-          <input type="hidden" name="_subject" value="Zapytanie ze strony tomaszcudzich.pl" />
+          <input type="hidden" name="_subject" value="Zapytanie ze strony vlcode.pl" />
           <input type="hidden" name="zrodlo" value={source} />
 
           <div className="form__actions">

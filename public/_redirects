@@ -1,0 +1,3 @@
+# Przekierowania dla Cloudflare (static assets). Format: źródło cel kod.
+# Projekt zmienił nazwę i slug (2026-07-31) — stary adres był już w sitemapie.
+/projekty/rejestracja-zawodow /projekty/system-obslugi-zawodow 301

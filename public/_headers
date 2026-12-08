@@ -1,0 +1,4 @@
+# Nagłówki dla Cloudflare (static assets).
+# Obrazek OG nie ma rozszerzenia w nazwie, więc typ trzeba podać ręcznie.
+/opengraph-image
+  Content-Type: image/png
