@@ -154,7 +154,7 @@ export const content = {
         'Ponad siedem lat w sprzedaży i administracji — motoryzacja i energetyka. Nadzór nad flotą pojazdów, ewidencja kosztów, fakturowanie.',
         'Procesy, które dziś przenoszę do aplikacji, wcześniej prowadziłem ręcznie: w arkuszu, na papierze, w Comarch Optima i w CRM-ie, który nie był do tego przeznaczony.',
         'Twojej branży nie znam i nie będę tego udawał. Znam moment, w którym pada zdanie: „to robimy ręcznie, bo tak było zawsze".',
-        'Pierwszą działającą wersję pokazuję w ciągu kilku tygodni. Pracuję nad jednym projektem naraz.',
+        'Nie czekasz do końca projektu — pierwszą działającą wersję testujesz na swoich danych, a kolejne moduły dochodzą w trakcie.',
       ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -242,7 +242,7 @@ export const content = {
       items: [
         {
           q: 'Ile trwa realizacja?',
-          a: 'Narzędzie — kilka dni. Strona firmowa — od dwóch do czterech tygodni. System dla firmy — od trzech tygodni, zależnie od liczby procesów. Termin przedstawiam razem z wyceną, przed rozpoczęciem prac.',
+          a: 'Zależy od zakresu. Proste narzędzie bywa gotowe w kilka dni, a większy system powstaje etapami: pierwsze działające ekrany widzisz szybko, kolejne moduły dochodzą w trakcie. Dokładny termin podaję razem z wyceną, przed rozpoczęciem prac.',
         },
         {
           q: 'Czy dane z obecnego rozwiązania zostaną przeniesione?',
@@ -289,7 +289,7 @@ export const content = {
       copy: '© 2026 VL Code',
       loc: 'Aplikacje dla firm',
       company: 'Tomasz Cudzich',
-      legal: 'Tomasz Cudzich · NIP 9452256748 · Marsów 95, 34-600 Limanowa',
+      legal: 'Tomasz Cudzich · NIP 9452256748 · Marsów 95, 34\u2011600 Limanowa',
       phone: '664 962 979',
       phoneHref: 'tel:+48664962979',
       privacy: 'Polityka prywatności',
@@ -443,7 +443,7 @@ export const content = {
         'More than seven years in sales and administration — automotive and energy. Fleet supervision, cost records, invoicing.',
         'The processes I now move into applications, I used to run by hand: in a spreadsheet, on paper, in Comarch Optima and in a CRM that was never meant for it.',
         'I don’t know your industry and I won’t pretend otherwise. I do know the moment someone says: “we do this by hand, because that’s how it has always been done”.',
-        'I show the first working version within a few weeks. I work on one project at a time.',
+        'You don’t wait for the end of the project — you test the first working version on your own data, and further modules arrive along the way.',
       ],
       facts: [
         { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
@@ -531,7 +531,7 @@ export const content = {
       items: [
         {
           q: 'How long does it take?',
-          a: 'A tool — a few days. A company website — two to four weeks. A system for a company — from three weeks, depending on the number of processes. You get the timeline together with the quote, before any work starts.',
+          a: 'It depends on the scope. A simple tool can be ready in a few days, while a larger system is built in stages: you see the first working screens quickly, and further modules arrive along the way. You get the exact timeline together with the quote, before any work starts.',
         },
         {
           q: 'Will the data from our current solution be migrated?',
