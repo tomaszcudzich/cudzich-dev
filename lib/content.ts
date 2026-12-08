@@ -96,7 +96,13 @@ export const content = {
           desc: 'Dwudniowe zawody psich zaprzęgów obsłużone w jednym systemie: zgłoszenia, biuro zawodów, kontrola weterynaryjna, stake out, sędziowie, wolontariusze, wydawanie posiłków i wyniki. Jedenaście ról, każda z odrębnym dostępem. W ankiecie po zawodach uczestnicy ocenili aplikację średnio na 9,5\u00A0na\u00A010.',
           longDesc: 'Zawody sportowe obsługiwane są zwykle na arkuszach i papierze: zgłoszenia przyjmowane mailem, kontrola weterynaryjna odhaczana na wydruku, podział stake outu ustalany na miejscu, sędziowie i wolontariusze koordynowani telefonicznie.\n\nSystem objął całe wydarzenie: zgłoszenia, biuro zawodów, kontrolę weterynaryjną, stake out, sędziów, wolontariuszy, punkt wydawania posiłków, wyniki oraz moduł dla kibiców. Każda grupa pracowała na własnym dostępie — zawodnik zgłaszał się i sprawdzał status, weterynarz potwierdzał kontrolę z telefonu, wolontariusz dostawał grafik i powiadomienia, organizator miał podgląd całości.\n\nZawody Twisted Trail, 3–4 października 2026: 131 zgłoszeń, 275 psów, 40 wolontariuszy, wyniki z obu dni wpisywane na bieżąco. W ankiecie po zawodach uczestnicy ocenili aplikację średnio na 9,5\u00A0na\u00A010.',
           pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/system-obslugi-zawodow/01-na-zywo.png',
+            '/projekty/system-obslugi-zawodow/02-zawodnik.png',
+            '/projekty/system-obslugi-zawodow/03-biuro-weterynarz.png',
+            '/projekty/system-obslugi-zawodow/04-sedziowie-wolontariusze.png',
+            '/projekty/system-obslugi-zawodow/05-mapy-analiza.png',
+          ],
           stats: [
             { num: '131', label: 'Zgłoszeń' },
             { num: '275', label: 'Psów w systemie' },
@@ -111,7 +117,11 @@ export const content = {
           desc: 'Dane z kart flotowych wymagały comiesięcznego, ręcznego przepisywania do arkusza rozliczeniowego — czasochłonnego i podatnego na błędy, które ujawniały się dopiero przy zamknięciu okresu. Narzędzie przetwarza plik źródłowy i zwraca gotowe zestawienie. Działa w całości w przeglądarce, dane nie opuszczają komputera użytkownika.',
           longDesc: 'Dane z kart flotowych wymagały comiesięcznego, ręcznego przepisywania do arkusza rozliczeniowego — czasochłonnego i podatnego na błędy, które ujawniały się dopiero przy zamknięciu okresu.\n\nNarzędzie wczytuje pliki Orlen i TransAkt i generuje gotowe zestawienia w dwóch docelowych formatach. Automatycznie oznacza duplikaty i błędne odczyty licznika, zanim trafią do rozliczenia. Działa w całości w przeglądarce, dane nie opuszczają komputera użytkownika.\n\nZbudowane dla tej samej firmy co Magazyn Opon i system danych floty.',
           pills: ['HTML', 'JavaScript', 'SheetJS', 'JSZip'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/konwerter-paliwowy/01-konwerter.png',
+            '/projekty/konwerter-paliwowy/02-wczytany-plik.png',
+            '/projekty/konwerter-paliwowy/03-rejestracje.png',
+          ],
           stats: [
             { num: '1h+', label: 'Oszczędność tygodniowo' },
             { num: 'Codziennie', label: 'W użyciu' },
@@ -125,7 +135,10 @@ export const content = {
           desc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika — kierowca w trasie musiał telefonować, żeby je zweryfikować. Aplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci.',
           longDesc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika. Kierowca w trasie albo mechanik w warsztacie musieli telefonować do biura, żeby zweryfikować podstawową informację o aucie.\n\nAplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci — dane są cache’owane lokalnie na urządzeniu. Własna warstwa logowania.\n\nKolejne narzędzie dla firmy, która wcześniej zamówiła Magazyn Opon i konwerter kart paliwowych.',
           pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/dane-floty/01-flota.png',
+            '/projekty/dane-floty/02-karta-pojazdu.png',
+          ],
           stats: [
             { num: '120', label: 'Pojazdów' },
             { num: 'Offline', label: 'Działa bez zasięgu' },
@@ -372,7 +385,13 @@ export const content = {
           desc: 'A two-day sled dog race run in one system: entries, race office, veterinary check, stake out, judges, volunteers, catering and results. Eleven roles, each with its own access. In the post-event survey participants rated the app 9.5 out of 10 on average.',
           longDesc: 'Sports events are usually run on spreadsheets and paper: entries taken by email, veterinary checks ticked off on a printout, stake out assigned on site, judges and volunteers coordinated by phone.\n\nThe system covers the whole event: race office, veterinary check, stake out, judges, volunteers, catering point and a module for spectators. Each group works with its own access — a competitor signs up and checks their status, the vet confirms a check from a phone, a volunteer receives their schedule, the organiser sees the whole picture.\n\nGoing live at the Twisted Trail event, October 2026.',
           pills: ['Next.js', 'TypeScript', 'Supabase', 'Vercel'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/system-obslugi-zawodow/01-na-zywo.png',
+            '/projekty/system-obslugi-zawodow/02-zawodnik.png',
+            '/projekty/system-obslugi-zawodow/03-biuro-weterynarz.png',
+            '/projekty/system-obslugi-zawodow/04-sedziowie-wolontariusze.png',
+            '/projekty/system-obslugi-zawodow/05-mapy-analiza.png',
+          ],
           stats: [
             { num: '131', label: 'Entries' },
             { num: '275', label: 'Dogs in the system' },
@@ -387,7 +406,11 @@ export const content = {
           desc:'Fuel-card data had to be retyped into a billing spreadsheet every month — slow work, prone to errors that only surfaced when the period was closed. The tool processes the source file and returns a finished report. It runs entirely in the browser; the data never leaves the user’s computer.',
           longDesc: 'Fuel-card data had to be retyped into a billing spreadsheet every month — slow work, prone to errors that only surfaced when the accounting period was closed.\n\nThe tool reads the Orlen and TransAkt files and generates finished reports in two target formats. It automatically flags duplicates and faulty odometer readings before they reach billing. It runs entirely in the browser; the data never leaves the user’s computer.',
           pills: ['HTML', 'JavaScript', 'SheetJS', 'JSZip'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/konwerter-paliwowy/01-konwerter.png',
+            '/projekty/konwerter-paliwowy/02-wczytany-plik.png',
+            '/projekty/konwerter-paliwowy/03-rejestracje.png',
+          ],
           stats: [
             { num: '1h+', label: 'Saved per week' },
             { num: 'Daily', label: 'In use' },
@@ -401,7 +424,10 @@ export const content = {
           desc:'Technical data for the vehicles lived in a ring binder and in the manager’s memory — a driver on the road had to call in to verify it. The application makes the full details of 120 vehicles available straight from a phone, including out of network coverage.',
           longDesc: 'Technical data for the vehicles lived in a ring binder and in the manager’s memory. A driver on the road, or a mechanic in the workshop, had to call the office to verify a basic detail about a vehicle.\n\nThe application makes the full details of 120 vehicles available straight from a phone, including out of network coverage — the data is cached locally on the device. A custom authentication layer.',
           pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
-          screenshots: [],
+          screenshots: [
+            '/projekty/dane-floty/01-flota.png',
+            '/projekty/dane-floty/02-karta-pojazdu.png',
+          ],
           stats: [
             { num: '120', label: 'Vehicles' },
             { num: 'Offline', label: 'Works without signal' },
