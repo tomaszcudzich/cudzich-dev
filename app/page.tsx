@@ -8,7 +8,6 @@ import Hero from '@/components/Hero';
 import Services from '@/components/Services';
 import Projects from '@/components/Projects';
 import Process from '@/components/Process';
-import Pricing from '@/components/Pricing';
 import Faq from '@/components/Faq';
 import About from '@/components/About';
 import Contact from '@/components/Contact';
@@ -59,7 +58,6 @@ export default function Page() {
         <Projects lang={lang} />
         <Services lang={lang} />
         <Process lang={lang} />
-        <Pricing lang={lang} />
         <Faq lang={lang} />
         <About lang={lang} />
         <Contact lang={lang} />

@@ -17,7 +17,6 @@ export const content = {
       services: 'Usługi',
       work: 'Realizacje',
       process: 'Jak pracuję',
-      pricing: 'Cennik',
       about: 'O mnie',
       cta: 'Napisz',
       call: 'Zadzwoń',
@@ -188,58 +187,14 @@ export const content = {
         },
       ],
     },
-    pricing: {
-      tag: 'Cennik',
-      title: 'Żeby było wiadomo, czy rozmawiamy o tej samej skali',
-      sub: 'Nie sprzedaję gotowego produktu, więc każda wycena jest inna. Nie lubię jednak, kiedy o cenę trzeba dopytywać — poniżej punkt wyjścia i to, co za nim stoi.',
-      groups: [
-        {
-          label: 'Projekty',
-          items: [
-            {
-              name: 'Narzędzie i automatyzacja',
-              price: 'od 3 000 zł',
-              scope: 'Jeden proces: wczytanie pliku, przeliczenie, eksport gotowego zestawienia. Działa w przeglądarce, realizacja w dniach, nie tygodniach.',
-            },
-            {
-              name: 'Strona firmowa',
-              price: 'od 4 000 zł',
-              scope: 'Do pięciu podstron, teksty na podstawie rozmowy, formularz kontaktowy, klauzula RODO, wdrożenie razem z domeną i certyfikatem.',
-            },
-            {
-              name: 'Sklep internetowy',
-              price: 'wycena po rozmowie',
-              scope: 'Zakres bywa zbyt różny, żeby podać uczciwe „od" — sklep na gotowej platformie i sklep pisany od podstaw to dwa różne przedsięwzięcia. Widełki przedstawiam na pierwszej rozmowie, przed rozpoczęciem prac.',
-            },
-            {
-              name: 'System dla firmy',
-              price: 'od 15 000 zł',
-              scope: 'Kartoteki, historia zmian, konta z uprawnieniami, raporty, automatyczne kopie bazy, wdrożenie produkcyjne i przejście przez aplikację z zespołem, który będzie z niej korzystać.',
-            },
-          ],
-        },
-        {
-          label: 'Współpraca stała',
-          items: [
-            {
-              name: 'Podwykonawstwo',
-              price: '170–200 zł / h',
-              scope: 'Rozliczenie godzinowe, praca w Twoim repozytorium i Twoim standardzie. Dla firm i innych wykonawców.',
-            },
-            {
-              name: 'Opieka po wdrożeniu',
-              price: 'od 400 zł / mc',
-              scope: 'Monitoring, kopie zapasowe, aktualizacje i drobne poprawki w ramach godziny miesięcznie. Opcjonalna — system ma działać także bez niej.',
-            },
-          ],
-        },
-      ],
-      note: 'Kwoty są netto i stanowią punkt wyjścia, nie widełki „do". Na koszt wpływa liczba procesów, integracje z tym, co już u Ciebie działa, oraz to, czy dane trzeba przenieść ze starego rozwiązania. Pierwsza rozmowa i wstępna wycena są bezpłatne i niezobowiązujące.',
-    },
     faq: {
       tag: 'Pytania',
-      title: 'Trzy rzeczy, o które pytają najczęściej',
+      title: 'Cztery rzeczy, o które pytają najczęściej',
       items: [
+        {
+          q: 'Ile to kosztuje?',
+          a: 'Zależy od zakresu, dlatego każdą wycenę przygotowuję indywidualnie — bezpłatnie i bez zobowiązań. Wystarczy krótki opis tego, co dziś robisz ręcznie; odpowiadam w ciągu 24 godzin w dni robocze.',
+        },
         {
           q: 'Ile trwa realizacja?',
           a: 'Zależy od zakresu. Proste narzędzie bywa gotowe w kilka dni, a większy system powstaje etapami: pierwsze działające ekrany widzisz szybko, kolejne moduły dochodzą w trakcie. Dokładny termin podaję razem z wyceną, przed rozpoczęciem prac.',
@@ -306,7 +261,6 @@ export const content = {
       services: 'Services',
       work: 'Work',
       process: 'How I work',
-      pricing: 'Pricing',
       about: 'About',
       cta: 'Write',
       call: 'Call',
@@ -477,58 +431,14 @@ export const content = {
         },
       ],
     },
-    pricing: {
-      tag: 'Pricing',
-      title: 'So you know whether we’re talking about the same scale',
-      sub: 'I don’t sell an off-the-shelf product, so every quote is different. But I don’t like it when you have to ask for a price — here is the starting point and what stands behind it.',
-      groups: [
-        {
-          label: 'Projects',
-          items: [
-            {
-              name: 'Tool and automation',
-              price: 'from 3,000 PLN',
-              scope: 'One process: read the file, process it, export a finished report. Runs in the browser, delivered in days rather than weeks.',
-            },
-            {
-              name: 'Company website',
-              price: 'from 4,000 PLN',
-              scope: 'Up to five pages, copy based on our conversation, contact form, GDPR notice, deployment together with the domain and certificate.',
-            },
-            {
-              name: 'Online store',
-              price: 'quoted after a call',
-              scope: 'The scope varies too much for an honest “from” — a store on an existing platform and one written from scratch are two different undertakings. You get a range on the first call, before any work starts.',
-            },
-            {
-              name: 'System for a company',
-              price: 'from 15,000 PLN',
-              scope: 'Records, change history, accounts with permissions, reports, automatic database backups, production deployment and a walkthrough with your team.',
-            },
-          ],
-        },
-        {
-          label: 'Ongoing work',
-          items: [
-            {
-              name: 'Engineering support',
-              price: '170–200 PLN / h',
-              scope: 'Billed hourly, working in your repository and your conventions. For companies and for other contractors.',
-            },
-            {
-              name: 'Post-launch care',
-              price: 'from 400 PLN / mo',
-              scope: 'Monitoring, backups, updates and small fixes within one hour per month. Optional — the system has to run without it too.',
-            },
-          ],
-        },
-      ],
-      note: 'Amounts are net and are a starting point, not a cap. The cost depends on the number of processes, integrations with what you already run, and whether data has to be migrated from an older solution. The first conversation and an initial estimate are free, with no obligation.',
-    },
     faq: {
       tag: 'Questions',
-      title: 'The three things people ask most often',
+      title: 'The four things people ask most often',
       items: [
+        {
+          q: 'How much does it cost?',
+          a: 'It depends on the scope, so every quote is prepared individually — free and with no obligation. A short description of what you do by hand today is enough; I reply within 24 hours on business days.',
+        },
         {
           q: 'How long does it take?',
           a: 'It depends on the scope. A simple tool can be ready in a few days, while a larger system is built in stages: you see the first working screens quickly, and further modules arrive along the way. You get the exact timeline together with the quote, before any work starts.',
