@@ -32,6 +32,13 @@ export default function Hero({ lang }: { lang: Lang }) {
           </p>
         </div>
 
+        {/* Tylko na szerokim ekranie: panel i telefon z wdrożonych systemów, na danych zastępczych. */}
+        <figure className="hero__visual reveal" style={{ ['--reveal-delay' as string]: '200ms' }}>
+          <span className="demo-badge">{content[lang].projects.demoBadge}</span>
+          <img className="hero__panel" src="/hero/panel.webp" width={1600} height={967} alt={t.panelAlt} fetchPriority="high" />
+          <img className="hero__phone" src="/hero/telefon.webp" width={540} height={919} alt={t.phoneAlt} />
+        </figure>
+
       </div>
 
     </section>

@@ -32,6 +32,8 @@ export const content = {
       callLabel: 'Albo zadzwoń:',
       live: 'Live na produkcji',
       scroll: 'Przewiń',
+      panelAlt: 'Panel systemu Magazyn Opon: stany kompletów, flota i ostatnio dodane pojazdy',
+      phoneAlt: 'Aplikacja floty na telefonie: lista pojazdów z wyszukiwarką',
     },
     services: {
       tag: '01 — 04',
@@ -274,6 +276,8 @@ export const content = {
       callLabel: 'Or call:',
       live: 'Live in production',
       scroll: 'Scroll',
+      panelAlt: 'Tyre Warehouse dashboard: tyre set stock, fleet and recently added vehicles',
+      phoneAlt: 'Fleet app on a phone: vehicle list with search',
     },
     services: {
       tag: '01 — 04',
