@@ -219,7 +219,7 @@ export const content = {
       desc: 'Nie musisz wiedzieć, jak to się nazywa. Wystarczy opis tego, co dziś robi się ręcznie. Odpowiadam w ciągu 24 godzin w dni robocze. Pierwsza rozmowa i wstępna wycena — bezpłatnie.',
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
-        { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
+        { key: 'Email',    value: 'kontakt@vlcode.pl', href: 'mailto:kontakt@vlcode.pl' },
       ],
       form: {
         name:    'Imię i nazwisko',
@@ -230,7 +230,7 @@ export const content = {
         msgPh:   'Kilka zdań o tym, co dziś robisz ręcznie...',
         send:    'Wyślij wiadomość',
         success: 'Dziękuję — odezwę się wkrótce',
-        error:   'Nie udało się wysłać — zadzwoń: 664 962 979 albo napisz: kontakt@tomaszcudzich.pl.',
+        error:   'Nie udało się wysłać — zadzwoń: 664 962 979 albo napisz: kontakt@vlcode.pl.',
       },
       rodo: {
         before: 'Administratorem danych jest Tomasz Cudzich, Marsów 95, 34-600 Limanowa, NIP 9452256748. Dane z formularza przetwarzam wyłącznie w celu odpowiedzi na zapytanie. Przysługuje Ci prawo dostępu do danych, ich sprostowania i usunięcia. Szczegóły w ',
@@ -461,7 +461,7 @@ export const content = {
       desc: 'You don’t need to know what it is called. A description of what is still done by hand is enough. I reply within 24 hours on business days. The first conversation and an initial estimate — free of charge.',
       links: [
         { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
-        { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
+        { key: 'Email',    value: 'kontakt@vlcode.pl', href: 'mailto:kontakt@vlcode.pl' },
       ],
       form: {
         name:    'Full name',

@@ -14,7 +14,7 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 8 grudnia 2026</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 9 grudnia 2026</p>
 
         {/*
           Dokument jest szkieletem przygotowanym jako punkt wyjścia — przed
@@ -33,7 +33,7 @@ export default function Page() {
           </p>
           <p>
             Kontakt w sprawach dotyczących danych osobowych:{' '}
-            <a href="mailto:kontakt@tomaszcudzich.pl">kontakt@tomaszcudzich.pl</a>.
+            <a href="mailto:kontakt@vlcode.pl">kontakt@vlcode.pl</a>.
           </p>
         </section>
 
@@ -91,7 +91,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Apple (iCloud Mail)</strong> — obsługa poczty. Korespondencja
-              kierowana na adres kontakt@tomaszcudzich.pl przechodzi przez serwery
+              kierowana na adres kontakt@vlcode.pl przechodzi przez serwery
               poczty iCloud.
             </li>
             <li>
@@ -113,7 +113,7 @@ export default function Page() {
             Masz prawo dostępu do swoich danych, ich sprostowania, usunięcia, ograniczenia
             przetwarzania, przenoszenia oraz wniesienia sprzeciwu wobec przetwarzania.
             Aby skorzystać z tych praw, napisz na{' '}
-            <a href="mailto:kontakt@tomaszcudzich.pl">kontakt@tomaszcudzich.pl</a>.
+            <a href="mailto:kontakt@vlcode.pl">kontakt@vlcode.pl</a>.
           </p>
           <p>
             Przysługuje Ci również prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych
