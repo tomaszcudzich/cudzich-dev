@@ -156,7 +156,6 @@ export const content = {
         'Nie czekasz do końca projektu — pierwszą działającą wersję testujesz na swoich danych, a kolejne moduły dochodzą w trakcie.',
       ],
       facts: [
-        { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
       ],
     },
@@ -221,7 +220,6 @@ export const content = {
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
-        { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
       form: {
         name:    'Imię i nazwisko',
@@ -400,7 +398,6 @@ export const content = {
         'You don’t wait for the end of the project — you test the first working version on your own data, and further modules arrive along the way.',
       ],
       facts: [
-        { key: 'LinkedIn', value: '/in/tomaszcudzich', href: 'https://linkedin.com/in/tomaszcudzich' },
         { key: 'GitHub',   value: '@tomaszcudzich',      href: 'https://github.com/tomaszcudzich' },
       ],
     },
@@ -465,7 +462,6 @@ export const content = {
       links: [
         { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@tomaszcudzich.pl', href: 'mailto:kontakt@tomaszcudzich.pl' },
-        { key: 'LinkedIn', value: '/in/tomaszcudzich',        href: 'https://linkedin.com/in/tomaszcudzich' },
       ],
       form: {
         name:    'Full name',
