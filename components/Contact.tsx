@@ -3,6 +3,8 @@
 import { useState, useRef, useEffect } from 'react';
 import Link from 'next/link';
 import { content, Lang } from '@/lib/content';
+import { MESSENGER } from '@/lib/site';
+import { useFinePointer } from '@/lib/useFinePointer';
 
 // Formspree — potwierdzony, dostarczalność przetestowana ręcznie (2026-07).
 const FORMSPREE_ID = 'mzdqvpoz';
@@ -19,6 +21,8 @@ export default function Contact({ lang }: ContactProps) {
   const formRef = useRef<HTMLFormElement>(null);
 
   const [focused, setFocused] = useState<Record<string, boolean>>({});
+  // Messenger na telefonie w tej samej karcie — tylko tak iPhone otwiera aplikację (zob. MESSENGER w lib/site.ts).
+  const desktop = useFinePointer();
 
   // Skąd przyszło zapytanie — trafia do treści maila, żeby było wiadomo,
   // czy kontakt jest z wysłanej oferty, z wyszukiwarki, czy bezpośredni.
@@ -80,7 +84,7 @@ export default function Contact({ lang }: ContactProps) {
           <p className="contact__desc">{t.desc}</p>
           <div className="contact__links">
             {t.links.map((l) => (
-              <a className="contact__link" href={l.href} key={l.key} target={l.href.startsWith('mailto') ? undefined : '_blank'} rel="noopener noreferrer">
+              <a className="contact__link" href={l.href} key={l.key} target={l.href.startsWith('mailto') || (l.href === MESSENGER.href && !desktop) ? undefined : '_blank'} rel="noopener noreferrer">
                 <span className="ck">{l.key}</span>
                 <span className="cv">{l.value}</span>
                 <span className="arrow">→</span>

@@ -3,11 +3,13 @@
 import { useEffect, useState } from 'react';
 import { content, Lang } from '@/lib/content';
 import { MESSENGER } from '@/lib/site';
+import { useFinePointer } from '@/lib/useFinePointer';
 
 // Pływający przycisk Messengera. Pojawia się po przewinięciu pierwszego ekranu, żeby nie
-// zasłaniać hero. Zwykły link m.me — bez skryptów i ciasteczek Meta (wtyczka czatu wyłączona przez Meta).
+// zasłaniać hero. Zwykły link do Messengera — bez skryptów i ciasteczek Meta (wtyczka czatu wyłączona przez Meta).
 export default function MessengerButton({ lang }: { lang: Lang }) {
   const [visible, setVisible] = useState(false);
+  const desktop = useFinePointer();
 
   useEffect(() => {
     const onScroll = () => setVisible(window.scrollY > window.innerHeight * 0.6);
@@ -22,7 +24,7 @@ export default function MessengerButton({ lang }: { lang: Lang }) {
     <a
       className={`messenger-fab${visible ? ' is-visible' : ''}`}
       href={MESSENGER.href}
-      target="_blank"
+      target={desktop ? '_blank' : undefined}
       rel="noopener noreferrer"
       aria-label={label}
       title={label}
