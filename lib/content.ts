@@ -137,7 +137,7 @@ export const content = {
           result: 'Dane 120 pojazdów w telefonie, także bez zasięgu',
           desc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika — kierowca w trasie musiał telefonować, żeby je zweryfikować. Aplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci.',
           longDesc: 'Dane techniczne pojazdów przechowywane były w segregatorze i w pamięci kierownika. Kierowca w trasie albo mechanik w warsztacie musieli telefonować do biura, żeby zweryfikować podstawową informację o aucie.\n\nAplikacja udostępnia komplet informacji o 120 pojazdach bezpośrednio w telefonie, również poza zasięgiem sieci — dane są cache’owane lokalnie na urządzeniu. Własna warstwa logowania.\n\nKolejne narzędzie dla firmy, która wcześniej zamówiła Magazyn Opon i konwerter kart paliwowych.',
-          pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
+          pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Cloudflare'],
           screenshots: [
             '/projekty/dane-floty/01-flota.png',
             '/projekty/dane-floty/02-karta-pojazdu.png',
@@ -383,7 +383,7 @@ export const content = {
           result: 'Data on 120 vehicles on a phone, even without signal',
           desc:'Technical data for the vehicles lived in a ring binder and in the manager’s memory — a driver on the road had to call in to verify it. The application makes the full details of 120 vehicles available straight from a phone, including out of network coverage.',
           longDesc: 'Technical data for the vehicles lived in a ring binder and in the manager’s memory. A driver on the road, or a mechanic in the workshop, had to call the office to verify a basic detail about a vehicle.\n\nThe application makes the full details of 120 vehicles available straight from a phone, including out of network coverage — the data is cached locally on the device. A custom authentication layer.',
-          pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Vercel'],
+          pills: ['Next.js', 'TypeScript', 'Neon Postgres', 'PWA / IndexedDB', 'Cloudflare'],
           screenshots: [
             '/projekty/dane-floty/01-flota.png',
             '/projekty/dane-floty/02-karta-pojazdu.png',
