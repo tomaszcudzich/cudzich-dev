@@ -554,3 +554,36 @@ img { max-width: 100%; display: block; }
 .legal__section strong { color: var(--text); font-weight: 500; }
 .legal__section a { color: var(--gold); transition: opacity var(--dur) var(--ease); }
 .legal__section a:hover { opacity: 0.75; }
+
+/* ─── Messenger: pływający przycisk ─── */
+.messenger-fab {
+  position: fixed;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: max(16px, env(safe-area-inset-bottom));
+  z-index: 90;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity var(--dur) var(--ease), transform var(--dur) var(--ease), border-color var(--dur) var(--ease), color var(--dur) var(--ease);
+}
+.messenger-fab.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.messenger-fab:hover, .messenger-fab:focus-visible { border-color: var(--gold-dim); color: var(--gold); }
+.messenger-fab svg { width: 24px; height: 24px; }
+@media (min-width: 1100px) {
+  .messenger-fab { width: 56px; height: 56px; right: 28px; bottom: 28px; }
+  .messenger-fab svg { width: 26px; height: 26px; }
+}
+/* telefon: nad stałym paskiem „Zadzwoń | Napisz” */
+@media (max-width: 700px) {
+  .messenger-fab { bottom: calc(52px + env(safe-area-inset-bottom) + 14px); }
+}
+@media (prefers-reduced-motion: reduce) { .messenger-fab { transition: none; } }

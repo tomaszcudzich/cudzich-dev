@@ -12,6 +12,7 @@ import Faq from '@/components/Faq';
 import About from '@/components/About';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
+import MessengerButton from '@/components/MessengerButton';
 
 export default function Page() {
   const [lang, setLang] = useState<Lang>('pl');
@@ -63,6 +64,7 @@ export default function Page() {
         <Contact lang={lang} />
       </main>
       <Footer lang={lang} />
+      <MessengerButton lang={lang} />
     </>
   );
 }

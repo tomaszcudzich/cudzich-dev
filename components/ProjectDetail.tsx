@@ -6,6 +6,7 @@ import { content, Lang } from '@/lib/content';
 import { EN_ENABLED } from '@/lib/site';
 import Nav from './Nav';
 import Footer from './Footer';
+import MessengerButton from './MessengerButton';
 
 export default function ProjectDetail({ slug }: { slug: string }) {
   const [lang, setLang] = useState<Lang>('pl');
@@ -160,6 +161,7 @@ export default function ProjectDetail({ slug }: { slug: string }) {
         </div>
       </main>
       <Footer lang={lang} />
+      <MessengerButton lang={lang} />
 
       {/* Lightbox */}
       {lightbox && (

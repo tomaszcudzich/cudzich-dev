@@ -14,7 +14,7 @@ export default function Page() {
         <Link className="legal__back" href="/">← Strona główna</Link>
 
         <h1 className="legal__title">Polityka prywatności</h1>
-        <p className="legal__meta">Ostatnia aktualizacja: 9 grudnia 2026</p>
+        <p className="legal__meta">Ostatnia aktualizacja: 10 grudnia 2026</p>
 
         {/*
           Dokument jest szkieletem przygotowanym jako punkt wyjścia — przed
@@ -22,6 +22,7 @@ export default function Page() {
           2026-07-30: dopisana analityka bezciasteczkowa (Vercel Web Analytics)
           oraz informacja o przekazywaniu źródła wejścia razem z formularzem.
           2026-12-08: marka VL Code, hosting i statystyki przeniesione z Vercel do Cloudflare.
+          2026-12-10: kontakt przez Messengera (zwykły link m.me, bez skryptów Meta na stronie).
         */}
 
         <section className="legal__section">
@@ -41,7 +42,8 @@ export default function Page() {
           <h2>2. Jakie dane zbieram i w jakim celu</h2>
           <p>
             Zbieram wyłącznie dane, które przekazujesz przez formularz kontaktowy:
-            imię, nazwę firmy, adres e-mail oraz treść wiadomości. Przetwarzam je w jednym
+            imię, nazwę firmy, adres e-mail oraz treść wiadomości. Jeśli piszesz przez
+            Messengera, otrzymuję też nazwę Twojego profilu na Facebooku. Przetwarzam je w jednym
             celu — żeby odpowiedzieć na Twoje zapytanie i, w razie podjęcia współpracy,
             przygotować ofertę.
           </p>
@@ -93,6 +95,11 @@ export default function Page() {
               <strong>Apple (iCloud Mail)</strong> — obsługa poczty. Korespondencja
               kierowana na adres kontakt@vlcode.pl przechodzi przez serwery
               poczty iCloud.
+            </li>
+            <li>
+              <strong>Meta (Messenger)</strong> — jeśli napiszesz przez Messengera,
+              wiadomość przetwarza Meta Platforms Ireland na własnych zasadach. Strona
+              nie ładuje skryptów ani ciasteczek Meta; przycisk to zwykły link.
             </li>
             <li>
               <strong>Comarch</strong> — oprogramowanie do wystawiania faktur.

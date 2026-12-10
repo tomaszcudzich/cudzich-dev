@@ -1,3 +1,5 @@
+import { MESSENGER } from '@/lib/site';
+
 export type Lang = 'pl' | 'en';
 
 /**
@@ -222,7 +224,9 @@ export const content = {
       links: [
         { key: 'Telefon',  value: '664 962 979',              href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@vlcode.pl', href: 'mailto:kontakt@vlcode.pl' },
+        { key: 'Messenger', value: 'Napisz na Messengerze', href: MESSENGER.href },
       ],
+      messengerLabel: 'Napisz na Messengerze',
       form: {
         name:    'Imię i nazwisko',
         namePh:  'Jan Kowalski',
@@ -466,7 +470,9 @@ export const content = {
       links: [
         { key: 'Phone',    value: '+48 664 962 979',          href: 'tel:+48664962979' },
         { key: 'Email',    value: 'kontakt@vlcode.pl', href: 'mailto:kontakt@vlcode.pl' },
+        { key: 'Messenger', value: 'Message me on Messenger', href: MESSENGER.href },
       ],
+      messengerLabel: 'Message me on Messenger',
       form: {
         name:    'Full name',
         namePh:  'John Smith',
